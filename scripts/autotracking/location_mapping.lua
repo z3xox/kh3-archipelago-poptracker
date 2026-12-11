@@ -1941,7 +1941,6 @@ LOCATION_MAPPING = {
     [1263350576] = { code = "@0.2 - Depths of Darkness - Objectives/0.2 - Objective 48: Depths of Darkness All Treasures" },
     [1263350577] = { code = "@0.2 - Depths of Darkness - Objectives/0.2 - Objective 49: Depths of Darkness Secret" },
     [1263350578] = { code = "@0.2 - Depths of Darkness - Objectives/0.2 - Objective 50: Demon Tower Team Finish" },
-    [1263350579] = { code = "@0.2 - Destiny Islands - Bosses & Objectives/0.2 - Objective 51: Demon Tide on Critical" },
     [1263350785] = { code = "@0.2 - Castle Town - Chest DW_LBOX01/0.2 - Castle Town - Chest DW_LBOX01" },
     [1263350786] = { code = "@0.2 - Castle Town - Chest DW_BOX003/0.2 - Castle Town - Chest DW_BOX003" },
     [1263350787] = { code = "@0.2 - Castle Town - Chest DW_BOX004/0.2 - Castle Town - Chest DW_BOX004" },

@@ -87,7 +87,7 @@
             "name": "Defeat Angelic Amber in Toy Box - Babies & Toddlers: Dolls",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -95,7 +95,7 @@
             "name": "Defeat Angelic Amber in Toy Box - Babies & Toddlers: Dolls - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -103,7 +103,7 @@
             "name": "Defeat Angelic Amber in Toy Box - Babies & Toddlers: Dolls - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           }
@@ -124,7 +124,7 @@
             "name": "After the UFO Mini-Boss in Toy Box - Babies & Toddlers: Outdoors",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -132,7 +132,7 @@
             "name": "After the UFO Mini-Boss in Toy Box - Babies & Toddlers: Outdoors - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -140,7 +140,7 @@
             "name": "After the UFO Mini-Boss in Toy Box - Babies & Toddlers: Outdoors - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           }
@@ -161,7 +161,7 @@
             "name": "Complete Verum Rex: Beat of Lead during the Story",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -169,7 +169,7 @@
             "name": "Complete Verum Rex: Beat of Lead during the Story - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -177,7 +177,7 @@
             "name": "Complete Verum Rex: Beat of Lead during the Story - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           },
@@ -185,7 +185,7 @@
             "name": "Toy Box - EVENT_HEARTBINDER_002 - RandomizedItem",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run",
+              "wr_toy_box",
               "ability_high_jump,ability_doubleflight"
             ]
           }
@@ -269,28 +269,28 @@
             "name": "Defeat King of Toys in Toy Box: Galaxy Toys",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_toy_box"
             ]
           },
           {
             "name": "Defeat King of Toys in Toy Box: Galaxy Toys - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_toy_box"
             ]
           },
           {
             "name": "Defeat King of Toys in Toy Box: Galaxy Toys - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_toy_box"
             ]
           },
           {
             "name": "Toy Box - EVENT_KEYBLADE_003 - RandomizedItem",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_toy_box"
             ]
           }
         ],

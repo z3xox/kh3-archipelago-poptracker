@@ -1,0 +1,27 @@
+{
+  "group_wall_runs": {
+    "type": "group",
+    "header": "Wall Run",
+    "content": {
+      "type": "itemgrid",
+      "item_margin": "2,2",
+      "item_size": "36,36",
+      "rows": [
+        [
+          "wr_olympus",
+          "wr_twilight_town",
+          "wr_toy_box",
+          "wr_kingdom_of_corona",
+          "wr_monstropolis"
+        ],
+        [
+          "wr_arendelle",
+          "wr_the_caribbean",
+          "wr_san_fransokyo",
+          "wr_keyblade_graveyard",
+          "wr_re_mind"
+        ]
+      ]
+    }
+  }
+}

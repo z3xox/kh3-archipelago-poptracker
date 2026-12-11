@@ -57,9 +57,44 @@
       },
       {
         "img": "images/items/party/NpcExDonald.png",
-        "codes": "portal_unlocks_setting, portal_party",
+        "codes": "portal_unlocks_setting, portal_party, party_portals_shown",
         "inherit_codes": false,
         "name": "Portal Unlocks - Party Members"
+      },
+      {
+        "img": "images/items/party/NpcExDonald.png",
+        "img_mods": "overlay|images/items/keyblades/Kingdom Key.png",
+        "codes": "portal_unlocks_setting, portal_mixed, party_portals_shown",
+        "inherit_codes": false,
+        "name": "Portal Unlocks - Mixed"
+      }
+    ]
+  },
+  {
+    "name": "Wall Run",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/items/Blitz Form.png",
+        "codes": "wall_run_mode_setting",
+        "inherit_codes": false,
+        "name": "Wall Run - Shared (one unlock)"
+      },
+      {
+        "img": "images/items/keyblades/Hero's Origin.png",
+        "img_mods": "overlay|images/items/Blitz Form.png",
+        "codes": "wall_run_mode_setting, wall_run_split, wr_free",
+        "inherit_codes": false,
+        "name": "Wall Run - Split (one unlock per world)"
+      },
+      {
+        "img": "images/items/Blitz Form.png",
+        "img_mods": "saturation|0",
+        "codes": "wall_run_mode_setting",
+        "inherit_codes": false,
+        "name": "Wall Run - Starting"
       }
     ]
   },
@@ -363,6 +398,28 @@
         "codes": "olympus_coliseum_setting, active_olympus_coliseum",
         "inherit_codes": false,
         "name": "Olympus Coliseum On"
+      }
+    ]
+  },
+  {
+    "name": "Caribbean Ingredients",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/items/Ingredients.png",
+        "img_mods": "overlay|images/items/keyblades/Wheel of Fate.png",
+        "codes": "caribbean_ingredients_setting, active_caribbean_ingredients",
+        "inherit_codes": false,
+        "name": "Caribbean Ingredients Included"
+      },
+      {
+        "img": "images/items/keyblades/Wheel of Fate.png",
+        "img_mods": "saturation|0",
+        "codes": "caribbean_ingredients_setting",
+        "inherit_codes": false,
+        "name": "Caribbean Ingredients Excluded"
       }
     ]
   },

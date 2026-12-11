@@ -12,14 +12,14 @@
             "name": "Olympus - Chest 29 (Large Chest, Realm of the Gods: Corridors)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022848"
+              "wr_olympus,$chest_keyblade|1263022848"
             ]
           },
           {
             "name": "Olympus - Chest 29 (Large Chest, Realm of the Gods: Corridors) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022848"
+              "wr_olympus,$chest_keyblade|1263022848"
             ],
             "visibility_rules": [
               "$song_bonus|1264071424"
@@ -42,7 +42,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022849",
-              "unlock_wall_run,$chest_keyblade|1263022849"
+              "wr_olympus,$chest_keyblade|1263022849"
             ]
           },
           {
@@ -50,7 +50,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022849",
-              "unlock_wall_run,$chest_keyblade|1263022849"
+              "wr_olympus,$chest_keyblade|1263022849"
             ],
             "visibility_rules": [
               "$song_bonus|1264071425"
@@ -72,14 +72,14 @@
             "name": "Olympus - Chest 31 (Large Chest, Realm of the Gods: Apex)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022850"
+              "wr_olympus,$chest_keyblade|1263022850"
             ]
           },
           {
             "name": "Olympus - Chest 31 (Large Chest, Realm of the Gods: Apex) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022850"
+              "wr_olympus,$chest_keyblade|1263022850"
             ],
             "visibility_rules": [
               "$song_bonus|1264071426"
@@ -102,7 +102,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022851,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022851"
+              "wr_olympus,$chest_keyblade|1263022851"
             ]
           },
           {
@@ -110,7 +110,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022851,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022851"
+              "wr_olympus,$chest_keyblade|1263022851"
             ],
             "visibility_rules": [
               "$song_bonus|1264071427"
@@ -132,14 +132,14 @@
             "name": "Olympus - Chest 25 (Small Chest, Realm of the Gods: Courtyard)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022852"
+              "wr_olympus,$chest_keyblade|1263022852"
             ]
           },
           {
             "name": "Olympus - Chest 25 (Small Chest, Realm of the Gods: Courtyard) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022852"
+              "wr_olympus,$chest_keyblade|1263022852"
             ],
             "visibility_rules": [
               "$song_bonus|1264071428"
@@ -161,14 +161,14 @@
             "name": "Olympus - Chest 26 (Small Chest, Realm of the Gods: Courtyard)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022853"
+              "wr_olympus,$chest_keyblade|1263022853"
             ]
           },
           {
             "name": "Olympus - Chest 26 (Small Chest, Realm of the Gods: Courtyard) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022853"
+              "wr_olympus,$chest_keyblade|1263022853"
             ],
             "visibility_rules": [
               "$song_bonus|1264071429"
@@ -190,14 +190,14 @@
             "name": "Olympus - Chest 27 (Small Chest, Realm of the Gods: Courtyard)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022854"
+              "wr_olympus,$chest_keyblade|1263022854"
             ]
           },
           {
             "name": "Olympus - Chest 27 (Small Chest, Realm of the Gods: Courtyard) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022854"
+              "wr_olympus,$chest_keyblade|1263022854"
             ],
             "visibility_rules": [
               "$song_bonus|1264071430"
@@ -219,14 +219,14 @@
             "name": "Olympus - Chest 28 (Small Chest, Realm of the Gods: Corridors)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022855"
+              "wr_olympus,$chest_keyblade|1263022855"
             ]
           },
           {
             "name": "Olympus - Chest 28 (Small Chest, Realm of the Gods: Corridors) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022855"
+              "wr_olympus,$chest_keyblade|1263022855"
             ],
             "visibility_rules": [
               "$song_bonus|1264071431"
@@ -248,14 +248,14 @@
             "name": "Olympus - Chest 30 (Small Chest, Realm of the Gods: Cloud Ridge)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022856"
+              "wr_olympus,$chest_keyblade|1263022856"
             ]
           },
           {
             "name": "Olympus - Chest 30 (Small Chest, Realm of the Gods: Cloud Ridge) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022856"
+              "wr_olympus,$chest_keyblade|1263022856"
             ],
             "visibility_rules": [
               "$song_bonus|1264071432"
@@ -277,14 +277,14 @@
             "name": "Olympus - Chest 32 (Small Chest, Realm of the Gods: Apex)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022857"
+              "wr_olympus,$chest_keyblade|1263022857"
             ]
           },
           {
             "name": "Olympus - Chest 32 (Small Chest, Realm of the Gods: Apex) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022857"
+              "wr_olympus,$chest_keyblade|1263022857"
             ],
             "visibility_rules": [
               "$song_bonus|1264071433"
@@ -307,7 +307,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022858,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022858"
+              "wr_olympus,$chest_keyblade|1263022858"
             ]
           },
           {
@@ -315,7 +315,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022858,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022858"
+              "wr_olympus,$chest_keyblade|1263022858"
             ],
             "visibility_rules": [
               "$song_bonus|1264071434"
@@ -338,7 +338,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022859,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022859"
+              "wr_olympus,$chest_keyblade|1263022859"
             ]
           },
           {
@@ -346,7 +346,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022859,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022859"
+              "wr_olympus,$chest_keyblade|1263022859"
             ],
             "visibility_rules": [
               "$song_bonus|1264071435"
@@ -369,7 +369,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022860",
-              "unlock_wall_run,$chest_keyblade|1263022860"
+              "wr_olympus,$chest_keyblade|1263022860"
             ]
           },
           {
@@ -377,7 +377,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022860",
-              "unlock_wall_run,$chest_keyblade|1263022860"
+              "wr_olympus,$chest_keyblade|1263022860"
             ],
             "visibility_rules": [
               "$song_bonus|1264071436"
@@ -400,7 +400,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022861",
-              "unlock_wall_run,$chest_keyblade|1263022861"
+              "wr_olympus,$chest_keyblade|1263022861"
             ]
           },
           {
@@ -408,7 +408,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022861",
-              "unlock_wall_run,$chest_keyblade|1263022861"
+              "wr_olympus,$chest_keyblade|1263022861"
             ],
             "visibility_rules": [
               "$song_bonus|1264071437"
@@ -431,7 +431,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022862",
-              "unlock_wall_run,$chest_keyblade|1263022862"
+              "wr_olympus,$chest_keyblade|1263022862"
             ]
           },
           {
@@ -439,7 +439,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022862",
-              "unlock_wall_run,$chest_keyblade|1263022862"
+              "wr_olympus,$chest_keyblade|1263022862"
             ],
             "visibility_rules": [
               "$song_bonus|1264071438"
@@ -462,7 +462,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022863",
-              "unlock_wall_run,$chest_keyblade|1263022863"
+              "wr_olympus,$chest_keyblade|1263022863"
             ]
           },
           {
@@ -470,7 +470,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022863",
-              "unlock_wall_run,$chest_keyblade|1263022863"
+              "wr_olympus,$chest_keyblade|1263022863"
             ],
             "visibility_rules": [
               "$song_bonus|1264071439"
@@ -493,7 +493,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022864",
-              "unlock_wall_run,$chest_keyblade|1263022864"
+              "wr_olympus,$chest_keyblade|1263022864"
             ]
           },
           {
@@ -501,7 +501,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022864",
-              "unlock_wall_run,$chest_keyblade|1263022864"
+              "wr_olympus,$chest_keyblade|1263022864"
             ],
             "visibility_rules": [
               "$song_bonus|1264071440"
@@ -524,7 +524,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022865",
-              "unlock_wall_run,$chest_keyblade|1263022865"
+              "wr_olympus,$chest_keyblade|1263022865"
             ]
           },
           {
@@ -532,7 +532,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022865",
-              "unlock_wall_run,$chest_keyblade|1263022865"
+              "wr_olympus,$chest_keyblade|1263022865"
             ],
             "visibility_rules": [
               "$song_bonus|1264071441"
@@ -554,14 +554,14 @@
             "name": "Olympus - Chest 10 (Small Chest, Mount Olympus: Mountainside)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022866"
+              "wr_olympus,$chest_keyblade|1263022866"
             ]
           },
           {
             "name": "Olympus - Chest 10 (Small Chest, Mount Olympus: Mountainside) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022866"
+              "wr_olympus,$chest_keyblade|1263022866"
             ],
             "visibility_rules": [
               "$song_bonus|1264071442"
@@ -583,14 +583,14 @@
             "name": "Olympus - Chest 11 (Small Chest, Mount Olympus: Summit)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022867"
+              "wr_olympus,$chest_keyblade|1263022867"
             ]
           },
           {
             "name": "Olympus - Chest 11 (Small Chest, Mount Olympus: Summit) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022867"
+              "wr_olympus,$chest_keyblade|1263022867"
             ],
             "visibility_rules": [
               "$song_bonus|1264071443"
@@ -612,14 +612,14 @@
             "name": "Olympus - Chest 12 (Small Chest, Mount Olympus: Mountainside)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022868"
+              "wr_olympus,$chest_keyblade|1263022868"
             ]
           },
           {
             "name": "Olympus - Chest 12 (Small Chest, Mount Olympus: Mountainside) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022868"
+              "wr_olympus,$chest_keyblade|1263022868"
             ],
             "visibility_rules": [
               "$song_bonus|1264071444"
@@ -642,7 +642,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022869,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022869"
+              "wr_olympus,$chest_keyblade|1263022869"
             ]
           },
           {
@@ -650,7 +650,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022869,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022869"
+              "wr_olympus,$chest_keyblade|1263022869"
             ],
             "visibility_rules": [
               "$song_bonus|1264071445"
@@ -673,7 +673,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022870,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022870"
+              "wr_olympus,$chest_keyblade|1263022870"
             ]
           },
           {
@@ -681,7 +681,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022870,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022870"
+              "wr_olympus,$chest_keyblade|1263022870"
             ],
             "visibility_rules": [
               "$song_bonus|1264071446"
@@ -704,7 +704,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022871,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022871"
+              "wr_olympus,$chest_keyblade|1263022871"
             ]
           },
           {
@@ -712,7 +712,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022871,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022871"
+              "wr_olympus,$chest_keyblade|1263022871"
             ],
             "visibility_rules": [
               "$song_bonus|1264071447"
@@ -735,7 +735,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022872,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022872"
+              "wr_olympus,$chest_keyblade|1263022872"
             ]
           },
           {
@@ -743,7 +743,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022872,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022872"
+              "wr_olympus,$chest_keyblade|1263022872"
             ],
             "visibility_rules": [
               "$song_bonus|1264071448"
@@ -766,7 +766,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022873,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022873"
+              "wr_olympus,$chest_keyblade|1263022873"
             ]
           },
           {
@@ -774,7 +774,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022873,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022873"
+              "wr_olympus,$chest_keyblade|1263022873"
             ],
             "visibility_rules": [
               "$song_bonus|1264071449"
@@ -797,7 +797,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022874,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022874"
+              "wr_olympus,$chest_keyblade|1263022874"
             ]
           },
           {
@@ -805,7 +805,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022874,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022874"
+              "wr_olympus,$chest_keyblade|1263022874"
             ],
             "visibility_rules": [
               "$song_bonus|1264071450"
@@ -828,7 +828,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022875,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022875"
+              "wr_olympus,$chest_keyblade|1263022875"
             ]
           },
           {
@@ -836,7 +836,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022875,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022875"
+              "wr_olympus,$chest_keyblade|1263022875"
             ],
             "visibility_rules": [
               "$song_bonus|1264071451"
@@ -859,7 +859,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022876,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022876"
+              "wr_olympus,$chest_keyblade|1263022876"
             ]
           },
           {
@@ -867,7 +867,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022876,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022876"
+              "wr_olympus,$chest_keyblade|1263022876"
             ],
             "visibility_rules": [
               "$song_bonus|1264071452"
@@ -890,7 +890,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022877,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022877"
+              "wr_olympus,$chest_keyblade|1263022877"
             ]
           },
           {
@@ -898,7 +898,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022877,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022877"
+              "wr_olympus,$chest_keyblade|1263022877"
             ],
             "visibility_rules": [
               "$song_bonus|1264071453"
@@ -921,7 +921,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022878,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022878"
+              "wr_olympus,$chest_keyblade|1263022878"
             ]
           },
           {
@@ -929,7 +929,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022878,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022878"
+              "wr_olympus,$chest_keyblade|1263022878"
             ],
             "visibility_rules": [
               "$song_bonus|1264071454"
@@ -952,7 +952,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022879,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022879"
+              "wr_olympus,$chest_keyblade|1263022879"
             ]
           },
           {
@@ -960,7 +960,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022879,$has_any|ability_doubleflight|ability_high_jump",
-              "unlock_wall_run,$chest_keyblade|1263022879"
+              "wr_olympus,$chest_keyblade|1263022879"
             ],
             "visibility_rules": [
               "$song_bonus|1264071455"

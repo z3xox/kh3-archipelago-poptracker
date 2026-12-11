@@ -12,21 +12,21 @@
             "name": "Defeat Rock Troll & Winterhorns in Arendelle - The North Mountain: Gorge",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_arendelle"
             ]
           },
           {
             "name": "Defeat Rock Troll & Winterhorns in Arendelle - The North Mountain: Gorge - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_arendelle"
             ]
           },
           {
             "name": "Defeat Rock Troll & Winterhorns in Arendelle - The North Mountain: Gorge - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_arendelle"
             ]
           }
         ],
@@ -46,21 +46,21 @@
             "name": "The Labyrinth of Ice: Middle Tier Ninjas I",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Middle Tier Ninjas I - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Middle Tier Ninjas I - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run"
+              "wr_arendelle"
             ]
           }
         ],
@@ -80,21 +80,21 @@
             "name": "The Labyrinth of Ice: Lower Tier Ninjas II",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Lower Tier Ninjas II - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Lower Tier Ninjas II - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],
@@ -114,21 +114,21 @@
             "name": "The Labyrinth of Ice: Middle Tier Ninjas III",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Middle Tier Ninjas III - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Middle Tier Ninjas III - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],
@@ -148,21 +148,21 @@
             "name": "The Labyrinth of Ice: Middle Tier Ninjas IV",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Middle Tier Ninjas IV - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "The Labyrinth of Ice: Middle Tier Ninjas IV - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],
@@ -182,21 +182,21 @@
             "name": "Defeat Marshmallow in Arendelle - The North Mountain: Mountain Ridge",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Defeat Marshmallow in Arendelle - The North Mountain: Mountain Ridge - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Defeat Marshmallow in Arendelle - The North Mountain: Mountain Ridge - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],
@@ -216,21 +216,21 @@
             "name": "Frozen Slider Frost Serpents",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Frozen Slider Frost Serpents - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Frozen Slider Frost Serpents - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],
@@ -250,21 +250,21 @@
             "name": "Arendelle - The North Mountain: The Valley of Ice Heartless",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Arendelle - The North Mountain: The Valley of Ice Heartless - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Arendelle - The North Mountain: The Valley of Ice Heartless - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],
@@ -284,28 +284,28 @@
             "name": "Defeat Skoll in Arendelle",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Defeat Skoll in Arendelle - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Defeat Skoll in Arendelle - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           },
           {
             "name": "Arendelle - EVENT_KEYBLADE_007 - RandomizedItem",
             "item_count": 1,
             "access_rules": [
-              "ability_pole_spin,ability_air_slide,unlock_wall_run"
+              "ability_pole_spin,ability_air_slide,wr_arendelle"
             ]
           }
         ],

@@ -83,5 +83,7 @@ end
 
 -- AutoTracking
 if PopVersion and PopVersion >= "0.18.0" then
+    ScriptHost:LoadScript("scripts/autotracking/apworld_tables.lua")
+    ScriptHost:LoadScript("scripts/autotracking/slot_data_compat.lua")
     ScriptHost:LoadScript("scripts/autotracking/autotracking.lua")
 end

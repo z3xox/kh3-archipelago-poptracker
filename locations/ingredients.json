@@ -15,19 +15,22 @@
             "name": "Ingredients - Crab",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "active_caribbean_ingredients"
             ]
           },
           {
             "name": "Ingredients - Scallop",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_ever_after"
             ]
           },
@@ -35,11 +38,11 @@
             "name": "Ingredients - Lobster",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_ever_after",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -71,11 +74,11 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_ever_after",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -90,7 +93,7 @@
             "name": "Ingredients - Pumpkin",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "$portal|kb_favorite_deputy",
               "unlock_wall_run,$portal|kb_ever_after"
             ]
@@ -109,7 +112,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "$portal|kb_nano_gear",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
@@ -120,7 +123,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "$portal|kb_nano_gear",
               "$has_any|ability_doubleflight|unlock_wall_run,$portal|kb_nano_gear",
               "$portal|kb_favorite_deputy",
@@ -142,7 +145,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_crystal_snow",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow"
             ]
           },
@@ -163,7 +166,7 @@
             "name": "Ingredients - Celery",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin",
@@ -176,14 +179,14 @@
             "access_rules": [
               "$portal|kb_ever_after",
               "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
             "name": "Ingredients - Porcini",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
             ]
@@ -194,7 +197,7 @@
             "access_rules": [
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
               "$portal|kb_ever_after",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
             ]
@@ -203,7 +206,7 @@
             "name": "Ingredients - Portobello",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow"
             ]
           },
@@ -212,7 +215,7 @@
             "item_count": 1,
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after",
-              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
             ]
@@ -224,7 +227,7 @@
               "$portal|kb_ever_after",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -233,7 +236,7 @@
             "access_rules": [
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
               "$portal|kb_ever_after",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_ever_after"
             ]
           },
@@ -241,10 +244,10 @@
             "name": "Ingredients - Miller Mushroom",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -252,7 +255,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_favorite_deputy",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -260,7 +263,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_ever_after",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -270,7 +273,7 @@
               "$portal|kb_favorite_deputy",
               "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after",
               "$portal|kb_ever_after",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -278,7 +281,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_ever_after",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_ever_after"
             ]
           },
@@ -288,7 +291,7 @@
             "access_rules": [
               "$portal|kb_favorite_deputy",
               "$portal|kb_ever_after",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_ever_after"
             ]
           },
@@ -297,10 +300,10 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -310,9 +313,9 @@
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
               "$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -320,11 +323,11 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "unlock_wall_run,$portal|kb_happy_gear",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           },
           {
@@ -332,7 +335,7 @@
             "item_count": 1,
             "access_rules": [
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
             ]
@@ -341,7 +344,7 @@
             "name": "Ingredients - Gooseberry",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
               "unlock_wall_run,$portal|kb_crystal_snow"
             ]
@@ -352,7 +355,7 @@
             "access_rules": [
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
             ]
@@ -362,7 +365,7 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
               "unlock_wall_run,$portal|kb_happy_gear"
             ]
@@ -381,7 +384,7 @@
             "access_rules": [
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
               "unlock_wall_run,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_happy_gear"
@@ -479,7 +482,7 @@
             "item_count": 1,
             "access_rules": [
               "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_heros_origin"
             ]
@@ -490,7 +493,7 @@
             "access_rules": [
               "$portal|kb_favorite_deputy",
               "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
               "unlock_wall_run,$portal|kb_heros_origin",
               "unlock_wall_run,$portal|kb_favorite_deputy"
@@ -500,7 +503,7 @@
             "name": "Ingredients - Quail",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
               "$portal|kb_nano_gear"
             ]
           },
@@ -509,8 +512,8 @@
             "item_count": 1,
             "access_rules": [
               "$portal|kb_happy_gear",
-              "$has_any|ability_doubleflight|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
+              "$has_any|ability_doubleflight|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ]
           }
         ],

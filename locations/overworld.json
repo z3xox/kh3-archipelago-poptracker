@@ -3794,7 +3794,7 @@
             "map_locations": [
               {
                 "map": "map_overworld",
-                "x": 306,
+                "x": 308,
                 "y": 47
               }
             ]
@@ -8098,7 +8098,7 @@
               }
             ],
             "visibility_rules": [
-              "active_ingredients_plus"
+              "active_ingredients_plus,active_caribbean_ingredients"
             ]
           },
           {
@@ -9983,10 +9983,6 @@
           {
             "name": "0.2 - Unlock Aqua",
             "ref": "0.2 - Destiny Islands - Bosses & Objectives/0.2 - Unlock Aqua"
-          },
-          {
-            "name": "0.2 - Objective 51: Demon Tide on Critical",
-            "ref": "0.2 - Destiny Islands - Bosses & Objectives/0.2 - Objective 51: Demon Tide on Critical"
           }
         ],
         "map_locations": [

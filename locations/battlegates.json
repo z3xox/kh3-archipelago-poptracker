@@ -15,7 +15,7 @@
             "name": "Olympus - Battlegate 1 - Realm of the Gods: Courtyard - Report",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,unlock_wall_run"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,wr_olympus"
             ]
           }
         ],
@@ -35,7 +35,7 @@
             "name": "Olympus - Battlegate 2 - Realm of the Gods: Apex - Report",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,unlock_wall_run"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,wr_olympus"
             ]
           }
         ],
@@ -82,14 +82,14 @@
             "name": "Toy Box - Battlegate 4 - Galaxy Toys: Kid Korral - Report",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_wall_run"
+              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,wr_toy_box"
             ]
           },
           {
             "name": "Toy Box - Battlegate 4 - Galaxy Toys: Kid Korral - Reward",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_wall_run"
+              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,wr_toy_box"
             ]
           }
         ],
@@ -109,14 +109,14 @@
             "name": "Toy Box - Battlegate 5 - Galaxy Toys: Main Floor: 1F - Report",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_wall_run"
+              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,wr_toy_box"
             ]
           },
           {
             "name": "Toy Box - Battlegate 5 - Galaxy Toys: Main Floor: 1F - Reward",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_wall_run"
+              "$portal|kb_favorite_deputy,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,wr_toy_box"
             ]
           }
         ],
@@ -136,7 +136,7 @@
             "name": "Kingdom of Corona - Battlegate 6 - The Forest: Wetlands - Report",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           }
         ],
@@ -156,7 +156,7 @@
             "name": "Kingdom of Corona - Battlegate 7 - The Forest: Hills - Report",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           }
         ],
@@ -177,7 +177,7 @@
             "item_count": 1,
             "access_rules": [
               "^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_happy_gear,ability_doubleflight,ability_superjump,ability_wall_kick",
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_happy_gear,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_happy_gear,wr_monstropolis,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           }
         ],
@@ -197,7 +197,7 @@
             "name": "Arendelle - Battlegate 9 - The Labyrinth of Ice: Middle Tier - Report",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_crystal_snow,ability_pole_spin,unlock_wall_run"
+              "^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_crystal_snow,ability_pole_spin,wr_arendelle"
             ]
           }
         ],
@@ -277,7 +277,7 @@
             "name": "Keyblade Graveyard - Battlegate 13 - The Badlands - Report",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,unlock_wall_run,unlock_attraction_flow"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,wr_keyblade_graveyard,unlock_attraction_flow"
             ]
           }
         ],
@@ -297,7 +297,7 @@
             "name": "Olympus - Battlegate 1 - Realm of the Gods: Courtyard - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,unlock_wall_run"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,wr_olympus"
             ]
           }
         ],
@@ -317,7 +317,7 @@
             "name": "Olympus - Battlegate 2 - Realm of the Gods: Apex - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,unlock_wall_run"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_heros_origin,wr_olympus"
             ]
           }
         ],
@@ -337,7 +337,7 @@
             "name": "Kingdom of Corona - Battlegate 6 - The Forest: Wetlands - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           }
         ],
@@ -357,7 +357,7 @@
             "name": "Kingdom of Corona - Battlegate 7 - The Forest: Hills - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           }
         ],
@@ -378,7 +378,7 @@
             "item_count": 1,
             "access_rules": [
               "^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_happy_gear,ability_doubleflight,ability_superjump,ability_wall_kick",
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_happy_gear,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_happy_gear,wr_monstropolis,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           }
         ],
@@ -398,7 +398,7 @@
             "name": "Arendelle - Battlegate 9 - The Labyrinth of Ice: Middle Tier - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_crystal_snow,ability_pole_spin,unlock_wall_run"
+              "^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_crystal_snow,ability_pole_spin,wr_arendelle"
             ]
           }
         ],
@@ -478,7 +478,7 @@
             "name": "Keyblade Graveyard - Battlegate 13 - The Badlands - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,unlock_wall_run,unlock_attraction_flow"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,wr_keyblade_graveyard,unlock_attraction_flow"
             ]
           }
         ],
@@ -498,7 +498,7 @@
             "name": "Keyblade Graveyard - Battlegate 14 - The Badlands - Reward",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,unlock_wall_run,unlock_attraction_flow"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,wr_keyblade_graveyard,unlock_attraction_flow"
             ]
           }
         ],
@@ -518,7 +518,7 @@
             "name": "Keyblade Graveyard - Battlegate 0",
             "item_count": 1,
             "access_rules": [
-              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,unlock_wall_run,unlock_attraction_flow"
+              "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_starlight,wr_keyblade_graveyard,unlock_attraction_flow"
             ]
           }
         ],

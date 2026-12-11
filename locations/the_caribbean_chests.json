@@ -215,14 +215,14 @@
             "name": "The Caribbean - Chest 10 (Large Chest, Isla Verdemontana)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023001"
+              "wr_the_caribbean,$chest_keyblade|1263023001"
             ]
           },
           {
             "name": "The Caribbean - Chest 10 (Large Chest, Isla Verdemontana) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023001"
+              "wr_the_caribbean,$chest_keyblade|1263023001"
             ],
             "visibility_rules": [
               "$song_bonus|1264071577"
@@ -302,14 +302,14 @@
             "name": "The Caribbean - Chest 6 (Large Chest, Isla de los Mastiles)",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263023004,$has_any|ability_air_slide|ability_glide|unlock_wall_run"
+              "$chest_keyblade|1263023004,$has_any|ability_air_slide|ability_glide|wr_the_caribbean"
             ]
           },
           {
             "name": "The Caribbean - Chest 6 (Large Chest, Isla de los Mastiles) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263023004,$has_any|ability_air_slide|ability_glide|unlock_wall_run"
+              "$chest_keyblade|1263023004,$has_any|ability_air_slide|ability_glide|wr_the_caribbean"
             ],
             "visibility_rules": [
               "$song_bonus|1264071580"
@@ -651,7 +651,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263023020",
-              "unlock_wall_run,$chest_keyblade|1263023020"
+              "wr_the_caribbean,$chest_keyblade|1263023020"
             ]
           },
           {
@@ -659,7 +659,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263023020",
-              "unlock_wall_run,$chest_keyblade|1263023020"
+              "wr_the_caribbean,$chest_keyblade|1263023020"
             ],
             "visibility_rules": [
               "$song_bonus|1264071596"
@@ -682,7 +682,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023021",
-              "unlock_wall_run,$chest_keyblade|1263023021,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023021,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -690,7 +690,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023021",
-              "unlock_wall_run,$chest_keyblade|1263023021,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023021,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071597"
@@ -799,14 +799,14 @@
             "name": "The Caribbean - Chest 25 (Small Chest, Isla Verdemontana)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023030"
+              "wr_the_caribbean,$chest_keyblade|1263023030"
             ]
           },
           {
             "name": "The Caribbean - Chest 25 (Small Chest, Isla Verdemontana) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023030"
+              "wr_the_caribbean,$chest_keyblade|1263023030"
             ],
             "visibility_rules": [
               "$song_bonus|1264071606"
@@ -950,7 +950,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023038",
-              "unlock_wall_run,$chest_keyblade|1263023038,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023038,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -958,7 +958,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023038",
-              "unlock_wall_run,$chest_keyblade|1263023038,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023038,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071614"
@@ -969,7 +969,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023039",
-              "unlock_wall_run,$chest_keyblade|1263023039,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023039,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -977,7 +977,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023039",
-              "unlock_wall_run,$chest_keyblade|1263023039,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023039,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071615"
@@ -988,7 +988,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023040",
-              "unlock_wall_run,$chest_keyblade|1263023040,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023040,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -996,7 +996,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023040",
-              "unlock_wall_run,$chest_keyblade|1263023040,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023040,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071616"
@@ -1007,7 +1007,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023041",
-              "unlock_wall_run,$chest_keyblade|1263023041,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023041,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1015,7 +1015,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023041",
-              "unlock_wall_run,$chest_keyblade|1263023041,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023041,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071617"
@@ -1026,7 +1026,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023042",
-              "unlock_wall_run,$chest_keyblade|1263023042,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023042,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1034,7 +1034,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023042",
-              "unlock_wall_run,$chest_keyblade|1263023042,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023042,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071618"
@@ -1045,7 +1045,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023043",
-              "unlock_wall_run,$chest_keyblade|1263023043,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023043,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1053,7 +1053,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023043",
-              "unlock_wall_run,$chest_keyblade|1263023043,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023043,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071619"
@@ -1064,7 +1064,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023044",
-              "unlock_wall_run,$chest_keyblade|1263023044,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023044,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1072,7 +1072,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023044",
-              "unlock_wall_run,$chest_keyblade|1263023044,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023044,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071620"
@@ -1083,7 +1083,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023045",
-              "unlock_wall_run,$chest_keyblade|1263023045,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023045,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1091,7 +1091,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023045",
-              "unlock_wall_run,$chest_keyblade|1263023045,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023045,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071621"
@@ -1114,7 +1114,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023036",
-              "unlock_wall_run,$chest_keyblade|1263023036,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023036,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1122,7 +1122,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023036",
-              "unlock_wall_run,$chest_keyblade|1263023036,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023036,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071612"
@@ -1133,7 +1133,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023037",
-              "unlock_wall_run,$chest_keyblade|1263023037,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023037,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ]
           },
           {
@@ -1141,7 +1141,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023037",
-              "unlock_wall_run,$chest_keyblade|1263023037,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+              "wr_the_caribbean,$chest_keyblade|1263023037,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
               "$song_bonus|1264071613"
@@ -1369,14 +1369,14 @@
             "name": "The Caribbean - Chest 5 (Small Chest, Isla de los Mastiles: Underwater Alcove)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023017"
+              "wr_the_caribbean,$chest_keyblade|1263023017"
             ]
           },
           {
             "name": "The Caribbean - Chest 5 (Small Chest, Isla de los Mastiles: Underwater Alcove) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023017"
+              "wr_the_caribbean,$chest_keyblade|1263023017"
             ],
             "visibility_rules": [
               "$song_bonus|1264071593"
@@ -1386,14 +1386,14 @@
             "name": "The Caribbean - Chest 23 (Small Chest, Isla de los Mastiles: Underwater Alcove)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023027"
+              "wr_the_caribbean,$chest_keyblade|1263023027"
             ]
           },
           {
             "name": "The Caribbean - Chest 23 (Small Chest, Isla de los Mastiles: Underwater Alcove) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023027"
+              "wr_the_caribbean,$chest_keyblade|1263023027"
             ],
             "visibility_rules": [
               "$song_bonus|1264071603"
@@ -1403,14 +1403,14 @@
             "name": "The Caribbean - Chest 24 (Small Chest, Isla de los Mastiles: Underwater Alcove)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023028"
+              "wr_the_caribbean,$chest_keyblade|1263023028"
             ]
           },
           {
             "name": "The Caribbean - Chest 24 (Small Chest, Isla de los Mastiles: Underwater Alcove) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263023028"
+              "wr_the_caribbean,$chest_keyblade|1263023028"
             ],
             "visibility_rules": [
               "$song_bonus|1264071604"

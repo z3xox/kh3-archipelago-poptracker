@@ -41,8 +41,10 @@ end
 
 -- Groups hidden when their setting is off: {layout key, setting, code}.
 OPTION_GROUPS = {
-    {"group_party_members", "portal_unlocks_setting", "portal_party"},
+    {"group_party_members", "portal_unlocks_setting", "party_portals_shown"},
     {"group_gummi_space", "space_setting", "active_space"},
+    {"group_wall_runs", "wall_run_mode_setting", "wall_run_split"},
+    {"group_playable_characters", "ally_characters_setting", "active_ally_characters"},
 }
 
 function update_option_groups()
@@ -195,10 +197,19 @@ PORTAL_PARTY_BY_KEYBLADE = {
     kb_oathkeeper      = {"party_riku"},
 }
 
+local function partyOpens(keyblade)
+    local party = PORTAL_PARTY_BY_KEYBLADE[keyblade]
+    return party ~= nil and countCodes(party) > 0
+end
+
+-- Mixed portals: MIXED_PARTY_PORTALS comes from slot_data; offline either one opens the world.
 local function portalOpen(keyblade)
-    if hasCode("portal_party") then
-        local party = PORTAL_PARTY_BY_KEYBLADE[keyblade]
-        return party ~= nil and countCodes(party) > 0
+    if hasCode("portal_party") then return partyOpens(keyblade) end
+    if hasCode("portal_mixed") then
+        if next(MIXED_PARTY_PORTALS or {}) == nil then
+            return hasCode(keyblade) or partyOpens(keyblade)
+        end
+        if MIXED_PARTY_PORTALS[keyblade] then return partyOpens(keyblade) end
     end
     return hasCode(keyblade)
 end
@@ -419,7 +430,7 @@ end
 -- Level Ups
 -- ============================================================
 
--- Worlds that give XP
+-- Worlds that give XP; Kingdom Hearts 0.2 counts when active and the Dark World portal opens.
 XP_SOURCE_WORLDS = {
     {world = "The Caribbean",     keyblade = "kb_wheel_of_fate"},
     {world = "Arendelle",         keyblade = "kb_crystal_snow"},
@@ -427,30 +438,24 @@ XP_SOURCE_WORLDS = {
     {world = "San Fransokyo",     keyblade = "kb_nano_gear"},
     {world = "Monstropolis",      keyblade = "kb_happy_gear"},
     {world = "Toy Box",           keyblade = "kb_favorite_deputy"},
-    {world = "Twilight Town",     keyblade = "kb_shooting_star"},
+    {world = "Kingdom Hearts 0.2", keyblade = "kb_oblivion", code = "active_kh02"},
 }
-
--- Highest level reachable with 1, 2, ... XP worlds
-LEVEL_CAPS = {3, 5, 8, 12, 15, 19, 22}
 
 function count_reachable_xp_sources(min_level)
     min_level = min_level or LEVEL_NORMAL
     local count = 0
     for _, entry in ipairs(XP_SOURCE_WORLDS) do
-        if worldLevel(entry.world, entry.keyblade) >= min_level then
+        if (entry.code == nil or hasCode(entry.code))
+                and worldLevel(entry.world, entry.keyblade) >= min_level then
             count = count + 1
         end
     end
     return count
 end
 
+-- Every level only needs one XP world.
 function required_xp_sources_for_level(level)
-    local total = #XP_SOURCE_WORLDS
-    if level < 2 then return total end
-    for required, cap in ipairs(LEVEL_CAPS) do
-        if level <= cap then return required end
-    end
-    return total
+    return 1
 end
 
 -- $can_reach_level|N
@@ -481,36 +486,36 @@ end
 
 -- One entry per photographable spot, by global id
 LUCKY_EMBLEM_SPOTS = {
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Toy Box",keyblade="kb_favorite_deputy",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}}}},
+    {world="Olympus",keyblade="kb_heros_origin",routes={{{codes={"wr_olympus"},count=1}}}},
+    {world="Toy Box",keyblade="kb_favorite_deputy",routes={{{codes={"wr_toy_box"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
-    {world="Toy Box",keyblade="kb_favorite_deputy",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_high_jump"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Toy Box",keyblade="kb_favorite_deputy",routes={{{codes={"wr_toy_box"},count=1}},{{codes={"ability_high_jump"},count=1},{codes={"ability_doubleflight"},count=1}}}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
-    {world="Toy Box",keyblade="kb_favorite_deputy",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_high_jump"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Toy Box",keyblade="kb_favorite_deputy",routes={{{codes={"wr_toy_box"},count=1}},{{codes={"ability_high_jump"},count=1},{codes={"ability_doubleflight"},count=1}}}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
     {world="Toy Box",keyblade="kb_favorite_deputy",routes={}},
-    {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"unlock_wall_run"},count=1}}}},
+    {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"wr_the_caribbean"},count=1}}}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1}}}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={}},
-    {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_glide"},count=1},{codes={"unlock_wall_run"},count=1}},{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"aero"},count=1},{codes={"unlock_magic"},count=1}}}},
-    {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_glide"},count=1},{codes={"unlock_wall_run"},count=1}},{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"aero"},count=1},{codes={"unlock_magic"},count=1}}}},
+    {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_glide"},count=1},{codes={"wr_the_caribbean"},count=1}},{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_the_caribbean"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"aero"},count=1},{codes={"unlock_magic"},count=1}}}},
+    {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_glide"},count=1},{codes={"wr_the_caribbean"},count=1}},{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_the_caribbean"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"aero"},count=1},{codes={"unlock_magic"},count=1}}}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={}},
     {world="The Caribbean",keyblade="kb_wheel_of_fate",routes={}},
@@ -526,28 +531,28 @@ LUCKY_EMBLEM_SPOTS = {
     {world="Monstropolis",keyblade="kb_happy_gear",routes={}},
     {world="Monstropolis",keyblade="kb_happy_gear",routes={}},
     {world="Monstropolis",keyblade="kb_happy_gear",routes={}},
-    {world="Monstropolis",keyblade="kb_happy_gear",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
-    {world="Monstropolis",keyblade="kb_happy_gear",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
+    {world="Monstropolis",keyblade="kb_happy_gear",routes={{{codes={"wr_monstropolis"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Monstropolis",keyblade="kb_happy_gear",routes={{{codes={"wr_monstropolis"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
     {world="Kingdom of Corona",keyblade="kb_ever_after",routes={}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"unlock_wall_run"},count=1},{codes={"ability_pole_spin"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1},{codes={"ability_pole_spin"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
-    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"unlock_wall_run"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Kingdom of Corona",keyblade="kb_ever_after",routes={{{codes={"wr_kingdom_of_corona"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"wr_arendelle"},count=1},{codes={"ability_pole_spin"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1},{codes={"ability_pole_spin"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
+    {world="Arendelle",keyblade="kb_crystal_snow",routes={{{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_pole_spin"},count=1},{codes={"ability_air_slide"},count=1},{codes={"wr_arendelle"},count=1}}}},
     {world="San Fransokyo",keyblade="kb_nano_gear",routes={}},
     {world="San Fransokyo",keyblade="kb_nano_gear",routes={}},
     {world="San Fransokyo",keyblade="kb_nano_gear",routes={}},
@@ -561,11 +566,11 @@ LUCKY_EMBLEM_SPOTS = {
     {world="San Fransokyo",keyblade="kb_nano_gear",routes={}},
     {world="Twilight Town",keyblade="kb_shooting_star",routes={}},
     {world="Twilight Town",keyblade="kb_shooting_star",routes={}},
-    {world="Twilight Town",keyblade="kb_shooting_star",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Twilight Town",keyblade="kb_shooting_star",routes={{{codes={"wr_twilight_town"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
     {world="Twilight Town",keyblade="kb_shooting_star",routes={}},
-    {world="Twilight Town",keyblade="kb_shooting_star",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Twilight Town",keyblade="kb_shooting_star",routes={{{codes={"wr_twilight_town"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
     {world="Twilight Town",keyblade="kb_shooting_star",routes={}},
-    {world="Twilight Town",keyblade="kb_shooting_star",routes={{{codes={"unlock_wall_run"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
+    {world="Twilight Town",keyblade="kb_shooting_star",routes={{{codes={"wr_twilight_town"},count=1}},{{codes={"ability_superjump"},count=1},{codes={"ability_doubleflight","ability_high_jump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"ability_air_slide"},count=1}}}},
     {world="Twilight Town",keyblade="kb_shooting_star",routes={}},
     {world="Twilight Town",keyblade="kb_shooting_star",routes={}},
     {world="100 Acre Wood",keyblade=nil,routes={}},
@@ -656,12 +661,12 @@ end
 
 -- A world is completed once its final fight is in logic.
 COLISEUM_WORLD_COMPLETION = {
-    ["Olympus"]           = {keyblade="kb_heros_origin", routes={{{codes={"unlock_wall_run"},count=1}}}},
+    ["Olympus"]           = {keyblade="kb_heros_origin", routes={{{codes={"wr_olympus"},count=1}}}},
     ["Twilight Town"]     = {keyblade="kb_shooting_star", routes={}},
-    ["Toy Box"]           = {keyblade="kb_favorite_deputy", routes={{{codes={"unlock_wall_run"},count=1}}}},
-    ["Kingdom of Corona"] = {keyblade="kb_ever_after", routes={{{codes={"unlock_wall_run"},count=1},{codes={"ability_air_slide","ability_block","ability_dodge_roll"},count=2,combat=true}}}},
-    ["Monstropolis"]      = {keyblade="kb_happy_gear", routes={{{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1},{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"unlock_magic"},count=1,combat=true},{codes={"ability_block","ability_dodge_roll"},count=1,combat=true}},{{codes={"unlock_magic"},count=1,combat=true},{codes={"unlock_wall_run"},count=1},{codes={"ability_air_slide","ability_block","ability_dodge_roll"},count=2,combat=true}}}},
-    ["Arendelle"]         = {keyblade="kb_crystal_snow", routes={{{codes={"ability_air_slide"},count=1},{codes={"ability_pole_spin"},count=1},{codes={"unlock_wall_run"},count=1}}}},
+    ["Toy Box"]           = {keyblade="kb_favorite_deputy", routes={{{codes={"wr_toy_box"},count=1}}}},
+    ["Kingdom of Corona"] = {keyblade="kb_ever_after", routes={{{codes={"wr_kingdom_of_corona"},count=1},{codes={"ability_air_slide","ability_block","ability_dodge_roll"},count=2,combat=true}}}},
+    ["Monstropolis"]      = {keyblade="kb_happy_gear", routes={{{codes={"ability_air_slide"},count=1},{codes={"ability_doubleflight"},count=1},{codes={"ability_superjump"},count=1},{codes={"ability_wall_kick"},count=1},{codes={"unlock_magic"},count=1,combat=true},{codes={"ability_block","ability_dodge_roll"},count=1,combat=true}},{{codes={"unlock_magic"},count=1,combat=true},{codes={"wr_monstropolis"},count=1},{codes={"ability_air_slide","ability_block","ability_dodge_roll"},count=2,combat=true}}}},
+    ["Arendelle"]         = {keyblade="kb_crystal_snow", routes={{{codes={"ability_air_slide"},count=1},{codes={"ability_pole_spin"},count=1},{codes={"wr_arendelle"},count=1}}}},
     ["The Caribbean"]     = {keyblade="kb_wheel_of_fate", routes={}},
     ["San Fransokyo"]     = {keyblade="kb_nano_gear", routes={{{codes={"ability_pole_spin"},count=1},{codes={"fire"},count=1},{codes={"thunder"},count=1},{codes={"unlock_magic"},count=1},{codes={"blizzard","water"},count=1}}}},
 }

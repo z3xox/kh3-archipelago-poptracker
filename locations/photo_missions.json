@@ -193,7 +193,7 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Monstropolis,^$combat|ability_block|ability_dodge_roll|cure|unlock_magic,ability_air_slide,$portal|kb_happy_gear,ability_doubleflight,ability_superjump,ability_wall_kick",
-              "^$can_complete_coliseum_worlds|Monstropolis,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_happy_gear,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$can_complete_coliseum_worlds|Monstropolis,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,$portal|kb_happy_gear,wr_monstropolis,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ],
             "visibility_rules": [
               "$photo_mission_shown|Monstropolis"

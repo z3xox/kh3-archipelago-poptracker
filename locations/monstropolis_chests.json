@@ -71,7 +71,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022949",
-              "unlock_wall_run,$chest_keyblade|1263022949"
+              "wr_monstropolis,$chest_keyblade|1263022949"
             ]
           },
           {
@@ -79,7 +79,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022949",
-              "unlock_wall_run,$chest_keyblade|1263022949"
+              "wr_monstropolis,$chest_keyblade|1263022949"
             ],
             "visibility_rules": [
               "$song_bonus|1264071525"
@@ -392,7 +392,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022960",
-              "unlock_wall_run,$chest_keyblade|1263022960"
+              "wr_monstropolis,$chest_keyblade|1263022960"
             ]
           },
           {
@@ -400,7 +400,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022960",
-              "unlock_wall_run,$chest_keyblade|1263022960"
+              "wr_monstropolis,$chest_keyblade|1263022960"
             ],
             "visibility_rules": [
               "$song_bonus|1264071536"
@@ -423,7 +423,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022961",
-              "unlock_wall_run,$chest_keyblade|1263022961"
+              "wr_monstropolis,$chest_keyblade|1263022961"
             ]
           },
           {
@@ -431,7 +431,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022961",
-              "unlock_wall_run,$chest_keyblade|1263022961"
+              "wr_monstropolis,$chest_keyblade|1263022961"
             ],
             "visibility_rules": [
               "$song_bonus|1264071537"
@@ -454,7 +454,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022962",
-              "unlock_wall_run,$chest_keyblade|1263022962"
+              "wr_monstropolis,$chest_keyblade|1263022962"
             ]
           },
           {
@@ -462,7 +462,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022962",
-              "unlock_wall_run,$chest_keyblade|1263022962"
+              "wr_monstropolis,$chest_keyblade|1263022962"
             ],
             "visibility_rules": [
               "$song_bonus|1264071538"
@@ -485,7 +485,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,^$combat|unlock_magic,$chest_keyblade|1263022963,^$combat_any|ability_block|ability_dodge_roll",
-              "^$combat|unlock_magic,unlock_wall_run,$chest_keyblade|1263022963,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|unlock_magic,wr_monstropolis,$chest_keyblade|1263022963,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
@@ -493,7 +493,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,^$combat|unlock_magic,$chest_keyblade|1263022963,^$combat_any|ability_block|ability_dodge_roll",
-              "^$combat|unlock_magic,unlock_wall_run,$chest_keyblade|1263022963,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "^$combat|unlock_magic,wr_monstropolis,$chest_keyblade|1263022963,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ],
             "visibility_rules": [
               "$song_bonus|1264071539"
@@ -603,7 +603,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022967",
-              "unlock_wall_run,$chest_keyblade|1263022967"
+              "wr_monstropolis,$chest_keyblade|1263022967"
             ]
           },
           {
@@ -611,7 +611,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022967",
-              "unlock_wall_run,$chest_keyblade|1263022967"
+              "wr_monstropolis,$chest_keyblade|1263022967"
             ],
             "visibility_rules": [
               "$song_bonus|1264071543"
@@ -634,7 +634,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022968,^$combat_any|ability_block|ability_dodge_roll",
-              "unlock_wall_run,$chest_keyblade|1263022968,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "wr_monstropolis,$chest_keyblade|1263022968,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
@@ -642,7 +642,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263022968,^$combat_any|ability_block|ability_dodge_roll",
-              "unlock_wall_run,$chest_keyblade|1263022968,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "wr_monstropolis,$chest_keyblade|1263022968,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ],
             "visibility_rules": [
               "$song_bonus|1264071544"

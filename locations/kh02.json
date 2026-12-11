@@ -1449,16 +1449,6 @@
         "visibility_rules": [
           "active_kh02,active_ally_characters"
         ]
-      },
-      {
-        "name": "0.2 - Objective 51: Demon Tide on Critical",
-        "item_count": 1,
-        "access_rules": [
-          "active_kh02,active_kh02_challenges,$portal|kb_oblivion"
-        ],
-        "visibility_rules": [
-          "active_kh02,active_kh02_challenges"
-        ]
       }
     ]
   }

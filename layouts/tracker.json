@@ -179,6 +179,16 @@
             "type": "layout",
             "key": "group_party_members",
             "dock": "top"
+          },
+          {
+            "type": "layout",
+            "key": "group_playable_characters",
+            "dock": "top"
+          },
+          {
+            "type": "layout",
+            "key": "group_wall_runs",
+            "dock": "top"
           }
         ]
       }

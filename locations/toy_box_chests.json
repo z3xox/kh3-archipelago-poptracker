@@ -100,7 +100,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022893",
-              "unlock_wall_run,$chest_keyblade|1263022893"
+              "wr_toy_box,$chest_keyblade|1263022893"
             ]
           },
           {
@@ -108,7 +108,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022893",
-              "unlock_wall_run,$chest_keyblade|1263022893"
+              "wr_toy_box,$chest_keyblade|1263022893"
             ],
             "visibility_rules": [
               "$song_bonus|1264071469"
@@ -131,7 +131,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022894",
-              "unlock_wall_run,$chest_keyblade|1263022894"
+              "wr_toy_box,$chest_keyblade|1263022894"
             ]
           },
           {
@@ -139,7 +139,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022894",
-              "unlock_wall_run,$chest_keyblade|1263022894"
+              "wr_toy_box,$chest_keyblade|1263022894"
             ],
             "visibility_rules": [
               "$song_bonus|1264071470"
@@ -190,7 +190,7 @@
             "name": "Toy Box - Chest 3 (Small Chest, Andy's House)",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022896,$has_any|ability_doubleflight|unlock_wall_run",
+              "$chest_keyblade|1263022896,$has_any|ability_doubleflight|wr_toy_box",
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022896",
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263022896"
             ]
@@ -199,7 +199,7 @@
             "name": "Toy Box - Chest 3 (Small Chest, Andy's House) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022896,$has_any|ability_doubleflight|unlock_wall_run",
+              "$chest_keyblade|1263022896,$has_any|ability_doubleflight|wr_toy_box",
               "ability_air_slide,ability_superjump,ability_wall_kick,$chest_keyblade|1263022896",
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263022896"
             ],
@@ -368,14 +368,14 @@
             "name": "Toy Box - Chest 10 (Small Chest, Galaxy Toys: Action Figures)",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022902,$has_any|ability_doubleflight|unlock_wall_run"
+              "$chest_keyblade|1263022902,$has_any|ability_doubleflight|wr_toy_box"
             ]
           },
           {
             "name": "Toy Box - Chest 10 (Small Chest, Galaxy Toys: Action Figures) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022902,$has_any|ability_doubleflight|unlock_wall_run"
+              "$chest_keyblade|1263022902,$has_any|ability_doubleflight|wr_toy_box"
             ],
             "visibility_rules": [
               "$song_bonus|1264071478"
@@ -398,7 +398,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022903",
-              "unlock_wall_run,$chest_keyblade|1263022903"
+              "wr_toy_box,$chest_keyblade|1263022903"
             ]
           },
           {
@@ -406,7 +406,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022903",
-              "unlock_wall_run,$chest_keyblade|1263022903"
+              "wr_toy_box,$chest_keyblade|1263022903"
             ],
             "visibility_rules": [
               "$song_bonus|1264071479"
@@ -429,7 +429,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022904",
-              "unlock_wall_run,$chest_keyblade|1263022904"
+              "wr_toy_box,$chest_keyblade|1263022904"
             ]
           },
           {
@@ -437,7 +437,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022904",
-              "unlock_wall_run,$chest_keyblade|1263022904"
+              "wr_toy_box,$chest_keyblade|1263022904"
             ],
             "visibility_rules": [
               "$song_bonus|1264071480"
@@ -460,7 +460,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022905",
-              "unlock_wall_run,$chest_keyblade|1263022905"
+              "wr_toy_box,$chest_keyblade|1263022905"
             ]
           },
           {
@@ -468,7 +468,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022905",
-              "unlock_wall_run,$chest_keyblade|1263022905"
+              "wr_toy_box,$chest_keyblade|1263022905"
             ],
             "visibility_rules": [
               "$song_bonus|1264071481"
@@ -491,7 +491,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022906",
-              "unlock_wall_run,$chest_keyblade|1263022906"
+              "wr_toy_box,$chest_keyblade|1263022906"
             ]
           },
           {
@@ -499,7 +499,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022906",
-              "unlock_wall_run,$chest_keyblade|1263022906"
+              "wr_toy_box,$chest_keyblade|1263022906"
             ],
             "visibility_rules": [
               "$song_bonus|1264071482"
@@ -522,7 +522,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022907",
-              "unlock_wall_run,$chest_keyblade|1263022907"
+              "wr_toy_box,$chest_keyblade|1263022907"
             ]
           },
           {
@@ -530,7 +530,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022907",
-              "unlock_wall_run,$chest_keyblade|1263022907"
+              "wr_toy_box,$chest_keyblade|1263022907"
             ],
             "visibility_rules": [
               "$song_bonus|1264071483"
@@ -553,7 +553,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022908",
-              "unlock_wall_run,$chest_keyblade|1263022908"
+              "wr_toy_box,$chest_keyblade|1263022908"
             ]
           },
           {
@@ -561,7 +561,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022908",
-              "unlock_wall_run,$chest_keyblade|1263022908"
+              "wr_toy_box,$chest_keyblade|1263022908"
             ],
             "visibility_rules": [
               "$song_bonus|1264071484"
@@ -583,7 +583,7 @@
             "name": "Toy Box - Chest 18 (Small Chest, Babies and Toddlers: Outdoors)",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022909,$has_any|ability_air_slide|unlock_wall_run",
+              "$chest_keyblade|1263022909,$has_any|ability_air_slide|wr_toy_box",
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263022909"
             ]
           },
@@ -591,7 +591,7 @@
             "name": "Toy Box - Chest 18 (Small Chest, Babies and Toddlers: Outdoors) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022909,$has_any|ability_air_slide|unlock_wall_run",
+              "$chest_keyblade|1263022909,$has_any|ability_air_slide|wr_toy_box",
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263022909"
             ],
             "visibility_rules": [
@@ -644,7 +644,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022911",
-              "unlock_wall_run,$chest_keyblade|1263022911"
+              "wr_toy_box,$chest_keyblade|1263022911"
             ]
           },
           {
@@ -652,7 +652,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022911",
-              "unlock_wall_run,$chest_keyblade|1263022911"
+              "wr_toy_box,$chest_keyblade|1263022911"
             ],
             "visibility_rules": [
               "$song_bonus|1264071487"
@@ -675,7 +675,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022912",
-              "unlock_wall_run,$chest_keyblade|1263022912"
+              "wr_toy_box,$chest_keyblade|1263022912"
             ]
           },
           {
@@ -683,7 +683,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022912",
-              "unlock_wall_run,$chest_keyblade|1263022912"
+              "wr_toy_box,$chest_keyblade|1263022912"
             ],
             "visibility_rules": [
               "$song_bonus|1264071488"
@@ -706,7 +706,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022913",
-              "unlock_wall_run,$chest_keyblade|1263022913"
+              "wr_toy_box,$chest_keyblade|1263022913"
             ]
           },
           {
@@ -714,7 +714,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022913",
-              "unlock_wall_run,$chest_keyblade|1263022913"
+              "wr_toy_box,$chest_keyblade|1263022913"
             ],
             "visibility_rules": [
               "$song_bonus|1264071489"
@@ -737,7 +737,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022914",
-              "unlock_wall_run,$chest_keyblade|1263022914"
+              "wr_toy_box,$chest_keyblade|1263022914"
             ]
           },
           {
@@ -745,7 +745,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022914",
-              "unlock_wall_run,$chest_keyblade|1263022914"
+              "wr_toy_box,$chest_keyblade|1263022914"
             ],
             "visibility_rules": [
               "$song_bonus|1264071490"
@@ -768,7 +768,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022915",
-              "unlock_wall_run,$chest_keyblade|1263022915"
+              "wr_toy_box,$chest_keyblade|1263022915"
             ]
           },
           {
@@ -776,7 +776,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$chest_keyblade|1263022915",
-              "unlock_wall_run,$chest_keyblade|1263022915"
+              "wr_toy_box,$chest_keyblade|1263022915"
             ],
             "visibility_rules": [
               "$song_bonus|1264071491"

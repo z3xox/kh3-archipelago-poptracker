@@ -21,14 +21,13 @@ Apworld downloads: https://ap.aesais.net/games/kingdom-hearts-iii (betas: https:
 | 0.4.6 | 0.16.x (alpha) |
 
 ## Logic
-Access rules follow the KH3 apworld (2.0.0): world portals (keyblades, or party
-members with Portal Unlocks), the tier-one keyblade gate of Data Battles,
-Twilight Town and Caribbean combat gates, the movement and combat requirements
-of each check, Chestsanity keyblades (Roxas opening Oblivion and Oathkeeper chests
-with Roxas Chestsanity), Gummi space ships, and the goal items for
-the final door, with the Worlds Required of the seed. Allies unlocked as
-playable characters (Kairi, Roxas, Riku, Aqua) count as Doubleflight and Air
-Slide, as in the apworld.
+Access rules follow the KH3 apworld (2.0.5): world portals (keyblades, party
+members, or a mix of both per world with Portal Unlocks), the tier-one keyblade
+gate of Data Battles, Twilight Town and Caribbean combat gates, the movement and
+combat requirements of each check (with one Wall Run unlock per world when Wall
+Run is split), Chestsanity keyblades (Roxas opening Oblivion and Oathkeeper chests
+with Roxas Chestsanity), Gummi space ships, and the goal items for the final
+door, with the Worlds Required of the seed.
 
 A check that only misses combat abilities shows yellow (sequence break) instead
 of red, once its world is open and any movement it needs is collected: Block,
@@ -37,7 +36,7 @@ extra defense of Grim Guardianess and Monstropolis' final fight, and the Data
 Battles' abilities. The Combat Requirements setting switches back to red.
 
 When connected, the pack reads the seed's settings from the slot data (world
-pools, Gummi space, Portal Unlocks, Chestsanity, Melody of Memory songs and
+pools, Gummi space, Portal Unlocks, Wall Run, Chestsanity, Heart Pieces, Melody of Memory songs and
 music chests, Lucky Emblem and Level Up limits...) and tracks items, checks and
 photographed Lucky Emblems automatically.
 

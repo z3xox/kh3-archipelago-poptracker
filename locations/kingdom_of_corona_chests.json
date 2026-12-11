@@ -99,14 +99,14 @@
             "name": "Kingdom of Corona - Chest 22 (Large Chest, The Forest: Wildflower Clearing)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022922"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022922"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 22 (Large Chest, The Forest: Wildflower Clearing) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022922"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022922"
             ],
             "visibility_rules": [
               "$song_bonus|1264071498"
@@ -128,14 +128,14 @@
             "name": "Kingdom of Corona - Chest 24 (Large Chest, The Kingdom: Thoroughfare)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022923"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022923"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 24 (Large Chest, The Kingdom: Thoroughfare) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022923"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022923"
             ],
             "visibility_rules": [
               "$song_bonus|1264071499"
@@ -157,14 +157,14 @@
             "name": "Kingdom of Corona - Chest 14 (Large Chest, The Forest: Wetlands)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022924"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022924"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 14 (Large Chest, The Forest: Wetlands) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022924"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022924"
             ],
             "visibility_rules": [
               "$song_bonus|1264071500"
@@ -447,18 +447,18 @@
             "name": "Kingdom of Corona - Chest 13 (Small Chest, The Forest: Wetlands)",
             "item_count": 1,
             "access_rules": [
-              "ability_air_slide,ability_superjump,ability_wall_kick,unlock_wall_run,$chest_keyblade|1263022934",
-              "ability_doubleflight,unlock_wall_run,$chest_keyblade|1263022934",
-              "ability_superjump,aero,unlock_magic,unlock_wall_run,$chest_keyblade|1263022934"
+              "ability_air_slide,ability_superjump,ability_wall_kick,wr_kingdom_of_corona,$chest_keyblade|1263022934",
+              "ability_doubleflight,wr_kingdom_of_corona,$chest_keyblade|1263022934",
+              "ability_superjump,aero,unlock_magic,wr_kingdom_of_corona,$chest_keyblade|1263022934"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 13 (Small Chest, The Forest: Wetlands) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "ability_air_slide,ability_superjump,ability_wall_kick,unlock_wall_run,$chest_keyblade|1263022934",
-              "ability_doubleflight,unlock_wall_run,$chest_keyblade|1263022934",
-              "ability_superjump,aero,unlock_magic,unlock_wall_run,$chest_keyblade|1263022934"
+              "ability_air_slide,ability_superjump,ability_wall_kick,wr_kingdom_of_corona,$chest_keyblade|1263022934",
+              "ability_doubleflight,wr_kingdom_of_corona,$chest_keyblade|1263022934",
+              "ability_superjump,aero,unlock_magic,wr_kingdom_of_corona,$chest_keyblade|1263022934"
             ],
             "visibility_rules": [
               "$song_bonus|1264071510"
@@ -480,14 +480,14 @@
             "name": "Kingdom of Corona - Chest 15 (Small Chest, The Forest: Wetlands)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022935"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022935"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 15 (Small Chest, The Forest: Wetlands) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022935"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022935"
             ],
             "visibility_rules": [
               "$song_bonus|1264071511"
@@ -509,14 +509,14 @@
             "name": "Kingdom of Corona - Chest 16 (Small Chest, The Forest: Wetlands)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022936"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022936"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 16 (Small Chest, The Forest: Wetlands) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022936"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022936"
             ],
             "visibility_rules": [
               "$song_bonus|1264071512"
@@ -538,14 +538,14 @@
             "name": "Kingdom of Corona - Chest 17 (Small Chest, The Forest: Wetlands)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022937"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022937"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 17 (Small Chest, The Forest: Wetlands) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022937"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022937"
             ],
             "visibility_rules": [
               "$song_bonus|1264071513"
@@ -567,14 +567,14 @@
             "name": "Kingdom of Corona - Chest 18 (Small Chest, The Forest: Wetlands)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022938"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022938"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 18 (Small Chest, The Forest: Wetlands) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022938"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022938"
             ],
             "visibility_rules": [
               "$song_bonus|1264071514"
@@ -596,14 +596,14 @@
             "name": "Kingdom of Corona - Chest 19 (Small Chest, The Forest: Campsite)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022939"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022939"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 19 (Small Chest, The Forest: Campsite) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022939"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022939"
             ],
             "visibility_rules": [
               "$song_bonus|1264071515"
@@ -625,14 +625,14 @@
             "name": "Kingdom of Corona - Chest 20 (Small Chest, The Forest: Shore)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022940"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022940"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 20 (Small Chest, The Forest: Shore) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022940"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022940"
             ],
             "visibility_rules": [
               "$song_bonus|1264071516"
@@ -654,14 +654,14 @@
             "name": "Kingdom of Corona - Chest 21 (Small Chest, The Forest: Wildflower Clearing)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022941"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022941"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 21 (Small Chest, The Forest: Wildflower Clearing) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022941"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022941"
             ],
             "visibility_rules": [
               "$song_bonus|1264071517"
@@ -683,14 +683,14 @@
             "name": "Kingdom of Corona - Chest 23 (Small Chest, The Kingdom: Thoroughfare)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022942"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022942"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 23 (Small Chest, The Kingdom: Thoroughfare) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022942"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022942"
             ],
             "visibility_rules": [
               "$song_bonus|1264071518"
@@ -712,14 +712,14 @@
             "name": "Kingdom of Corona - Chest 25 (Small Chest, The Kingdom: Thoroughfare)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022943"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022943"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 25 (Small Chest, The Kingdom: Thoroughfare) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022943"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022943"
             ],
             "visibility_rules": [
               "$song_bonus|1264071519"
@@ -741,14 +741,14 @@
             "name": "Kingdom of Corona - Chest 26 (Small Chest, The Kingdom: Wharf)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022944"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022944"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 26 (Small Chest, The Kingdom: Wharf) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022944"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022944"
             ],
             "visibility_rules": [
               "$song_bonus|1264071520"
@@ -770,14 +770,14 @@
             "name": "Kingdom of Corona - Chest 27 (Small Chest, The Kingdom: Wharf)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022945"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022945"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 27 (Small Chest, The Kingdom: Wharf) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022945"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022945"
             ],
             "visibility_rules": [
               "$song_bonus|1264071521"
@@ -799,14 +799,14 @@
             "name": "Kingdom of Corona - Chest 28 (Small Chest, The Kingdom: Wharf)",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022946"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022946"
             ]
           },
           {
             "name": "Kingdom of Corona - Chest 28 (Small Chest, The Kingdom: Wharf) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,$chest_keyblade|1263022946"
+              "wr_kingdom_of_corona,$chest_keyblade|1263022946"
             ],
             "visibility_rules": [
               "$song_bonus|1264071522"

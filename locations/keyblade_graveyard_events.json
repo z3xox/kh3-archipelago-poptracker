@@ -307,28 +307,28 @@
             "name": "Defeat Young Xehanort, Ansem, & Xemnas in The Keyblade Graveyard: The Skein of Severance - Tower of Endings",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
+              "wr_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
             ]
           },
           {
             "name": "Defeat Young Xehanort, Ansem, & Xemnas in The Keyblade Graveyard: The Skein of Severance - Tower of Endings - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
+              "wr_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
             ]
           },
           {
             "name": "Defeat Young Xehanort, Ansem, & Xemnas in The Keyblade Graveyard: The Skein of Severance - Tower of Endings - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
+              "wr_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
             ]
           },
           {
             "name": "Keyblade Graveyard - Unlock Roxas",
             "item_count": 1,
             "access_rules": [
-              "unlock_wall_run,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,kb_oblivion,kb_oathkeeper"
+              "wr_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,kb_oblivion,kb_oathkeeper"
             ],
             "visibility_rules": [
               "active_ally_characters"

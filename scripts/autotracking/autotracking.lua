@@ -579,7 +579,6 @@ OVERWORLD_SECTION_MAP = {
     ["0.2 - Objective 22: Equip a Wardrobe Piece"] = "@Kingdom Hearts 0.2 - All Checks/0.2 - Objective 22: Equip a Wardrobe Piece",
     ["0.2 - Destiny Islands - Demon Tide"] = "@Kingdom Hearts 0.2 - All Checks/0.2 - Destiny Islands - Demon Tide",
     ["0.2 - Unlock Aqua"] = "@Kingdom Hearts 0.2 - All Checks/0.2 - Unlock Aqua",
-    ["0.2 - Objective 51: Demon Tide on Critical"] = "@Kingdom Hearts 0.2 - All Checks/0.2 - Objective 51: Demon Tide on Critical",
     -- END generated: kh02
     -- BEGIN generated: gummi space (scripts/tools/generate_space_locations.py)
     ["Space - Starlight Way - Battle 01 - Countdown 1"] = "@Gummi Space - Starlight Way - All Checks/Space - Starlight Way - Battle 01 - Countdown 1",
@@ -2098,6 +2097,9 @@ function autoFill(slot_data)
         return value ~= nil and value ~= false and value ~= 0
     end
     setToggle("unlock_wall_run",        startsWith("start_with_wall_run"))
+    -- Wall Run mode (0 starting, 1 shared, 2 split); setting stages: shared, split, starting
+    local WALL_RUN_STAGES = {[0] = 2, [1] = 0, [2] = 1}
+    setStage("wall_run_mode_setting", WALL_RUN_STAGES[tonumber(slot_data["wall_run_mode"]) or 1] or 0)
     setToggle("unlock_magic",           startsWith("start_with_magic"))
     setToggle("unlock_attraction_flow", startsWith("start_with_attraction_flow"))
     -- Airstep is always available; Air Slide is its own item.
@@ -2137,8 +2139,9 @@ function autoFill(slot_data)
 
     -- Gummi space (off by default)
     setStage("space_setting", (slot_data["include_space"] or 0) == 1 and 1 or 0)
-    -- Portal Unlocks (0 = keyblades, 1 = party members)
-    setStage("portal_unlocks_setting", (slot_data["portal_unlocks"] or 0) == 1 and 1 or 0)
+    -- Portal Unlocks (0 = keyblades, 1 = party members, 2 = mixed)
+    local portal_mode = tonumber(slot_data["portal_unlocks"]) or 0
+    setStage("portal_unlocks_setting", (portal_mode == 1 or portal_mode == 2) and portal_mode or 0)
     -- Chestsanity (the chests' keyblades come from LoadChestKeyblades)
     setStage("chestsanity_setting", (slot_data["chestsanity"] or 0) == 1 and 1 or 0)
     -- Optional space checks
@@ -2150,6 +2153,8 @@ function autoFill(slot_data)
 
     -- Ingredients (0 = off, 1 = ingredientsanity, 2 = ingredientsanity+)
     setStage("ingredients_setting", slot_data["ingredients"] or 0)
+    local exclude_caribbean = slot_data["exclude_caribbean_ingredients"]
+    setStage("caribbean_ingredients_setting", (exclude_caribbean == true or exclude_caribbean == 1) and 1 or 0)
 
     -- Adversary Checks
     setStage("adversaries_setting", (slot_data["adversary_checks"] or 0) ~= 0 and 1 or 0)
@@ -2266,6 +2271,7 @@ end
 
 function onClear(slot_data)
     CUR_INDEX = -1
+    ExpandSlotData(slot_data)
     ApplyLuckyEmblems(nil)
     LoadChestKeyblades(slot_data)
     LoadSongBonuses(slot_data)

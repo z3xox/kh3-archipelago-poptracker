@@ -252,8 +252,68 @@
   {
     "name": "Unlock: Wall Run",
     "type": "toggle",
-    "codes": "unlock_wall_run",
+    "codes": "unlock_wall_run, wr_olympus, wr_twilight_town, wr_toy_box, wr_kingdom_of_corona, wr_monstropolis, wr_arendelle, wr_the_caribbean, wr_san_fransokyo, wr_keyblade_graveyard, wr_re_mind, wr_free",
     "img": "images/items/Blitz Form.png"
+  },
+  {
+    "name": "Wall Run: Olympus",
+    "type": "toggle",
+    "codes": "wr_olympus",
+    "img": "images/items/wall_run/Olympus.png"
+  },
+  {
+    "name": "Wall Run: Twilight Town",
+    "type": "toggle",
+    "codes": "wr_twilight_town",
+    "img": "images/items/wall_run/Twilight Town.png"
+  },
+  {
+    "name": "Wall Run: Toy Box",
+    "type": "toggle",
+    "codes": "wr_toy_box",
+    "img": "images/items/wall_run/Toy Box.png"
+  },
+  {
+    "name": "Wall Run: Kingdom of Corona",
+    "type": "toggle",
+    "codes": "wr_kingdom_of_corona",
+    "img": "images/items/wall_run/Kingdom of Corona.png"
+  },
+  {
+    "name": "Wall Run: Monstropolis",
+    "type": "toggle",
+    "codes": "wr_monstropolis",
+    "img": "images/items/wall_run/Monstropolis.png"
+  },
+  {
+    "name": "Wall Run: Arendelle",
+    "type": "toggle",
+    "codes": "wr_arendelle",
+    "img": "images/items/wall_run/Arendelle.png"
+  },
+  {
+    "name": "Wall Run: The Caribbean",
+    "type": "toggle",
+    "codes": "wr_the_caribbean",
+    "img": "images/items/wall_run/The Caribbean.png"
+  },
+  {
+    "name": "Wall Run: San Fransokyo",
+    "type": "toggle",
+    "codes": "wr_san_fransokyo",
+    "img": "images/items/wall_run/San Fransokyo.png"
+  },
+  {
+    "name": "Wall Run: Keyblade Graveyard",
+    "type": "toggle",
+    "codes": "wr_keyblade_graveyard",
+    "img": "images/items/wall_run/Keyblade Graveyard.png"
+  },
+  {
+    "name": "Wall Run: Re Mind",
+    "type": "toggle",
+    "codes": "wr_re_mind",
+    "img": "images/items/wall_run/Re Mind.png"
   },
   {
     "name": "Unlock: Magic",
@@ -906,25 +966,25 @@
   {
     "name": "Playable Character: Kairi",
     "type": "toggle",
-    "codes": "pc_kairi, ability_doubleflight, ability_air_slide",
+    "codes": "pc_kairi",
     "img": "images/items/party/NpcExKairi.png"
   },
   {
     "name": "Playable Character: Roxas",
     "type": "toggle",
-    "codes": "pc_roxas, ability_doubleflight, ability_air_slide",
+    "codes": "pc_roxas",
     "img": "images/items/party/NpcExRoxas.png"
   },
   {
     "name": "Playable Character: Aqua",
     "type": "toggle",
-    "codes": "pc_aqua, ability_doubleflight, ability_air_slide",
+    "codes": "pc_aqua",
     "img": "images/items/party/NpcExAqua.png"
   },
   {
     "name": "Playable Character: Riku",
     "type": "toggle",
-    "codes": "pc_riku, ability_doubleflight, ability_air_slide",
+    "codes": "pc_riku",
     "img": "images/items/party/NpcEx3Riku.png"
   }
 ]

@@ -15,63 +15,63 @@
             "name": "Flantastic - Olympus - Cherry Flan - High Score",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_heros_origin,unlock_wall_run"
+              "$portal|kb_heros_origin,wr_olympus"
             ]
           },
           {
             "name": "Flantastic - Olympus - Cherry Flan - High Score - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_heros_origin,unlock_wall_run"
+              "$portal|kb_heros_origin,wr_olympus"
             ]
           },
           {
             "name": "Flantastic - Olympus - Cherry Flan - High Score - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_heros_origin,unlock_wall_run"
+              "$portal|kb_heros_origin,wr_olympus"
             ]
           },
           {
             "name": "Flantastic - Toy Box - Strawberry Flan - High Score",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,unlock_wall_run"
+              "$portal|kb_favorite_deputy,wr_toy_box"
             ]
           },
           {
             "name": "Flantastic - Toy Box - Strawberry Flan - High Score - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,unlock_wall_run"
+              "$portal|kb_favorite_deputy,wr_toy_box"
             ]
           },
           {
             "name": "Flantastic - Toy Box - Strawberry Flan - High Score - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy,unlock_wall_run"
+              "$portal|kb_favorite_deputy,wr_toy_box"
             ]
           },
           {
             "name": "Flantastic - Kingdom of Corona - Orange Flan - High Score",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
             "name": "Flantastic - Kingdom of Corona - Orange Flan - High Score - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
             "name": "Flantastic - Kingdom of Corona - Orange Flan - High Score - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "$portal|kb_ever_after,wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
@@ -79,7 +79,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear,^$combat|unlock_magic,^$combat_any|ability_block|ability_dodge_roll",
-              "$portal|kb_happy_gear,^$combat|unlock_magic,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "$portal|kb_happy_gear,^$combat|unlock_magic,wr_monstropolis,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
@@ -87,7 +87,7 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear,^$combat|unlock_magic,^$combat_any|ability_block|ability_dodge_roll",
-              "$portal|kb_happy_gear,^$combat|unlock_magic,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "$portal|kb_happy_gear,^$combat|unlock_magic,wr_monstropolis,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
@@ -95,28 +95,28 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear,^$combat|unlock_magic,^$combat_any|ability_block|ability_dodge_roll",
-              "$portal|kb_happy_gear,^$combat|unlock_magic,unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+              "$portal|kb_happy_gear,^$combat|unlock_magic,wr_monstropolis,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
             ]
           },
           {
             "name": "Flantastic - Arendelle - Grape Flan - High Score",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_crystal_snow,ability_air_slide,ability_pole_spin,unlock_wall_run"
+              "$portal|kb_crystal_snow,ability_air_slide,ability_pole_spin,wr_arendelle"
             ]
           },
           {
             "name": "Flantastic - Arendelle - Grape Flan - High Score - Reward 2",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_crystal_snow,ability_air_slide,ability_pole_spin,unlock_wall_run"
+              "$portal|kb_crystal_snow,ability_air_slide,ability_pole_spin,wr_arendelle"
             ]
           },
           {
             "name": "Flantastic - Arendelle - Grape Flan - High Score - Reward 3",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_crystal_snow,ability_air_slide,ability_pole_spin,unlock_wall_run"
+              "$portal|kb_crystal_snow,ability_air_slide,ability_pole_spin,wr_arendelle"
             ]
           },
           {

@@ -8,6 +8,7 @@
       [
         "goal",
         "portal_unlocks_setting",
+        "wall_run_mode_setting",
         "chestsanity_setting",
         "song_bonus_setting",
         "hide_junk_setting",
@@ -62,6 +63,7 @@
       [
         "classic_kingdom_setting",
         "ingredients_setting",
+        "caribbean_ingredients_setting",
         "adversaries_setting",
         "battlegates_setting"
       ],
