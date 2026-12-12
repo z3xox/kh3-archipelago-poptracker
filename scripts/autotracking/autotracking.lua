@@ -2235,6 +2235,12 @@ function autoFill(slot_data)
     setStage("goal", heart_pieces and 1 or slot_data["goal"] or 0)
     setAmount("heart_piece_goal", heart_pieces or 7)
     setAmount("worlds_required", slot_data["worlds_required"] or 0)
+    -- Ultima Weapon shards needed (shards mode); the other modes send the keyblade itself.
+    local shard_mode = (slot_data["ultima_weapon_mode"] or 0) == 0
+    local shards = Tracker:FindObjectForCode("ultima_weapon_shard")
+    if shards then
+        pcall(function() shards.MaxCount = shard_mode and slot_data["ultima_weapon_shard_count"] or 13 end)
+    end
 
     -- Lucky Emblem milestone limit
     local le_limit = 50  -- the apworld default

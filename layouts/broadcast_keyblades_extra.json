@@ -1,0 +1,38 @@
+{
+  "broadcast_keyblades": {
+    "type": "itemgrid",
+    "item_margin": "2,2",
+    "item_size": "36,36",
+    "rows": [
+      [
+        "bc_kingdom_key",
+        "bc_heros_origin",
+        "bc_favorite_deputy"
+      ],
+      [
+        "bc_happy_gear",
+        "bc_ever_after",
+        "bc_wheel_of_fate"
+      ],
+      [
+        "bc_crystal_snow",
+        "bc_nano_gear",
+        "bc_shooting_star"
+      ],
+      [
+        "bc_classic_tone",
+        "bc_oblivion",
+        "bc_oathkeeper"
+      ],
+      [
+        "bc_grand_chef",
+        "bc_hunny_spout",
+        "bc_starlight"
+      ],
+      [
+        "bc_pandoras_power",
+        "bc_ultima_weapon"
+      ]
+    ]
+  }
+}

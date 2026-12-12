@@ -1,19 +1,18 @@
 {
   "tracker_broadcast": {
-    "type": "container",
-    "orientation": "horizontal",
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,2",
     "content": [
       {
+        "type": "layout",
+        "key": "goal_content"
+      },
+      {
         "type": "itemgrid",
+        "item_margin": "2,2",
+        "item_size": "36,36",
         "rows": [
-          [
-            "proof_of_fantasy",
-            "proof_of_promises",
-            "proof_of_times_past"
-          ],
-          [
-            "heart_piece"
-          ],
           [
             "fire",
             "blizzard",
@@ -23,36 +22,20 @@
             "water",
             "aero",
             "cure"
-          ],
-          [
-            "kingdom_key",
-            "kb_heros_origin",
-            "kb_favorite_deputy"
-          ],
-          [
-            "kb_happy_gear",
-            "kb_ever_after",
-            "kb_wheel_of_fate"
-          ],
-          [
-            "kb_crystal_snow",
-            "kb_nano_gear",
-            "kb_shooting_star"
-          ],
-          [
-            "kb_classic_tone",
-            "kb_oblivion",
-            "kb_oathkeeper"
-          ],
-          [
-            "unlock_style_change",
-            "unlock_magic",
-            "unlock_attraction_flow",
-            "unlock_wall_run",
-            "unlock_airstep",
-            "unlock_links"
           ]
         ]
+      },
+      {
+        "type": "layout",
+        "key": "broadcast_keyblades"
+      },
+      {
+        "type": "layout",
+        "key": "broadcast_gimmick"
+      },
+      {
+        "type": "layout",
+        "key": "broadcast_wall_runs"
       }
     ]
   }

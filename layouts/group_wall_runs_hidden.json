@@ -1,5 +1,8 @@
 {
   "group_wall_runs": {
     "type": "container"
+  },
+  "broadcast_wall_runs": {
+    "type": "container"
   }
 }

@@ -12,6 +12,7 @@ ScriptHost:LoadScript("scripts/logic.lua")
 
 -- Keyblade level cells (before the layouts that place them)
 ScriptHost:LoadScript("scripts/keyblade_level_items.lua")
+ScriptHost:LoadScript("scripts/broadcast.lua")
 
 -- Maps
 local dark_variant = (Tracker.ActiveVariantUID == "dark_vertical" or Tracker.ActiveVariantUID == "dark_horizontal"
@@ -75,6 +76,13 @@ for _, code in ipairs(KEYBLADE_LEVEL_KEYBLADES) do
     ScriptHost:AddWatchForCode("keyblade_level_overlay_" .. code, "lvl_" .. code:gsub("^kb_", ""), update_keyblade_level_overlays)
     ScriptHost:AddWatchForCode("keyblade_owned_overlay_" .. code, code, update_keyblade_level_overlays)
 end
+
+update_broadcast_layout()
+ScriptHost:AddWatchForCode("broadcast_layout_style_watch", "style_change_setting", update_broadcast_layout)
+ScriptHost:AddWatchForCode("broadcast_layout_levels_watch", "keyblade_levels_setting", update_broadcast_layout)
+
+update_heart_piece_max()
+ScriptHost:AddWatchForCode("heart_piece_max_watch", "heart_piece_goal", update_heart_piece_max)
 
 update_minigame_rank_overlays()
 for _, entry in ipairs(MINIGAME_RANK_SETTINGS) do

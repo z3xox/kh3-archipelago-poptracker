@@ -1,10 +1,8 @@
--- Keyblade upgrade sanity: one cell per keyblade, from not owned up to 10 level
--- items. Left click +1, right click -1. The cells only drive the keyblade toggle
--- and its level counter. Pandora's Power and Ultima Weapon only count levels.
+-- Keyblade upgrade sanity cells: left click owns the keyblade then levels, right click undoes.
 
 local MAX_KEYBLADE_LEVEL = 10
 
-local KEYBLADE_ICONS = {
+KEYBLADE_ICONS = {
     kingdom_key        = "images/items/keyblades/Kingdom Key.png",
     kb_shooting_star   = "images/items/keyblades/Shooting Star.png",
     kb_heros_origin    = "images/items/keyblades/Hero's Origin.png",
@@ -24,6 +22,9 @@ local KEYBLADE_ICONS = {
     ultima_weapon      = "images/items/keyblades/Ultima.png",
 }
 
+-- Pandora's Power is a platform bonus every save starts with; the seed only sends its levels.
+ALWAYS_OWNED_KEYBLADES = {pandoras_power = true}
+
 local LEVEL_ONLY_CELLS = {
     {"pandoras_power", "Pandora's Power"},
     {"ultima_weapon", "Ultima Weapon"},
@@ -41,7 +42,7 @@ local function refreshCell(cell)
     if cell.keyblade then
         owned = keyblade ~= nil and keyblade.Active
     else
-        owned = items > 0
+        owned = items > 0 or ALWAYS_OWNED_KEYBLADES[cell.suffix] == true
     end
     cell.item.IconMods = owned and "" or "@disabled"
     cell.item:SetOverlay(owned and tostring(keyblade_display_level(items)) or "")
@@ -51,6 +52,7 @@ end
 -- keyblade_code is nil for a level-only cell.
 local function makeCell(suffix, keyblade_code, name)
     local cell = {
+        suffix = suffix,
         keyblade = keyblade_code,
         counter = "lvl_" .. suffix,
         code = "kblvl_" .. suffix,
