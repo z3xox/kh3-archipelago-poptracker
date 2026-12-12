@@ -48,6 +48,7 @@
         "unlock_airstep",
         "unlock_links"
       ]
-    ]
+    ],
+    "margin": "0,0,0,16"
   }
 }

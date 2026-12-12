@@ -43,6 +43,7 @@
         "wr_keyblade_graveyard",
         "wr_re_mind"
       ]
-    ]
+    ],
+    "margin": "20,0,0,0"
   }
 }

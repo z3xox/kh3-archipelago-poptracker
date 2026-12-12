@@ -2,23 +2,28 @@
   "tracker_broadcast": {
     "type": "array",
     "orientation": "vertical",
-    "margin": "0,2",
     "content": [
       {
-        "type": "layout",
-        "key": "goal_content"
+        "type": "itemgrid",
+        "item_margin": "2,2",
+        "item_size": "36,36",
+        "margin": "100,0,0,16",
+        "rows": [
+          [
+            "heart_piece"
+          ]
+        ]
       },
       {
         "type": "itemgrid",
         "item_margin": "2,2",
         "item_size": "36,36",
+        "margin": "0,0,0,16",
         "rows": [
           [
             "fire",
             "blizzard",
-            "thunder"
-          ],
-          [
+            "thunder",
             "water",
             "aero",
             "cure"
@@ -27,11 +32,11 @@
       },
       {
         "type": "layout",
-        "key": "broadcast_keyblades"
+        "key": "broadcast_gimmick"
       },
       {
         "type": "layout",
-        "key": "broadcast_gimmick"
+        "key": "broadcast_keyblades"
       },
       {
         "type": "layout",

@@ -97,7 +97,7 @@ end
 make_cell("pandoras_power", nil, "Pandora's Power")
 make_cell("ultima_weapon", nil, "Ultima Weapon", "ultima_weapon_shard")
 
--- Pandora's Power and Ultima Weapon only matter with Stylesanity or per-keyblade levels.
+-- Pandora's Power is always owned, so it only shows with Stylesanity or per-keyblade levels.
 function update_broadcast_layout()
     local stylesanity = setting_stage("style_change_setting") == STYLE_CHANGE_KEYBLADE_SANITY
     local per_keyblade = setting_stage("keyblade_levels_setting") == KEYBLADE_LEVELS_PER_KEYBLADE

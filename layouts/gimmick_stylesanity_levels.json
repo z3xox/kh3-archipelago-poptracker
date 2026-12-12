@@ -52,6 +52,7 @@
         "unlock_links",
         "lvl_shared"
       ]
-    ]
+    ],
+    "margin": "0,0,0,16"
   }
 }
