@@ -250,12 +250,6 @@
     "img": "images/items/Combo Master.png"
   },
   {
-    "name": "Unlock: Wall Run",
-    "type": "toggle",
-    "codes": "unlock_wall_run, wr_olympus, wr_twilight_town, wr_toy_box, wr_kingdom_of_corona, wr_monstropolis, wr_arendelle, wr_the_caribbean, wr_san_fransokyo, wr_keyblade_graveyard, wr_re_mind, wr_free",
-    "img": "images/items/Blitz Form.png"
-  },
-  {
     "name": "Wall Run: Olympus",
     "type": "toggle",
     "codes": "wr_olympus",
@@ -314,6 +308,12 @@
     "type": "toggle",
     "codes": "wr_re_mind",
     "img": "images/items/wall_run/Re Mind.png"
+  },
+  {
+    "name": "Unlock: Wall Run",
+    "type": "toggle",
+    "codes": "unlock_wall_run, wr_olympus, wr_twilight_town, wr_toy_box, wr_kingdom_of_corona, wr_monstropolis, wr_arendelle, wr_the_caribbean, wr_san_fransokyo, wr_keyblade_graveyard, wr_re_mind, wr_free",
+    "img": "images/items/Blitz Form.png"
   },
   {
     "name": "Unlock: Magic",
