@@ -1,6 +1,23 @@
 {
   "versions": [
   {
+    "package_version": "1.1.0",
+    "download_url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.1.0/kh3-archipelago-poptracker-v1.1.0.zip",
+    "sha256": "b021d20df1637b135e56bb5b0a1577b1ed708ff2b542023031245e0d0d18912e",
+    "changelog": [
+      "For the KH3 apworld 2.0.5 to 2.0.6. Seeds from apworld 1.0.x need pack 1.0.1.",
+      "Kingdom Hearts 0.2: a new tab with four maps and its 40 chests, 8 bosses and 51 challenges, following the seed's 0.2 options. Map auto-follow includes it.",
+      "Goal: Heart Pieces with the seed's count and Worlds Required. The Proofs and the Goal setting are gone, as in the apworld.",
+      "Portal Unlocks: keyblades, party members or a mix of both per world, with a Party Members group when needed.",
+      "Wall Run: shared, split (one Wall Run item per world, shown with world icons) or starting.",
+      "Ally Characters: the Kairi, Roxas, Riku and Aqua unlock checks, and the Playable Characters group.",
+      "Keyblade Levels (start at max, shuffled or one counter per keyblade), Stylesanity and Roxas Chestsanity follow the seed.",
+      "Caribbean Ingredients setting, for seeds that exclude them.",
+      "Broadcast view: one cell per keyblade with its level and style badge, Ultima Weapon shards, and the Heart Piece counter that turns green at the goal; groups are separated.",
+      "Every setting has its own icon."
+    ]
+  },
+  {
     "package_version": "1.0.1",
     "download_url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.0.1/kh3-archipelago-poptracker-v1.0.1.zip",
     "sha256": "c2b857b3210543a555debe66dbe4d0c7567a21d2f69d7b028ee945788b1509d3",

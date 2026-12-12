@@ -14,6 +14,7 @@ Apworld downloads: https://ap.aesais.net/games/kingdom-hearts-iii (betas: https:
 
 | Pack | Apworld |
 |---|---|
+| 1.1.0 | 2.0.5 to 2.0.6 |
 | 1.1.0-beta.2 (pre-release) | 2.0.0-beta.3 |
 | 1.1.0-beta.1 (pre-release) | 2.0.0 beta (build shared on 2026-11-10) |
 | 1.0.1 | 1.0.0 to 1.0.2 |
