@@ -1,18 +1,5 @@
 -- Logic functions, used in access rules as $function_name
 
--- ============================================================
--- Goal display (Proofs vs Heart Pieces)
--- ============================================================
-
-function update_goal_layout()
-    local goal_obj = Tracker:FindObjectForCode("goal")
-    if goal_obj and goal_obj.CurrentStage == 1 then
-        Tracker:AddLayouts("layouts/goal_heart_pieces.json")
-    else
-        Tracker:AddLayouts("layouts/goal_proofs.json")
-    end
-end
-
 -- Stylesanity on: per-keyblade Style Change unlocks instead of the shared one.
 STYLE_CHANGE_KEYBLADE_SANITY = 1
 
@@ -704,19 +691,12 @@ local function goalWorldsLevel(required)
     return LEVEL_NONE
 end
 
--- ^$can_reach_final_boss: the goal items are collected and enough worlds are completed
+-- ^$can_reach_final_boss: enough Heart Pieces and enough worlds completed
 function can_reach_final_boss()
-    local goal_obj = Tracker:FindObjectForCode("goal")
-    if goal_obj and goal_obj.CurrentStage == 1 then
-        if Tracker:ProviderCountForCode("heart_piece") < Tracker:ProviderCountForCode("heart_piece_goal") then
-            return LEVEL_NONE
-        end
-        return goalWorldsLevel(Tracker:ProviderCountForCode("worlds_required"))
+    if Tracker:ProviderCountForCode("heart_piece") < Tracker:ProviderCountForCode("heart_piece_goal") then
+        return LEVEL_NONE
     end
-    if countCodes({"proof_of_fantasy", "proof_of_promises", "proof_of_times_past"}) >= 3 then
-        return LEVEL_NORMAL
-    end
-    return LEVEL_NONE
+    return goalWorldsLevel(Tracker:ProviderCountForCode("worlds_required"))
 end
 
 -- ============================================================

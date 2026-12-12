@@ -1,23 +1,5 @@
 [
   {
-    "name": "Proof of Fantasy",
-    "type": "toggle",
-    "codes": "proof_of_fantasy",
-    "img": "images/items/proof_of_fantasy.png"
-  },
-  {
-    "name": "Proof of Promises",
-    "type": "toggle",
-    "codes": "proof_of_promises",
-    "img": "images/items/proof_of_promises.png"
-  },
-  {
-    "name": "Proof of Times Past",
-    "type": "toggle",
-    "codes": "proof_of_times_past",
-    "img": "images/items/proof_of_times_past.png"
-  },
-  {
     "name": "Fire",
     "type": "consumable",
     "codes": "fire",

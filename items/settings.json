@@ -1,26 +1,5 @@
 [
   {
-    "name": "Goal",
-    "type": "progressive",
-    "allow_disabled": false,
-    "loop": true,
-    "stages": [
-      {
-        "img": "images/items/proof_of_fantasy.png",
-        "codes": "goal, goal_is_proofs",
-        "inherit_codes": false,
-        "name": "Goal - Collect 3 Proofs"
-      },
-      {
-        "img": "images/items/heart_piece.png",
-        "codes": "goal, goal_is_heart_pieces",
-        "inherit_codes": false,
-        "name": "Goal - Collect Heart Pieces"
-      }
-    ],
-    "initial_stage_idx": 1
-  },
-  {
     "name": "Heart Pieces Required",
     "img": "images/items/heart_piece.png",
     "overlay_font_size": 21,
@@ -33,7 +12,7 @@
   },
   {
     "name": "Worlds Required",
-    "img": "images/items/heart_piece.png",
+    "img": "images/items/settings/worlds_required.png",
     "img_mods": "@disabled",
     "overlay_font_size": 21,
     "codes": "worlds_required",
@@ -318,7 +297,7 @@
   },
   {
     "name": "Level Up Limit",
-    "img": "images/items/Sora's Level.png",
+    "img": "images/items/settings/level_up_limit.png",
     "overlay_font_size": 21,
     "codes": "lu_limit",
     "type": "consumable",
@@ -328,7 +307,7 @@
   },
   {
     "name": "Lucky Emblem Limit",
-    "img": "images/items/Lucky Emblems.png",
+    "img": "images/items/settings/lucky_emblem_limit.png",
     "overlay_font_size": 21,
     "codes": "le_limit",
     "type": "consumable",
@@ -339,7 +318,7 @@
   },
   {
     "name": "Lucky Emblems Per Check",
-    "img": "images/items/Lucky Emblems.png",
+    "img": "images/items/settings/lucky_emblems_per_check.png",
     "overlay_font_size": 21,
     "codes": "lep_check",
     "type": "consumable",
@@ -350,7 +329,7 @@
   },
   {
     "name": "Moogle Shop Checks",
-    "img": "images/items/Item.png",
+    "img": "images/items/settings/moogle_shop.png",
     "overlay_font_size": 21,
     "codes": "ms_limit",
     "type": "consumable",
@@ -408,14 +387,13 @@
     "loop": true,
     "stages": [
       {
-        "img": "images/items/Ingredients.png",
-        "img_mods": "overlay|images/items/keyblades/Wheel of Fate.png",
+        "img": "images/items/settings/caribbean_ingredients.png",
         "codes": "caribbean_ingredients_setting, active_caribbean_ingredients",
         "inherit_codes": false,
         "name": "Caribbean Ingredients Included"
       },
       {
-        "img": "images/items/keyblades/Wheel of Fate.png",
+        "img": "images/items/settings/caribbean_ingredients.png",
         "img_mods": "saturation|0",
         "codes": "caribbean_ingredients_setting",
         "inherit_codes": false,
@@ -500,14 +478,14 @@
     "loop": true,
     "stages": [
       {
-        "img": "images/items/party/Aqua.png",
+        "img": "images/items/settings/kh02_challenges.png",
         "img_mods": "saturation|0",
         "codes": "kh02_challenges_setting",
         "inherit_codes": false,
         "name": "0.2 Challenges Off"
       },
       {
-        "img": "images/items/party/Aqua.png",
+        "img": "images/items/settings/kh02_challenges.png",
         "codes": "kh02_challenges_setting, active_kh02_challenges",
         "inherit_codes": false,
         "name": "0.2 Challenges On (the 51 objectives of Kingdom Hearts 0.2, with 0.2 Enabled)"
@@ -539,7 +517,7 @@
   },
   {
     "name": "Music Chest Count",
-    "img": "images/items/Symphony of Sorcery.png",
+    "img": "images/items/settings/music_chest_count.png",
     "overlay_font_size": 21,
     "codes": "mc_limit",
     "type": "consumable",
@@ -883,14 +861,14 @@
     "initial_stage_idx": 1,
     "stages": [
       {
-        "img": "images/items/keyblades/Generic.png",
+        "img": "images/items/Ultimate Form.png",
         "img_mods": "saturation|0",
         "codes": "style_change_setting",
         "inherit_codes": false,
         "name": "Stylesanity Off (Style Change from the start)"
       },
       {
-        "img": "images/items/keyblades/Generic.png",
+        "img": "images/items/Ultimate Form.png",
         "codes": "style_change_setting, active_style_sanity",
         "inherit_codes": false,
         "name": "Stylesanity On (one unlock per keyblade)"
@@ -974,14 +952,14 @@
     "loop": true,
     "stages": [
       {
-        "img": "images/items/keyblades/Kingdom Key.png",
+        "img": "images/items/settings/keyblade_upgrades.png",
         "img_mods": "saturation|0",
         "codes": "keyblade_upgrades_setting",
         "inherit_codes": false,
         "name": "Keyblade Upgrades Checks Off"
       },
       {
-        "img": "images/items/keyblades/Kingdom Key.png",
+        "img": "images/items/settings/keyblade_upgrades.png",
         "codes": "keyblade_upgrades_setting, active_keyblade_upgrades",
         "inherit_codes": false,
         "name": "Keyblade Upgrades Checks On"

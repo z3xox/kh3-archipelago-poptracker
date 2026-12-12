@@ -2230,10 +2230,7 @@ function autoFill(slot_data)
         setToggle(code, chest_active[placement_id] == true)
     end
 
-    -- Goal (0 = 3 Proofs, 1 = Heart Pieces); apworld 2.0 only has the second, with a set count
-    local heart_pieces = slot_data["heart_piece_count"]
-    setStage("goal", heart_pieces and 1 or slot_data["goal"] or 0)
-    setAmount("heart_piece_goal", heart_pieces or 7)
+    setAmount("heart_piece_goal", slot_data["heart_piece_count"] or 7)
     setAmount("worlds_required", slot_data["worlds_required"] or 0)
     -- Ultima Weapon shards needed (shards mode); the other modes send the keyblade itself.
     local shard_mode = (slot_data["ultima_weapon_mode"] or 0) == 0

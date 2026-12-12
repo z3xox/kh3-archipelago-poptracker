@@ -771,48 +771,48 @@
     "name": "Melody Chest: Olympus",
     "type": "toggle",
     "codes": "mc_chest_olympus",
-    "img": "images/items/worlds/Olympus.png"
+    "img": "images/items/settings/melody_olympus.png"
   },
   {
     "name": "Melody Chest: Twilight Town",
     "type": "toggle",
     "codes": "mc_chest_twilight_town",
-    "img": "images/items/worlds/Twilight Town.png"
+    "img": "images/items/settings/melody_twilight_town.png"
   },
   {
     "name": "Melody Chest: Monstropolis",
     "type": "toggle",
     "codes": "mc_chest_monstropolis",
-    "img": "images/items/worlds/Monstropolis.png"
+    "img": "images/items/settings/melody_monstropolis.png"
   },
   {
     "name": "Melody Chest: Kingdom of Corona",
     "type": "toggle",
     "codes": "mc_chest_kingdom_of_corona",
-    "img": "images/items/worlds/Kingdom of Corona.png"
+    "img": "images/items/settings/melody_kingdom_of_corona.png"
   },
   {
     "name": "Melody Chest: The Caribbean",
     "type": "toggle",
     "codes": "mc_chest_the_caribbean",
-    "img": "images/items/worlds/The Caribbean.png"
+    "img": "images/items/settings/melody_the_caribbean.png"
   },
   {
     "name": "Melody Chest: Toy Box",
     "type": "toggle",
     "codes": "mc_chest_toy_box",
-    "img": "images/items/worlds/Toy Box.png"
+    "img": "images/items/settings/melody_toy_box.png"
   },
   {
     "name": "Melody Chest: San Fransokyo",
     "type": "toggle",
     "codes": "mc_chest_san_fransokyo",
-    "img": "images/items/worlds/San Fransokyo.png"
+    "img": "images/items/settings/melody_san_fransokyo.png"
   },
   {
     "name": "Melody Chest: Arendelle",
     "type": "toggle",
     "codes": "mc_chest_arendelle",
-    "img": "images/items/worlds/Arendelle.png"
+    "img": "images/items/settings/melody_arendelle.png"
   }
 ]

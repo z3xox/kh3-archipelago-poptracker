@@ -53,10 +53,9 @@ else
 end
 Tracker:AddLayouts("layouts/broadcast.json")
 Tracker:AddLayouts("layouts/settings.json")
+Tracker:AddLayouts("layouts/goal_heart_pieces.json")
 
 -- Layout parts that follow the settings
-update_goal_layout()
-ScriptHost:AddWatchForCode("goal_layout_watch", "goal", update_goal_layout)
 
 update_gimmick_layout()
 ScriptHost:AddWatchForCode("gimmick_layout_watch", "style_change_setting", update_gimmick_layout)
