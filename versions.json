@@ -1,6 +1,16 @@
 {
   "versions": [
   {
+    "package_version": "1.2.1",
+    "download_url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.2.1/kh3-archipelago-poptracker-v1.2.1.zip",
+    "sha256": "db9fc498045a3cf36c85169b646170ffe69389d3f44cba25ada3aa7206a147f6",
+    "changelog": [
+      "For the KH3 apworld 2.1.3 to 2.1.6, like pack 1.2.0.",
+      "Map auto-follow switches between the Galaxy Toys floors in Toy Box.",
+      "Map auto-follow also handles 100 Acre Wood, The Final World (KG tab) and the Dark World (Overworld tab)."
+    ]
+  },
+  {
     "package_version": "1.2.0",
     "download_url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.2.0/kh3-archipelago-poptracker-v1.2.0.zip",
     "sha256": "66da743a10cd63160a364182bd3ba463afe4bcf96edbc94f33f1e00dfb4be736",
