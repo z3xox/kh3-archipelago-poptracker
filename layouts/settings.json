@@ -68,7 +68,8 @@
       ],
       [
         "style_change_setting",
-        "keyblade_levels_setting"
+        "keyblade_levels_setting",
+        "level_lock_setting"
       ],
       [
         "synthesis_setting",

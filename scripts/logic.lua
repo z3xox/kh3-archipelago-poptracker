@@ -417,7 +417,7 @@ end
 -- Level Ups
 -- ============================================================
 
--- Worlds that give XP; Kingdom Hearts 0.2 counts when active and the Dark World portal opens.
+-- Worlds with an XP farm the apworld counts for Level Ups.
 XP_SOURCE_WORLDS = {
     {world = "The Caribbean",     keyblade = "kb_wheel_of_fate"},
     {world = "Arendelle",         keyblade = "kb_crystal_snow"},
@@ -425,24 +425,25 @@ XP_SOURCE_WORLDS = {
     {world = "San Fransokyo",     keyblade = "kb_nano_gear"},
     {world = "Monstropolis",      keyblade = "kb_happy_gear"},
     {world = "Toy Box",           keyblade = "kb_favorite_deputy"},
-    {world = "Kingdom Hearts 0.2", keyblade = "kb_oblivion", code = "active_kh02"},
 }
 
 function count_reachable_xp_sources(min_level)
     min_level = min_level or LEVEL_NORMAL
     local count = 0
     for _, entry in ipairs(XP_SOURCE_WORLDS) do
-        if (entry.code == nil or hasCode(entry.code))
-                and worldLevel(entry.world, entry.keyblade) >= min_level then
+        if worldLevel(entry.world, entry.keyblade) >= min_level then
             count = count + 1
         end
     end
     return count
 end
 
--- Every level only needs one XP world.
+-- Level Lock: each XP world raises the level cap by this many levels.
+LEVELS_PER_XP_WORLD = 7
+
 function required_xp_sources_for_level(level)
-    return 1
+    if not hasCode("active_level_lock") then return 1 end
+    return math.min((level - 2) // LEVELS_PER_XP_WORLD + 1, #XP_SOURCE_WORLDS)
 end
 
 -- $can_reach_level|N
@@ -454,14 +455,10 @@ function can_reach_level(level)
     return 0
 end
 
--- $can_reach_level_gate|N: red only while the previous level is out of reach,
--- yellow (via [$can_reach_level|N]) until this one is in logic.
+-- $can_reach_level_gate|N: yellow when a world is only open through a combat sequence break.
 function can_reach_level_gate(level)
     level = tonumber(level) or 0
-    local prev = level - 1
-    if prev < 2 then prev = 2 end
-    -- Worlds open only through a combat sequence break still count here.
-    if count_reachable_xp_sources(LEVEL_SEQUENCE_BREAK) >= required_xp_sources_for_level(prev) then
+    if count_reachable_xp_sources(LEVEL_SEQUENCE_BREAK) >= required_xp_sources_for_level(level) then
         return 1
     end
     return 0

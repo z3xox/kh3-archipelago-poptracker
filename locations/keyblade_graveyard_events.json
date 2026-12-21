@@ -328,7 +328,7 @@
             "name": "Keyblade Graveyard - Unlock Roxas",
             "item_count": 1,
             "access_rules": [
-              "wr_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,kb_oblivion,kb_oathkeeper"
+              "wr_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow"
             ],
             "visibility_rules": [
               "active_ally_characters"

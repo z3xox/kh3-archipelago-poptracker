@@ -306,6 +306,28 @@
     "initial_quantity": 35
   },
   {
+    "name": "Level Lock",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/items/settings/level_lock.png",
+        "img_mods": "saturation|0",
+        "codes": "level_lock_setting",
+        "inherit_codes": false,
+        "name": "Level Lock Off"
+      },
+      {
+        "img": "images/items/settings/level_lock.png",
+        "codes": "level_lock_setting, active_level_lock",
+        "inherit_codes": false,
+        "name": "Level Lock On (each XP world raises the level cap by 7)"
+      }
+    ],
+    "initial_stage_idx": 1
+  },
+  {
     "name": "Lucky Emblem Limit",
     "img": "images/items/settings/lucky_emblem_limit.png",
     "overlay_font_size": 21,

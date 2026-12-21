@@ -14,6 +14,7 @@ Apworld downloads: https://ap.aesais.net/games/kingdom-hearts-iii (betas: https:
 
 | Pack | Apworld |
 |---|---|
+| 1.2.0 | 2.1.3 to 2.1.6 |
 | 1.1.0 | 2.0.5 to 2.0.6 |
 | 1.1.0-beta.2 (pre-release) | 2.0.0-beta.3 |
 | 1.1.0-beta.1 (pre-release) | 2.0.0 beta (build shared on 2026-11-10) |
@@ -22,7 +23,7 @@ Apworld downloads: https://ap.aesais.net/games/kingdom-hearts-iii (betas: https:
 | 0.4.6 | 0.16.x (alpha) |
 
 ## Logic
-Access rules follow the KH3 apworld (2.0.5): world portals (keyblades, party
+Access rules follow the KH3 apworld (2.1.6): world portals (keyblades, party
 members, or a mix of both per world with Portal Unlocks), the tier-one keyblade
 gate of Data Battles, Twilight Town and Caribbean combat gates, the movement and
 combat requirements of each check (with one Wall Run unlock per world when Wall
@@ -38,7 +39,7 @@ Battles' abilities. The Combat Requirements setting switches back to red.
 
 When connected, the pack reads the seed's settings from the slot data (world
 pools, Gummi space, Portal Unlocks, Wall Run, Chestsanity, Heart Pieces, Melody of Memory songs and
-music chests, Lucky Emblem and Level Up limits...) and tracks items, checks and
+music chests, Lucky Emblem and Level Up limits, Level Lock...) and tracks items, checks and
 photographed Lucky Emblems automatically.
 
 ## Credits

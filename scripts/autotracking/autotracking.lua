@@ -2256,6 +2256,8 @@ function autoFill(slot_data)
         lu_limit = slot_data["kh3_randomizer"]["limiters"]["Level Up Limit"] or 35
     end
     setAmount("lu_limit", lu_limit)
+    -- Seeds before apworld 2.1 have no Level Lock.
+    setStage("level_lock_setting", (slot_data["level_lock"] or 0) ~= 0 and 1 or 0)
 
     -- Moogle Shop Checks
     local ms_limit = slot_data["moogle_shop_checks"] or 0
@@ -2272,8 +2274,23 @@ function autoFill(slot_data)
         tostring(default_base_abilities)))
 end
 
+-- Without this, checks cleared on another seed would stay gray.
+local function resetLocations()
+    local function restore(section)
+        section.AvailableChestCount = section.ChestCount
+    end
+    Tracker.BulkUpdate = true
+    for _, mapping in pairs(LOCATION_MAPPING) do
+        local section = Tracker:FindObjectForCode(mapping.code)
+        if section then restore(section) end
+        forEachOverworldMirror(mapping.code:match("^@[^/]+/(.+)$"), restore)
+    end
+    Tracker.BulkUpdate = false
+end
+
 function onClear(slot_data)
     CUR_INDEX = -1
+    resetLocations()
     ExpandSlotData(slot_data)
     ApplyLuckyEmblems(nil)
     LoadChestKeyblades(slot_data)
