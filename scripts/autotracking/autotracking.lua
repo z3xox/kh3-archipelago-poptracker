@@ -2346,6 +2346,10 @@ KH3_WORLD_CODE_TO_TAB = {
     ["rg"]     = "Radiant Garden",
     ["rg_DLC"] = "Radiant Garden",
     ["GardenOfAssemblage"] = "Overworld",
+    ["po"]     = "100 Acre Woods",
+    -- No tab of their own: these open the map that holds their pins
+    ["ew"]     = "KG",
+    ["dw"]     = "Overworld",
     -- Gummi zones (gm_50 is a cutscene)
     ["gm"]     = "Gummi Space",
     -- Kingdom Hearts 0.2 inside KH3 (/Game/Maps/APKH02*)
@@ -2382,8 +2386,19 @@ KH3_ROOM_ID_TO_SUBTAB = {
     ["APKH02Depths"]          = "Depths of Darkness",
 }
 
--- Nested tabs by minimap id (tells the Caribbean islands apart)
+-- Nested tabs by minimap id (tells the Galaxy Toys floors and the Caribbean islands apart)
 KH3_MINIMAP_ID_TO_SUBTAB = {
+    -- Galaxy Toys: U is the top floor, d01 to d03 the vents
+    ["ts02_1"]          = "Galaxy 1F+Top",
+    ["ts02_U"]          = "Galaxy 1F+Top",
+    ["ts02_2"]          = "Galaxy 2F+Vents",
+    ["ts02_d01"]        = "Galaxy 2F+Vents",
+    ["ts02_d02"]        = "Galaxy 2F+Vents",
+    ["ts02_d03"]        = "Galaxy 2F+Vents",
+    ["ts02_3"]          = "Galaxy 3F",
+    ["ts02_3a"]         = "Galaxy 3F",
+    ["ts02_3b"]         = "Galaxy 3F",
+    ["ts02_3c"]         = "Galaxy 3F",
     ["ra01_01"]         = "Hills A+Tower",  -- Kingdom of Corona: The Forest / Tower
     ["ca02_Center"]     = "Horseshoe",      -- Horseshoe Island
     ["ca02_Forest"]     = "Exile Island",
@@ -2435,6 +2450,9 @@ function onKH3MapChanged(message)
         print(string.format("onKH3MapChanged: minimap_id=%s room_id=%s -> ActivateTab '%s'",
             tostring(minimap_id), tostring(room_id), subtab))
         Tracker:UiHint("ActivateTab", subtab)
+    else
+        print(string.format("onKH3MapChanged: no nested tab for minimap_id=%s room_id=%s",
+            tostring(minimap_id), tostring(room_id)))
     end
 end
 
