@@ -1,6 +1,19 @@
 {
   "versions": [
   {
+    "package_version": "1.2.0",
+    "download_url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.2.0/kh3-archipelago-poptracker-v1.2.0.zip",
+    "sha256": "66da743a10cd63160a364182bd3ba463afe4bcf96edbc94f33f1e00dfb4be736",
+    "changelog": [
+      "For the KH3 apworld 2.1.3 to 2.1.6. Seeds from apworld 2.0.5 and 2.0.6 need pack 1.1.0.",
+      "Fixed checks staying gray from a previous seed: connecting now resets every check, including the ones marked by hand, before reading the seed's.",
+      "Seed settings, Chestsanity keyblades, Song Bonuses and Melody of Memory chests are read again on 2.1 seeds.",
+      "Level Lock: Level Ups follow the level cap, raised by 7 for each XP world open. New setting, read from the seed.",
+      "Kingdom Hearts 0.2 no longer counts as an XP world for Level Ups, as in the apworld.",
+      "The Roxas unlock check no longer needs Oblivion and Oathkeeper, as in the apworld."
+    ]
+  },
+  {
     "package_version": "1.1.0",
     "download_url": "https://github.com/z3xox/kh3-archipelago-poptracker/releases/download/v1.1.0/kh3-archipelago-poptracker-v1.1.0.zip",
     "sha256": "b021d20df1637b135e56bb5b0a1577b1ed708ff2b542023031245e0d0d18912e",
