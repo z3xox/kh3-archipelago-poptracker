@@ -104,21 +104,8 @@ function update_minigame_rank_overlays()
 end
 
 -- ============================================================
--- Portal keyblades / world tiers
+-- Portal unlocks
 -- ============================================================
-
--- Tier-one portal keyblades (100 Acre Wood has none).
-TIER_ONE_KEYBLADE_CODES = {
-    "kb_heros_origin",     -- Olympus
-    "kb_favorite_deputy",  -- Toy Box
-    "kb_happy_gear",       -- Monstropolis
-    "kb_ever_after",       -- Kingdom of Corona
-    "kb_wheel_of_fate",    -- The Caribbean
-    "kb_crystal_snow",     -- Arendelle
-    "kb_nano_gear",        -- San Fransokyo
-}
-
-TIER_ONE_KEYBLADE_REQUIRED = 3
 
 local function hasCode(code)
     if not code then return false end
@@ -181,7 +168,6 @@ PORTAL_PARTY_BY_KEYBLADE = {
     kb_oblivion        = {"party_aqua"},
     kb_starlight       = {"party_ventus"},
     kingdom_key        = {"party_kairi"},
-    kb_oathkeeper      = {"party_riku"},
 }
 
 local function partyOpens(keyblade)
@@ -238,6 +224,15 @@ function song_bonus(location_id)
     return 0
 end
 
+-- Local junk of the seed: AP location id -> true, from slot_data. They are not multiworld checks.
+LOCAL_JUNK = {}
+
+-- $not_local_junk|<AP location id> (visibility; Hide Junk Checks off shows them anyway)
+function not_local_junk(location_id)
+    if LOCAL_JUNK[tonumber(location_id)] and hasCode("hide_junk_checks") then return 0 end
+    return 1
+end
+
 -- World pools set to junk: pool name -> true, from slot_data.
 JUNK_WORLD_POOLS = {}
 
@@ -269,20 +264,6 @@ function any_mom_song()
     for song_id = 0, 255 do
         if hasCode("mom_song_" .. song_id) then return 1 end
     end
-    return 0
-end
-
--- Open tier-one worlds (keyblades, or characters with party portals).
-function count_tier_one_keyblades()
-    local count = 0
-    for _, keyblade in ipairs(TIER_ONE_KEYBLADE_CODES) do
-        if portalOpen(keyblade) then count = count + 1 end
-    end
-    return count
-end
-
-function has_tier_one_keyblades()
-    if count_tier_one_keyblades() >= TIER_ONE_KEYBLADE_REQUIRED then return 1 end
     return 0
 end
 
@@ -368,16 +349,8 @@ end
 -- World reachability
 -- ============================================================
 
--- Worlds that also need three tier-one worlds open.
-TIER_GATED_WORLDS = {
-    ["Data Battles"] = true,
-}
-
 local function worldLevel(world, keyblade)
     if keyblade and not portalOpen(keyblade) then return LEVEL_NONE end
-    if TIER_GATED_WORLDS[world] and count_tier_one_keyblades() < TIER_ONE_KEYBLADE_REQUIRED then
-        return LEVEL_NONE
-    end
     if world == "Keyblade Graveyard" and not hasCode("unlock_attraction_flow") then
         return LEVEL_NONE
     end
@@ -411,6 +384,14 @@ function can_reach_any_world(...)
         best = math.max(best, worldLevel(world, WORLD_PORTAL_KEYBLADES[world]))
     end
     return best
+end
+
+-- $ingredient_portal|<keyblade>: pickups in a junk world do not count.
+function ingredient_portal(keyblade)
+    for world, world_keyblade in pairs(WORLD_PORTAL_KEYBLADES) do
+        if world_keyblade == keyblade and JUNK_WORLD_POOLS[world] then return 0 end
+    end
+    return portal(keyblade)
 end
 
 -- ============================================================
@@ -655,8 +636,16 @@ COLISEUM_WORLD_COMPLETION = {
     ["San Fransokyo"]     = {keyblade="kb_nano_gear", routes={{{codes={"ability_pole_spin"},count=1},{codes={"fire"},count=1},{codes={"thunder"},count=1},{codes={"unlock_magic"},count=1},{codes={"blizzard","water"},count=1}}}},
 }
 
-local function coliseumWorldLevel(world)
-    local entry = COLISEUM_WORLD_COMPLETION[world]
+-- Same for the worlds that only the goal or the Data Battles count.
+local COMMON_COMBAT = {codes={"ability_block","ability_air_slide","ability_dodge_roll","cure","unlock_magic"},count=5,combat=true}
+EXTRA_WORLD_COMPLETION = {
+    ["Dark World"]         = {keyblade="kb_oblivion", routes={{COMMON_COMBAT}}},
+    ["Keyblade Graveyard"] = {keyblade="kb_starlight", routes={{{codes={"wr_keyblade_graveyard"},count=1},COMMON_COMBAT}}},
+    ["Re Mind"]            = {keyblade="kingdom_key", routes={{{codes={"wr_re_mind"},count=1},COMMON_COMBAT}}},
+}
+
+local function completedWorldLevel(world)
+    local entry = COLISEUM_WORLD_COMPLETION[world] or EXTRA_WORLD_COMPLETION[world]
     if entry == nil then return LEVEL_NONE end
     return math.min(worldLevel(world, entry.keyblade), anyRouteLevel(entry.routes))
 end
@@ -665,27 +654,20 @@ end
 function can_complete_coliseum_worlds(...)
     local level = LEVEL_NORMAL
     for _, world in ipairs({...}) do
-        level = math.min(level, coliseumWorldLevel(world))
+        level = math.min(level, completedWorldLevel(world))
     end
     return level
 end
 
--- Worlds Required counts the main worlds, plus Dark World once Anti-Aqua is in logic.
+-- Worlds Required counts the main worlds and Dark World.
 local function goalWorldsLevel(required)
-    local normal, reachable = 0, 0
-    local function add(level)
-        if level >= LEVEL_NORMAL then normal = normal + 1 end
-        if level > LEVEL_NONE then reachable = reachable + 1 end
-    end
-    for world, _ in pairs(COLISEUM_WORLD_COMPLETION) do
-        add(coliseumWorldLevel(world))
-    end
-    if hasCode("active_dark_world") and portalOpen("kb_oblivion") then
-        add(combat("ability_block", "ability_air_slide", "ability_dodge_roll", "cure", "unlock_magic"))
-    end
-    if normal >= required then return LEVEL_NORMAL end
-    if reachable >= required then return LEVEL_SEQUENCE_BREAK end
-    return LEVEL_NONE
+    return countLevel(function(min_level)
+        local count = completedWorldLevel("Dark World") >= min_level and 1 or 0
+        for world, _ in pairs(COLISEUM_WORLD_COMPLETION) do
+            if completedWorldLevel(world) >= min_level then count = count + 1 end
+        end
+        return count
+    end, required)
 end
 
 -- ^$can_reach_final_boss: enough Heart Pieces and enough worlds completed
@@ -694,6 +676,45 @@ function can_reach_final_boss()
         return LEVEL_NONE
     end
     return goalWorldsLevel(Tracker:ProviderCountForCode("worlds_required"))
+end
+
+-- ============================================================
+-- Data Battles
+-- ============================================================
+
+-- World each battle's portal waits for; Data Saix (8) and Data Xion (13) have their own rule.
+DATA_BATTLE_WORLDS = {
+    [1] = "Re Mind", [2] = "Dark World", [3] = "Twilight Town", [4] = "Olympus",
+    [5] = "The Caribbean", [6] = "Arendelle", [7] = "Kingdom of Corona",
+    [9] = "Keyblade Graveyard", [10] = "San Fransokyo", [11] = "Monstropolis", [12] = "Toy Box",
+}
+DATA_SAIX_WORLDS_REQUIRED = 3
+
+local function completedDataWorlds(min_level)
+    local count = 0
+    for _, world in pairs(DATA_BATTLE_WORLDS) do
+        if completedWorldLevel(world) >= min_level then count = count + 1 end
+    end
+    return count
+end
+
+-- ^$data_battle_open|<battle number>
+function data_battle_open(battle)
+    battle = tonumber(battle)
+    if battle == 8 then return countLevel(completedDataWorlds, DATA_SAIX_WORLDS_REQUIRED) end
+    if battle == 13 then
+        return hasCode("kb_oathkeeper") and hasCode("kb_oblivion") and LEVEL_NORMAL or LEVEL_NONE
+    end
+    return completedWorldLevel(DATA_BATTLE_WORLDS[battle])
+end
+
+-- ^$all_data_battles_open
+function all_data_battles_open()
+    local level = LEVEL_NORMAL
+    for battle = 1, 13 do
+        level = math.min(level, data_battle_open(battle))
+    end
+    return level
 end
 
 -- ============================================================
@@ -755,7 +776,7 @@ local SPACE_ZONE_COMPLETIONS = {
 local function completedMainWorlds(min_level)
     local count = 0
     for world, _ in pairs(COLISEUM_WORLD_COMPLETION) do
-        if coliseumWorldLevel(world) >= min_level then count = count + 1 end
+        if completedWorldLevel(world) >= min_level then count = count + 1 end
     end
     return count
 end
@@ -789,7 +810,7 @@ function space_special_weapons(needed)
         if worldLevel("Twilight Town", LANDING_WORLDS["Twilight Town"]) >= min_level then
             count = count + 1
         end
-        if coliseumWorldLevel("Monstropolis") >= min_level then count = count + 1 end
+        if completedWorldLevel("Monstropolis") >= min_level then count = count + 1 end
         return count
     end, tonumber(needed) or 0)
 end

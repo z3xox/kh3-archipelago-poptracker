@@ -2,7 +2,7 @@
   {
     "name": "Radiant Garden",
     "access_rules": [
-      "active_radiant_garden,$portal|kb_oathkeeper,$has_tier_one_keyblades"
+      "active_radiant_garden"
     ],
     "children": [
       {
@@ -15,7 +15,7 @@
                 "name": "Data Battles - EVENT_DATAB_001 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|1,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -34,7 +34,7 @@
                 "name": "Data Battles - EVENT_DATAB_002 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|2,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -53,7 +53,7 @@
                 "name": "Data Battles - EVENT_DATAB_003 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|3,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -72,7 +72,7 @@
                 "name": "Data Battles - EVENT_DATAB_004 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|4,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -91,7 +91,7 @@
                 "name": "Data Battles - EVENT_DATAB_005 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|5,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -110,7 +110,7 @@
                 "name": "Data Battles - EVENT_DATAB_006 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|6,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -129,7 +129,7 @@
                 "name": "Data Battles - EVENT_DATAB_007 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide|fire,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|7,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide|fire,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -148,7 +148,7 @@
                 "name": "Data Battles - EVENT_DATAB_008 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide|blizzard,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|8,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide|blizzard,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -167,7 +167,7 @@
                 "name": "Data Battles - EVENT_DATAB_009 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|9,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -186,7 +186,7 @@
                 "name": "Data Battles - EVENT_DATAB_010 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|10,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -205,7 +205,7 @@
                 "name": "Data Battles - EVENT_DATAB_011 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|11,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -224,7 +224,7 @@
                 "name": "Data Battles - EVENT_DATAB_012 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|12,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -243,7 +243,7 @@
                 "name": "Data Battles - EVENT_DATAB_013 - RandomizedItem",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$data_battle_open|13,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ]
               }
             ],
@@ -262,7 +262,7 @@
                 "name": "Data Battles - Unlock Riku",
                 "item_count": 1,
                 "access_rules": [
-                  "^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide|fire|blizzard,^$combat_any|ability_counter_kick|ability_counter_slash"
+                  "^$all_data_battles_open,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic|ability_second_chance|ability_withstand_combo|ability_glide|fire|blizzard,^$combat_any|ability_counter_kick|ability_counter_slash"
                 ],
                 "visibility_rules": [
                   "active_ally_characters"

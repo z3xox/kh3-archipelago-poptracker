@@ -240,6 +240,9 @@
             "item_count": 1,
             "access_rules": [
               "$has_all_classic_kingdom_games"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023440"
             ]
           }
         ],

@@ -16,6 +16,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023910"
             ]
           },
           {
@@ -23,6 +26,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023911"
             ]
           },
           {
@@ -30,6 +36,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023912"
             ]
           },
           {
@@ -37,6 +46,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023913"
             ]
           },
           {
@@ -44,6 +56,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023914"
             ]
           },
           {
@@ -51,6 +66,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023915"
             ]
           },
           {
@@ -58,6 +76,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023916"
             ]
           },
           {
@@ -65,6 +86,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023917"
             ]
           },
           {
@@ -72,6 +96,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023918"
             ]
           },
           {
@@ -79,6 +106,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023919"
             ]
           },
           {
@@ -86,6 +116,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023920"
             ]
           },
           {
@@ -93,6 +126,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023921"
             ]
           },
           {
@@ -100,6 +136,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023922"
             ]
           },
           {
@@ -107,6 +146,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023923"
             ]
           },
           {
@@ -114,6 +156,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023924"
             ]
           },
           {
@@ -121,6 +166,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023925"
             ]
           },
           {
@@ -128,6 +176,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023926"
             ]
           },
           {
@@ -135,6 +186,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023927"
             ]
           },
           {
@@ -142,6 +196,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023928"
             ]
           },
           {
@@ -149,6 +206,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023929"
             ]
           },
           {
@@ -156,6 +216,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023930"
             ]
           },
           {
@@ -163,6 +226,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023931"
             ]
           },
           {
@@ -170,6 +236,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023932"
             ]
           },
           {
@@ -177,6 +246,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023933"
             ]
           },
           {
@@ -184,6 +256,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023934"
             ]
           },
           {
@@ -191,6 +266,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023935"
             ]
           },
           {
@@ -198,6 +276,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023936"
             ]
           },
           {
@@ -205,6 +286,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023937"
             ]
           },
           {
@@ -212,6 +296,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023938"
             ]
           },
           {
@@ -219,6 +306,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023939"
             ]
           },
           {
@@ -226,6 +316,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023940"
             ]
           },
           {
@@ -233,6 +326,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023941"
             ]
           },
           {
@@ -240,6 +336,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023942"
             ]
           },
           {
@@ -247,6 +346,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023943"
             ]
           },
           {
@@ -254,6 +356,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023944"
             ]
           },
           {
@@ -261,6 +366,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023945"
             ]
           },
           {
@@ -268,6 +376,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023946"
             ]
           },
           {
@@ -275,6 +386,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023947"
             ]
           },
           {
@@ -282,6 +396,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023948"
             ]
           },
           {
@@ -289,6 +406,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023949"
             ]
           },
           {
@@ -296,6 +416,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023950"
             ]
           },
           {
@@ -303,6 +426,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023951"
             ]
           },
           {
@@ -310,6 +436,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023952"
             ]
           },
           {
@@ -317,6 +446,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023953"
             ]
           },
           {
@@ -324,6 +456,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023954"
             ]
           },
           {
@@ -331,6 +466,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023955"
             ]
           },
           {
@@ -338,6 +476,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023956"
             ]
           },
           {
@@ -345,6 +486,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023957"
             ]
           },
           {
@@ -352,6 +496,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023958"
             ]
           },
           {
@@ -359,6 +506,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023959"
             ]
           },
           {
@@ -366,6 +516,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023960"
             ]
           },
           {
@@ -373,6 +526,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023961"
             ]
           },
           {
@@ -380,6 +536,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023962"
             ]
           },
           {
@@ -387,6 +546,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023963"
             ]
           },
           {
@@ -394,6 +556,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023964"
             ]
           },
           {
@@ -401,6 +566,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023965"
             ]
           },
           {
@@ -408,6 +576,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023966"
             ]
           },
           {
@@ -415,6 +586,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023967"
             ]
           },
           {
@@ -422,6 +596,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023968"
             ]
           },
           {
@@ -429,6 +606,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023969"
             ]
           },
           {
@@ -436,6 +616,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023970"
             ]
           },
           {
@@ -443,6 +626,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023971"
             ]
           },
           {
@@ -450,6 +636,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023972"
             ]
           },
           {
@@ -457,6 +646,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023973"
             ]
           },
           {
@@ -464,6 +656,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023974"
             ]
           },
           {
@@ -471,6 +666,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023975"
             ]
           },
           {
@@ -478,6 +676,9 @@
             "item_count": 1,
             "access_rules": [
               "^$can_complete_coliseum_worlds|Olympus|Twilight Town|Toy Box|Kingdom of Corona|Monstropolis|Arendelle|The Caribbean|San Fransokyo,^$can_reach_final_boss"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023976"
             ]
           }
         ],
@@ -502,6 +703,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kingdom_key|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023997"
             ]
           },
           {
@@ -509,6 +713,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_heros_origin|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023998"
             ]
           },
           {
@@ -516,6 +723,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_shooting_star|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023999"
             ]
           },
           {
@@ -523,6 +733,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_favorite_deputy|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024000"
             ]
           },
           {
@@ -530,6 +743,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_ever_after|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024001"
             ]
           },
           {
@@ -537,6 +753,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_ever_after|10"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024002"
             ]
           },
           {
@@ -544,6 +763,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_happy_gear|6"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024003"
             ]
           },
           {
@@ -551,6 +773,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_crystal_snow|9"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024004"
             ]
           },
           {
@@ -558,6 +783,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_hunny_spout|6"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024005"
             ]
           },
           {
@@ -565,6 +793,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_nano_gear|6"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024006"
             ]
           },
           {
@@ -572,6 +803,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_wheel_of_fate|6"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024007"
             ]
           },
           {
@@ -579,6 +813,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_classic_tone|6"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024008"
             ]
           },
           {
@@ -586,6 +823,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_classic_tone|9"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024009"
             ]
           },
           {
@@ -593,6 +833,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_grand_chef|3"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024010"
             ]
           },
           {
@@ -600,6 +843,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_starlight|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024011"
             ]
           },
           {
@@ -607,6 +853,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_oathkeeper|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024012"
             ]
           },
           {
@@ -614,6 +863,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_oathkeeper|9"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024013"
             ]
           },
           {
@@ -621,6 +873,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_oblivion|4"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024014"
             ]
           },
           {
@@ -628,6 +883,9 @@
             "item_count": 1,
             "access_rules": [
               "$keyblade_upgrade|kb_oblivion|9"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263024015"
             ]
           }
         ],

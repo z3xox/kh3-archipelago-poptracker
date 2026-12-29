@@ -13,7 +13,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023652"
+            ]
           }
         ],
         "map_locations": [
@@ -30,7 +33,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 016",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023661"
+            ]
           }
         ],
         "map_locations": [
@@ -50,17 +56,26 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 001",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023646"
+            ]
           },
           {
             "name": "Ingredients+ - Arendelle - Pickup 008",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023653"
+            ]
           },
           {
             "name": "Ingredients+ - Arendelle - Pickup 010",
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,ability_air_slide,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023655"
             ]
           }
         ],
@@ -78,7 +93,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 012",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023657"
+            ]
           }
         ],
         "map_locations": [
@@ -98,7 +116,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 013",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023658"
+            ]
           }
         ],
         "map_locations": [
@@ -118,11 +139,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 014",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023659"
+            ]
           },
           {
             "name": "Ingredients+ - Arendelle - Pickup 015",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023660"
+            ]
           }
         ],
         "map_locations": [
@@ -147,6 +174,9 @@
               "ability_air_slide,ability_pole_spin,ability_superjump,ability_wall_kick,wr_arendelle,$portal|kb_crystal_snow",
               "ability_air_slide,ability_pole_spin,ability_superjump,aero,unlock_magic,wr_arendelle,$portal|kb_crystal_snow",
               "ability_air_slide,ability_pole_spin,wr_arendelle,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_crystal_snow"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023662"
             ]
           }
         ],
@@ -170,7 +200,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 018",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023663"
+            ]
           }
         ],
         "map_locations": [
@@ -190,7 +223,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 004",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023649"
+            ]
           }
         ],
         "map_locations": [
@@ -210,7 +246,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 003",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023648"
+            ]
           }
         ],
         "map_locations": [
@@ -230,11 +269,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 005",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023650"
+            ]
           },
           {
             "name": "Ingredients+ - Arendelle - Pickup 006",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023651"
+            ]
           }
         ],
         "map_locations": [
@@ -257,11 +302,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 009",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023654"
+            ]
           },
           {
             "name": "Ingredients+ - Arendelle - Pickup 011",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023656"
+            ]
           }
         ],
         "map_locations": [
@@ -281,7 +332,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Arendelle - Pickup 002",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023647"
+            ]
           }
         ],
         "map_locations": [
@@ -312,11 +366,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 034",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023745"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 035",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023746"
+            ]
           }
         ],
         "map_locations": [
@@ -333,11 +393,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 021",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023732"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 023",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023734"
+            ]
           }
         ],
         "map_locations": [
@@ -354,11 +420,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 019",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023730"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 020",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023731"
+            ]
           }
         ],
         "map_locations": [
@@ -375,15 +447,24 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 018",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023729"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 022",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023733"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 040",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023751"
+            ]
           }
         ],
         "map_locations": [
@@ -400,15 +481,24 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 024",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023735"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 025",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023736"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 026",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023737"
+            ]
           }
         ],
         "map_locations": [
@@ -428,7 +518,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 027",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023738"
+            ]
           }
         ],
         "map_locations": [
@@ -451,6 +544,9 @@
             "item_count": 1,
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023726"
             ]
           },
           {
@@ -458,6 +554,9 @@
             "item_count": 1,
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023727"
             ]
           },
           {
@@ -465,6 +564,9 @@
             "item_count": 1,
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023728"
             ]
           }
         ],
@@ -486,39 +588,66 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 028",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023739"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 029",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023740"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 030",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023741"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 031",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023742"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 032",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023743"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 033",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023744"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 041",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023752"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 042",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023753"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 043",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023754"
+            ]
           }
         ],
         "map_locations": [
@@ -541,6 +670,9 @@
             "item_count": 1,
             "access_rules": [
               "^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023773"
             ]
           },
           {
@@ -548,6 +680,9 @@
             "item_count": 1,
             "access_rules": [
               "^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023774"
             ]
           }
         ],
@@ -568,33 +703,54 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 054",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023765"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 055",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023766"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 056",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023767"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 057",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023768"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 058",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023769"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 059",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023770"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 060",
             "item_count": 1,
             "access_rules": [
               "^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023771"
             ]
           },
           {
@@ -602,6 +758,9 @@
             "item_count": 1,
             "access_rules": [
               "^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023772"
             ]
           }
         ],
@@ -622,19 +781,31 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 045",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023756"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 051",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023762"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 052",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023763"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 053",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023764"
+            ]
           }
         ],
         "map_locations": [
@@ -654,11 +825,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 049",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023760"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 050",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023761"
+            ]
           }
         ],
         "map_locations": [
@@ -678,19 +855,31 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 044",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023755"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 046",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023757"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 047",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023758"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 048",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023759"
+            ]
           }
         ],
         "map_locations": [
@@ -710,11 +899,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 013",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023724"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 014",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023725"
+            ]
           }
         ],
         "map_locations": [
@@ -731,11 +926,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 010",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023721"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 011",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023722"
+            ]
           }
         ],
         "map_locations": [
@@ -752,35 +953,59 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 005",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023716"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 006",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023717"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023718"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 008",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023719"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 009",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023720"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 037",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023748"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 038",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023749"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 039",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023750"
+            ]
           }
         ],
         "map_locations": [
@@ -797,7 +1022,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 012",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023723"
+            ]
           }
         ],
         "map_locations": [
@@ -814,11 +1042,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 003",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023714"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 004",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023715"
+            ]
           }
         ],
         "map_locations": [
@@ -835,15 +1069,24 @@
         "sections": [
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 001",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023712"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 002",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023713"
+            ]
           },
           {
             "name": "Ingredients+ - Kingdom of Corona - Pickup 036",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023747"
+            ]
           }
         ],
         "map_locations": [
@@ -871,7 +1114,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 005",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023701"
+            ]
           }
         ],
         "map_locations": [
@@ -888,7 +1134,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 006",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023702"
+            ]
           }
         ],
         "map_locations": [
@@ -905,7 +1154,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023703"
+            ]
           }
         ],
         "map_locations": [
@@ -926,6 +1178,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
               "wr_monstropolis,$portal|kb_happy_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023705"
             ]
           },
           {
@@ -934,6 +1189,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
               "wr_monstropolis,$portal|kb_happy_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023706"
             ]
           }
         ],
@@ -955,7 +1213,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 008",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023704"
+            ]
           }
         ],
         "map_locations": [
@@ -972,15 +1233,24 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 001",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023697"
+            ]
           },
           {
             "name": "Ingredients+ - Monstropolis - Pickup 002",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023698"
+            ]
           },
           {
             "name": "Ingredients+ - Monstropolis - Pickup 003",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023699"
+            ]
           }
         ],
         "map_locations": [
@@ -997,7 +1267,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 004",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023700"
+            ]
           }
         ],
         "map_locations": [
@@ -1014,23 +1287,38 @@
         "sections": [
           {
             "name": "Ingredients+ - Monstropolis - Pickup 011",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023707"
+            ]
           },
           {
             "name": "Ingredients+ - Monstropolis - Pickup 012",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023708"
+            ]
           },
           {
             "name": "Ingredients+ - Monstropolis - Pickup 013",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023709"
+            ]
           },
           {
             "name": "Ingredients+ - Monstropolis - Pickup 014",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023710"
+            ]
           },
           {
             "name": "Ingredients+ - Monstropolis - Pickup 015",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023711"
+            ]
           }
         ],
         "map_locations": [
@@ -1058,11 +1346,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Olympus - Pickup 006",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023669"
+            ]
           },
           {
             "name": "Ingredients+ - Olympus - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023670"
+            ]
           }
         ],
         "map_locations": [
@@ -1082,7 +1376,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Olympus - Pickup 009",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023672"
+            ]
           }
         ],
         "map_locations": [
@@ -1106,6 +1403,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023683"
             ]
           },
           {
@@ -1114,6 +1414,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023684"
             ]
           },
           {
@@ -1122,6 +1425,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023685"
             ]
           },
           {
@@ -1130,6 +1436,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023686"
             ]
           }
         ],
@@ -1156,6 +1465,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023687"
             ]
           },
           {
@@ -1163,6 +1475,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023695"
             ]
           },
           {
@@ -1170,6 +1485,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023696"
             ]
           }
         ],
@@ -1196,6 +1514,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023680"
             ]
           },
           {
@@ -1204,6 +1525,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023681"
             ]
           },
           {
@@ -1211,6 +1535,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023682"
             ]
           },
           {
@@ -1218,6 +1545,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023688"
             ]
           },
           {
@@ -1225,6 +1555,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023690"
             ]
           },
           {
@@ -1232,6 +1565,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023693"
             ]
           },
           {
@@ -1239,6 +1575,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023694"
             ]
           }
         ],
@@ -1265,6 +1604,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023674"
             ]
           },
           {
@@ -1273,6 +1615,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023675"
             ]
           },
           {
@@ -1281,6 +1626,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023676"
             ]
           },
           {
@@ -1289,6 +1637,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023677"
             ]
           },
           {
@@ -1297,6 +1648,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023678"
             ]
           },
           {
@@ -1305,6 +1659,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023679"
             ]
           }
         ],
@@ -1331,6 +1688,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023691"
             ]
           },
           {
@@ -1339,6 +1699,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023692"
             ]
           }
         ],
@@ -1365,6 +1728,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023673"
             ]
           }
         ],
@@ -1391,6 +1757,9 @@
             "access_rules": [
               "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023689"
             ]
           }
         ],
@@ -1417,6 +1786,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023666"
             ]
           },
           {
@@ -1425,6 +1797,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023668"
             ]
           },
           {
@@ -1433,6 +1808,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023671"
             ]
           }
         ],
@@ -1458,6 +1836,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023665"
             ]
           }
         ],
@@ -1483,6 +1864,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023667"
             ]
           }
         ],
@@ -1508,6 +1892,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
               "wr_olympus,$portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023664"
             ]
           }
         ],
@@ -1540,7 +1927,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 016",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023539"
+            ]
           }
         ],
         "map_locations": [
@@ -1557,7 +1947,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 002",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023525"
+            ]
           }
         ],
         "map_locations": [
@@ -1574,7 +1967,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 009",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023532"
+            ]
           }
         ],
         "map_locations": [
@@ -1591,7 +1987,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 001",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023524"
+            ]
           }
         ],
         "map_locations": [
@@ -1608,11 +2007,17 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 012",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023535"
+            ]
           },
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 014",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023537"
+            ]
           }
         ],
         "map_locations": [
@@ -1629,7 +2034,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 003",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023526"
+            ]
           }
         ],
         "map_locations": [
@@ -1646,7 +2054,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 013",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023536"
+            ]
           }
         ],
         "map_locations": [
@@ -1663,7 +2074,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 011",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023534"
+            ]
           }
         ],
         "map_locations": [
@@ -1680,23 +2094,38 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 004",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023527"
+            ]
           },
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 005",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023528"
+            ]
           },
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 006",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023529"
+            ]
           },
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023530"
+            ]
           },
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 008",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023531"
+            ]
           }
         ],
         "map_locations": [
@@ -1713,7 +2142,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 015",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023538"
+            ]
           }
         ],
         "map_locations": [
@@ -1730,7 +2162,10 @@
         "sections": [
           {
             "name": "Ingredients+ - San Fransokyo - Pickup 010",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023533"
+            ]
           }
         ],
         "map_locations": [
@@ -1760,49 +2195,49 @@
             "name": "Ingredients+ - The Caribbean - Pickup 042",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023581"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 043",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023582"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 037",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023576"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 038",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023577"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 044",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023583"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 045",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023584"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 046",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023585"
             ]
           }
         ],
@@ -1822,35 +2257,35 @@
             "name": "Ingredients+ - The Caribbean - Pickup 098",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023637"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 100",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023639"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 101",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023640"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 103",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023642"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 104",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023643"
             ]
           }
         ],
@@ -1873,7 +2308,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 021",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023560"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -1884,7 +2319,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 022",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023561"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -1895,7 +2330,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 024",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023563"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -1906,7 +2341,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 025",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023564"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -1917,7 +2352,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 028",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023567"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -1947,21 +2382,21 @@
             "name": "Ingredients+ - The Caribbean - Pickup 091",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023630"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 092",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023631"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 093",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023632"
             ]
           }
         ],
@@ -1981,42 +2416,42 @@
             "name": "Ingredients+ - The Caribbean - Pickup 055",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023594"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 056",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023595"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 057",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023596"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 058",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023597"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 059",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023598"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 060",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023599"
             ]
           }
         ],
@@ -2036,28 +2471,28 @@
             "name": "Ingredients+ - The Caribbean - Pickup 079",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023618"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 081",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023620"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 086",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023625"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 090",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023629"
             ],
             "access_rules": [
               "wr_the_caribbean"
@@ -2080,35 +2515,35 @@
             "name": "Ingredients+ - The Caribbean - Pickup 073",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023612"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 074",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023613"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 075",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023614"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 076",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023615"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 077",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023616"
             ]
           }
         ],
@@ -2128,14 +2563,14 @@
             "name": "Ingredients+ - The Caribbean - Pickup 039",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023578"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 047",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023586"
             ]
           }
         ],
@@ -2155,35 +2590,35 @@
             "name": "Ingredients+ - The Caribbean - Pickup 034",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023573"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 035",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023574"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 036",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023575"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 040",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023579"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 041",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023580"
             ]
           }
         ],
@@ -2203,49 +2638,49 @@
             "name": "Ingredients+ - The Caribbean - Pickup 094",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023633"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 095",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023634"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 096",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023635"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 099",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023638"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 102",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023641"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 105",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023644"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 106",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023645"
             ]
           }
         ],
@@ -2268,7 +2703,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 023",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023562"
             ]
           }
         ],
@@ -2288,21 +2723,21 @@
             "name": "Ingredients+ - The Caribbean - Pickup 027",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023566"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 032",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023571"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 033",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023572"
             ]
           }
         ],
@@ -2322,7 +2757,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 026",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023565"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2333,7 +2768,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 029",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023568"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2363,7 +2798,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 031",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023570"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2374,7 +2809,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 030",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023569"
             ],
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2404,7 +2839,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 048",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023587"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2414,7 +2849,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 049",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023588"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2424,7 +2859,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 050",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023589"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2434,7 +2869,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 051",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023590"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2444,7 +2879,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 052",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023591"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2454,7 +2889,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 053",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023592"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2464,7 +2899,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 054",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023593"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|ability_high_jump"
@@ -2474,56 +2909,56 @@
             "name": "Ingredients+ - The Caribbean - Pickup 065",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023604"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 066",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023605"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 068",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023607"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 069",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023608"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 070",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023609"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 063",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023602"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 064",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023603"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 067",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023606"
             ]
           }
         ],
@@ -2543,7 +2978,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 013",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023552"
             ],
             "access_rules": [
               "$has_any|ability_doubleflight|wr_the_caribbean"
@@ -2566,14 +3001,14 @@
             "name": "Ingredients+ - The Caribbean - Pickup 001",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023540"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 002",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023541"
             ]
           }
         ],
@@ -2593,7 +3028,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 003",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023542"
             ]
           }
         ],
@@ -2613,42 +3048,42 @@
             "name": "Ingredients+ - The Caribbean - Pickup 015",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023554"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 016",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023555"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 017",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023556"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 018",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023557"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 019",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023558"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 020",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023559"
             ]
           }
         ],
@@ -2668,56 +3103,56 @@
             "name": "Ingredients+ - The Caribbean - Pickup 004",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023543"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 005",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023544"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 006",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023545"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 007",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023546"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 008",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023547"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 009",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023548"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 010",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023549"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 011",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023550"
             ]
           }
         ],
@@ -2737,7 +3172,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 014",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023553"
             ]
           }
         ],
@@ -2757,7 +3192,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 012",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023551"
             ]
           }
         ],
@@ -2777,7 +3212,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 078",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023617"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2787,7 +3222,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 080",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023619"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2797,7 +3232,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 082",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023621"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2807,7 +3242,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 083",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023622"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2817,7 +3252,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 084",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023623"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2827,7 +3262,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 085",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023624"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2837,7 +3272,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 087",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023626"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2847,7 +3282,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 088",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023627"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2857,7 +3292,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 089",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023628"
             ],
             "access_rules": [
               "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate"
@@ -2885,14 +3320,14 @@
             "name": "Ingredients+ - The Caribbean - Pickup 071",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023610"
             ]
           },
           {
             "name": "Ingredients+ - The Caribbean - Pickup 072",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023611"
             ]
           }
         ],
@@ -2912,7 +3347,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 061",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023600"
             ],
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2923,7 +3358,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 062",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023601"
             ],
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2934,7 +3369,7 @@
             "name": "Ingredients+ - The Caribbean - Pickup 097",
             "item_count": 1,
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023636"
             ],
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate",
@@ -2971,35 +3406,59 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 004",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023778"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 005",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023779"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023781"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 008",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023782"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 011",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023785"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 012",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023786"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 013",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023787"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 014",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023788"
+            ]
           }
         ],
         "map_locations": [
@@ -3016,7 +3475,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 021",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023795"
+            ]
           }
         ],
         "map_locations": [
@@ -3036,7 +3498,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 024",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023798"
+            ]
           }
         ],
         "map_locations": [
@@ -3057,6 +3522,9 @@
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
               "wr_toy_box,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023796"
             ]
           },
           {
@@ -3065,6 +3533,9 @@
             "access_rules": [
               "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
               "wr_toy_box,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023801"
             ]
           }
         ],
@@ -3090,6 +3561,9 @@
             "access_rules": [
               "$has_any|ability_air_slide|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023797"
             ]
           }
         ],
@@ -3113,19 +3587,31 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 015",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023789"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 016",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023790"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 017",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023791"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 018",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023792"
+            ]
           }
         ],
         "map_locations": [
@@ -3142,11 +3628,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 025",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023799"
+            ]
           },
           {
             "name": "Ingredients+ - Toy Box - Pickup 026",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023800"
+            ]
           }
         ],
         "map_locations": [
@@ -3163,7 +3655,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 019",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023793"
+            ]
           }
         ],
         "map_locations": [
@@ -3185,6 +3680,9 @@
               "$has_any|ability_doubleflight|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023775"
             ]
           },
           {
@@ -3194,6 +3692,9 @@
               "$has_any|ability_doubleflight|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023776"
             ]
           },
           {
@@ -3203,6 +3704,9 @@
               "$has_any|ability_doubleflight|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023777"
             ]
           },
           {
@@ -3212,6 +3716,9 @@
               "$has_any|ability_doubleflight|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023780"
             ]
           },
           {
@@ -3221,6 +3728,9 @@
               "$has_any|ability_doubleflight|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023783"
             ]
           },
           {
@@ -3230,6 +3740,9 @@
               "$has_any|ability_doubleflight|wr_toy_box,$portal|kb_favorite_deputy",
               "ability_air_slide,ability_superjump,ability_wall_kick,$portal|kb_favorite_deputy",
               "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023784"
             ]
           }
         ],
@@ -3253,7 +3766,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 028",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023802"
+            ]
           }
         ],
         "map_locations": [
@@ -3270,7 +3786,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 029",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023803"
+            ]
           }
         ],
         "map_locations": [
@@ -3287,7 +3806,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Toy Box - Pickup 020",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023794"
+            ]
           }
         ],
         "map_locations": [
@@ -3315,15 +3837,24 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 002",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023805"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 003",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023806"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 011",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023814"
+            ]
           }
         ],
         "map_locations": [
@@ -3340,7 +3871,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 018",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023821"
+            ]
           }
         ],
         "map_locations": [
@@ -3357,15 +3891,24 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 004",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023807"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 006",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023809"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 007",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023810"
+            ]
           }
         ],
         "map_locations": [
@@ -3382,7 +3925,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 001",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023804"
+            ]
           }
         ],
         "map_locations": [
@@ -3399,19 +3945,31 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 008",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023811"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 009",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023812"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 010",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023813"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 013",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023816"
+            ]
           }
         ],
         "map_locations": [
@@ -3428,11 +3986,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 005",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023808"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 012",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023815"
+            ]
           }
         ],
         "map_locations": [
@@ -3449,7 +4013,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 015",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023818"
+            ]
           }
         ],
         "map_locations": [
@@ -3466,7 +4033,10 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 014",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023817"
+            ]
           }
         ],
         "map_locations": [
@@ -3483,11 +4053,17 @@
         "sections": [
           {
             "name": "Ingredients+ - Twilight Town - Pickup 016",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023819"
+            ]
           },
           {
             "name": "Ingredients+ - Twilight Town - Pickup 017",
-            "item_count": 1
+            "item_count": 1,
+            "visibility_rules": [
+              "$not_local_junk|1263023820"
+            ]
           }
         ],
         "map_locations": [

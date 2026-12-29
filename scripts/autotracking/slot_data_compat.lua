@@ -11,7 +11,6 @@ local MIXED_PORTAL_KEYBLADES = {
     ["Arendelle"] = "kb_crystal_snow",
     ["Kingdom of Corona"] = "kb_ever_after",
     ["Dark World"] = "kb_oblivion",
-    ["Radiant Garden"] = "kb_oathkeeper",
     ["San Fransokyo"] = "kb_nano_gear",
     ["Monstropolis"] = "kb_happy_gear",
     ["Toy Box"] = "kb_favorite_deputy",
@@ -68,6 +67,17 @@ local function expandCatalog(catalog)
     catalog["entries"] = entries
 end
 
+-- Apworld 2.3.0+: junk checks stay in the catalog but give a local consumable.
+local function loadLocalJunk(catalog)
+    LOCAL_JUNK = {}
+    for _, entry in ipairs(type(catalog) == "table" and catalog["entries"] or {}) do
+        local changes = type(entry) == "table" and entry[3]
+        if type(changes) == "table" and changes["local_junk"] then
+            LOCAL_JUNK[tonumber(entry[1])] = true
+        end
+    end
+end
+
 local function decodeMixedPortals(mask)
     MIXED_PARTY_PORTALS = {}
     mask = tonumber(mask) or 0
@@ -116,6 +126,7 @@ function ExpandSlotData(slot_data)
         expandOptions(slot_data, tracker)
     end
     expandCatalog(slot_data["location_catalog"])
+    loadLocalJunk(slot_data["location_catalog"])
     if slot_data["portal_unlocks"] == 2 then
         decodeMixedPortals(slot_data["mixed_portal_unlocks"])
     end

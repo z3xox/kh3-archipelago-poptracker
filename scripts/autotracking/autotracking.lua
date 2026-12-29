@@ -1805,7 +1805,7 @@ function LoadSongBonuses(slot_data)
     local count = 0
     for _, entry in ipairs((type(catalog) == "table" and catalog["entries"]) or {}) do
         local ap_id = type(entry) == "table" and tonumber(entry[1])
-        if ap_id and ap_id >= SONG_BONUS_ID_MIN and ap_id < SONG_BONUS_ID_MAX then
+        if ap_id and not LOCAL_JUNK[ap_id] and ap_id >= SONG_BONUS_ID_MIN and ap_id < SONG_BONUS_ID_MAX then
             SONG_BONUS[ap_id] = true
             count = count + 1
         end
@@ -1825,7 +1825,7 @@ function LoadMusicChests(slot_data)
         local changes = type(entry) == "table" and entry[3]
         local song = type(changes) == "table" and changes["music_chest_kind"] and tonumber(changes["mom_song_id"])
         local chest_id = song and tonumber(entry[1])
-        local mapping = chest_id and LOCATION_MAPPING[chest_id]
+        local mapping = chest_id and not LOCAL_JUNK[chest_id] and LOCATION_MAPPING[chest_id]
         if mapping then
             song = math.floor(song)
             -- A short song list makes a song open several chests (apworld 2.0).
@@ -2008,7 +2008,7 @@ end
 -- Kept to reapply the pool settings when Hide Junk Checks changes
 POOL_SLOT_DATA = nil
 
--- Pool modes: vanilla adds no checks, junk only holds filler or traps
+-- Pool modes: vanilla adds no checks, junk gives local consumables
 local VANILLA_POOL_MODE = 1
 local JUNK_POOL_MODE = 3
 
@@ -2198,6 +2198,7 @@ function autoFill(slot_data)
     local catalog = slot_data["location_catalog"]
     for _, entry in ipairs((type(catalog) == "table" and catalog["entries"]) or {}) do
         local ap_id = type(entry) == "table" and tonumber(entry[1])
+        if ap_id and LOCAL_JUNK[ap_id] then ap_id = nil end
         if ap_id and ap_id >= MOM_LOCATION_ID_BASE and ap_id < MOM_LOCATION_ID_BASE + MOM_SONG_ID_SPAN then
             mom_active[tostring(ap_id - MOM_LOCATION_ID_BASE)] = true
         elseif ap_id and MUSIC_CHEST_PLACEMENT_BY_ID[ap_id] then

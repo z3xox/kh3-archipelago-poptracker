@@ -15,505 +15,655 @@
             "name": "Ingredients - Crab",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_the_caribbean,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
             ],
             "visibility_rules": [
-              "active_caribbean_ingredients"
+              "active_caribbean_ingredients,$not_local_junk|1263023465"
             ]
           },
           {
             "name": "Ingredients - Scallop",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023466"
             ]
           },
           {
             "name": "Ingredients - Lobster",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_ever_after",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_the_caribbean,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023467"
             ]
           },
           {
             "name": "Ingredients - Sole",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023468"
             ]
           },
           {
             "name": "Ingredients - Eel",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_ever_after"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023469"
             ]
           },
           {
             "name": "Ingredients - Sea Bass",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_nano_gear",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$ingredient_portal|kb_nano_gear",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023470"
             ]
           },
           {
             "name": "Ingredients - Mussel",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_ever_after",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_the_caribbean,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023471"
             ]
           },
           {
             "name": "Ingredients - Cod",
             "item_count": 1,
             "access_rules": [
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023472"
             ]
           },
           {
             "name": "Ingredients - Pumpkin",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$ingredient_portal|kb_favorite_deputy",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023473"
             ]
           },
           {
             "name": "Ingredients - Zucchini",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_nano_gear",
-              "$has_any|ability_doubleflight|unlock_wall_run,$portal|kb_nano_gear",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$ingredient_portal|kb_nano_gear",
+              "$has_any|ability_doubleflight|wr_san_fransokyo,$ingredient_portal|kb_nano_gear",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023474"
             ]
           },
           {
             "name": "Ingredients - Onion",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$portal|kb_nano_gear",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$ingredient_portal|kb_nano_gear",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023475"
             ]
           },
           {
             "name": "Ingredients - Tomato",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$portal|kb_nano_gear",
-              "$has_any|ability_doubleflight|unlock_wall_run,$portal|kb_nano_gear",
-              "$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$ingredient_portal|kb_nano_gear",
+              "$has_any|ability_doubleflight|wr_san_fransokyo,$ingredient_portal|kb_nano_gear",
+              "$ingredient_portal|kb_favorite_deputy",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023476"
             ]
           },
           {
             "name": "Ingredients - Eggplant",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_nano_gear",
-              "unlock_wall_run,$portal|kb_ever_after",
-              "unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll,$portal|kb_ever_after",
-              "unlock_wall_run,$portal|kb_nano_gear"
+              "$ingredient_portal|kb_nano_gear",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after",
+              "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll,$ingredient_portal|kb_ever_after",
+              "wr_san_fransokyo,$ingredient_portal|kb_nano_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023477"
             ]
           },
           {
             "name": "Ingredients - Carrot",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_crystal_snow",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow"
+              "$ingredient_portal|kb_crystal_snow",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023478"
             ]
           },
           {
             "name": "Ingredients - Garlic",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy",
-              "$portal|kb_nano_gear",
-              "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_ever_after",
-              "unlock_wall_run,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll,$portal|kb_ever_after",
-              "unlock_wall_run,$portal|kb_nano_gear"
+              "$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_nano_gear",
+              "ability_doubleflight,ability_high_jump,$ingredient_portal|kb_favorite_deputy",
+              "wr_toy_box,$ingredient_portal|kb_favorite_deputy",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after",
+              "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll,$ingredient_portal|kb_ever_after",
+              "wr_san_fransokyo,$ingredient_portal|kb_nano_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023479"
             ]
           },
           {
             "name": "Ingredients - Celery",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_happy_gear"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_happy_gear",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin",
+              "wr_monstropolis,$ingredient_portal|kb_happy_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023480"
             ]
           },
           {
             "name": "Ingredients - Morel",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_ever_after",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023481"
             ]
           },
           {
             "name": "Ingredients - Porcini",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023482"
             ]
           },
           {
             "name": "Ingredients - Chanterelle",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_ever_after",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_ever_after",
+              "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023483"
             ]
           },
           {
             "name": "Ingredients - Portobello",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023484"
             ]
           },
           {
             "name": "Ingredients - Black Truffle",
             "item_count": 1,
             "access_rules": [
-              "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after",
-              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_ever_after",
+              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023485"
             ]
           },
           {
             "name": "Ingredients - King Oyster Mushroom",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_ever_after",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023486"
             ]
           },
           {
             "name": "Ingredients - Black Trumpet",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_ever_after",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_ever_after",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023487"
             ]
           },
           {
             "name": "Ingredients - Miller Mushroom",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023488"
             ]
           },
           {
             "name": "Ingredients - Cloves",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_favorite_deputy",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023489"
             ]
           },
           {
             "name": "Ingredients - Rosemary",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_ever_after",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023490"
             ]
           },
           {
             "name": "Ingredients - Thyme",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy",
-              "$has_any|ability_doubleflight|ability_high_jump,$portal|kb_ever_after",
-              "$portal|kb_ever_after",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_favorite_deputy",
+              "$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_ever_after",
+              "$ingredient_portal|kb_ever_after",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023491"
             ]
           },
           {
             "name": "Ingredients - Bay Leaf",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_ever_after",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$ingredient_portal|kb_ever_after",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023492"
             ]
           },
           {
             "name": "Ingredients - Basil",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy",
-              "$portal|kb_ever_after",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_ever_after"
+              "$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_ever_after",
+              "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_kingdom_of_corona,$ingredient_portal|kb_ever_after"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023493"
             ]
           },
           {
             "name": "Ingredients - Dill",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$has_any|ability_air_slide|ability_glide|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_any|ability_air_slide|ability_glide|wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023494"
             ]
           },
           {
             "name": "Ingredients - Parsley",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_favorite_deputy",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_favorite_deputy",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_olympus,$ingredient_portal|kb_heros_origin",
+              "wr_the_caribbean,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023495"
             ]
           },
           {
             "name": "Ingredients - Saffron",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
-              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "unlock_wall_run,$portal|kb_happy_gear",
-              "unlock_wall_run,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_happy_gear",
+              "ability_superjump,aero,unlock_magic,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "wr_monstropolis,$ingredient_portal|kb_happy_gear",
+              "wr_the_caribbean,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023496"
             ]
           },
           {
             "name": "Ingredients - Apricot",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023497"
             ]
           },
           {
             "name": "Ingredients - Gooseberry",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "unlock_wall_run,$portal|kb_crystal_snow"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "wr_arendelle,$ingredient_portal|kb_crystal_snow"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023498"
             ]
           },
           {
             "name": "Ingredients - Lemon",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_superjump,ability_wall_kick,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023499"
             ]
           },
           {
             "name": "Ingredients - Orange",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
-              "unlock_wall_run,$portal|kb_happy_gear"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_happy_gear",
+              "wr_monstropolis,$ingredient_portal|kb_happy_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023500"
             ]
           },
           {
             "name": "Ingredients - Raspberry",
             "item_count": 1,
             "access_rules": [
-              "ability_air_slide,ability_doubleflight,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow"
+              "ability_air_slide,ability_doubleflight,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023501"
             ]
           },
           {
             "name": "Ingredients - Pear",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_happy_gear",
-              "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_happy_gear"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_happy_gear",
+              "wr_olympus,$ingredient_portal|kb_heros_origin",
+              "wr_monstropolis,$ingredient_portal|kb_happy_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023502"
             ]
           },
           {
             "name": "Ingredients - Blackberry",
             "item_count": 1,
             "access_rules": [
-              "ability_air_slide,ability_pole_spin,ability_superjump,ability_wall_kick,unlock_wall_run,$portal|kb_crystal_snow",
-              "ability_air_slide,ability_pole_spin,ability_superjump,aero,unlock_magic,unlock_wall_run,$portal|kb_crystal_snow",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$portal|kb_crystal_snow",
-              "ability_air_slide,ability_pole_spin,unlock_wall_run,$has_any|ability_doubleflight|ability_high_jump,$portal|kb_crystal_snow"
+              "ability_air_slide,ability_pole_spin,ability_superjump,ability_wall_kick,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "ability_air_slide,ability_pole_spin,ability_superjump,aero,unlock_magic,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$ingredient_portal|kb_crystal_snow",
+              "ability_air_slide,ability_pole_spin,wr_arendelle,$has_any|ability_doubleflight|ability_high_jump,$ingredient_portal|kb_crystal_snow"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023503"
             ]
           },
           {
             "name": "Ingredients - Apple",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023504"
             ]
           },
           {
             "name": "Ingredients - Cheese",
             "item_count": 1,
             "access_rules": [
-              "$has_any|ability_air_slide|unlock_wall_run,$portal|kb_favorite_deputy",
-              "$portal|kb_favorite_deputy",
-              "$portal|kb_happy_gear",
-              "$portal|kb_nano_gear",
-              "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
-              "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_favorite_deputy"
+              "$has_any|ability_air_slide|wr_toy_box,$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_happy_gear",
+              "$ingredient_portal|kb_nano_gear",
+              "ability_doubleflight,ability_high_jump,$ingredient_portal|kb_favorite_deputy",
+              "ability_superjump,aero,unlock_magic,$ingredient_portal|kb_favorite_deputy",
+              "wr_toy_box,$ingredient_portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023505"
             ]
           },
           {
             "name": "Ingredients - Chocolate",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_favorite_deputy",
-              "$has_any|ability_doubleflight|ability_high_jump|unlock_wall_run,$portal|kb_favorite_deputy"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_favorite_deputy",
+              "$has_any|ability_doubleflight|ability_high_jump|wr_toy_box,$ingredient_portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023506"
             ]
           },
           {
             "name": "Ingredients - Caviar",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_favorite_deputy"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023507"
             ]
           },
           {
             "name": "Ingredients - Butter",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_favorite_deputy",
-              "$portal|kb_nano_gear"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_nano_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023508"
             ]
           },
           {
             "name": "Ingredients - Olive Oil",
             "item_count": 1,
             "access_rules": [
-              "$has_any|ability_air_slide|unlock_wall_run,$portal|kb_favorite_deputy",
-              "$portal|kb_happy_gear",
-              "$portal|kb_nano_gear",
-              "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
-              "ability_superjump,aero,unlock_magic,$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_favorite_deputy"
+              "$has_any|ability_air_slide|wr_toy_box,$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_happy_gear",
+              "$ingredient_portal|kb_nano_gear",
+              "ability_doubleflight,ability_high_jump,$ingredient_portal|kb_favorite_deputy",
+              "ability_superjump,aero,unlock_magic,$ingredient_portal|kb_favorite_deputy",
+              "wr_toy_box,$ingredient_portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023509"
             ]
           },
           {
             "name": "Ingredients - Cornichon",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$portal|kb_favorite_deputy",
-              "$has_any|ability_doubleflight|ability_high_jump|unlock_wall_run,$portal|kb_favorite_deputy"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$ingredient_portal|kb_favorite_deputy",
+              "$has_any|ability_doubleflight|ability_high_jump|wr_toy_box,$ingredient_portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023510"
             ]
           },
           {
             "name": "Ingredients - Rice",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$portal|kb_nano_gear"
+              "$ingredient_portal|kb_happy_gear",
+              "$ingredient_portal|kb_nano_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023511"
             ]
           },
           {
             "name": "Ingredients - Veal",
             "item_count": 1,
             "access_rules": [
-              "^$has_twilight_town_combat,$portal|kb_shooting_star",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_heros_origin"
+              "^$has_twilight_town_combat,$ingredient_portal|kb_shooting_star",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$ingredient_portal|kb_heros_origin",
+              "wr_olympus,$ingredient_portal|kb_heros_origin"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023520"
             ]
           },
           {
             "name": "Ingredients - Beef",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_favorite_deputy",
-              "$portal|kb_happy_gear",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "ability_doubleflight,ability_high_jump,$portal|kb_favorite_deputy",
-              "unlock_wall_run,$portal|kb_heros_origin",
-              "unlock_wall_run,$portal|kb_favorite_deputy"
+              "$ingredient_portal|kb_favorite_deputy",
+              "$ingredient_portal|kb_happy_gear",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "ability_doubleflight,ability_high_jump,$ingredient_portal|kb_favorite_deputy",
+              "wr_olympus,$ingredient_portal|kb_heros_origin",
+              "wr_toy_box,$ingredient_portal|kb_favorite_deputy"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023521"
             ]
           },
           {
             "name": "Ingredients - Quail",
             "item_count": 1,
             "access_rules": [
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$portal|kb_nano_gear"
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$ingredient_portal|kb_nano_gear"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023522"
             ]
           },
           {
             "name": "Ingredients - Filet Mignon",
             "item_count": 1,
             "access_rules": [
-              "$portal|kb_happy_gear",
-              "$has_any|ability_doubleflight|unlock_wall_run,$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients",
-              "$has_caribbean_safety_tool,$portal|kb_wheel_of_fate,active_caribbean_ingredients"
+              "$ingredient_portal|kb_happy_gear",
+              "$has_any|ability_doubleflight|wr_the_caribbean,$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients",
+              "$has_caribbean_safety_tool,$ingredient_portal|kb_wheel_of_fate,active_caribbean_ingredients"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023523"
             ]
           }
         ],

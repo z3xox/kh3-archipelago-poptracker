@@ -13,6 +13,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023050"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023050"
             ]
           },
           {
@@ -22,7 +25,7 @@
               "$chest_keyblade|1263023050"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071626"
+              "$song_bonus|1264071626,$not_local_junk|1264071626"
             ]
           }
         ],
@@ -42,6 +45,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023051"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023051"
             ]
           },
           {
@@ -51,7 +57,7 @@
               "$chest_keyblade|1263023051"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071627"
+              "$song_bonus|1264071627,$not_local_junk|1264071627"
             ]
           }
         ],
@@ -71,6 +77,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023052"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023052"
             ]
           },
           {
@@ -80,7 +89,7 @@
               "$chest_keyblade|1263023052"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071628"
+              "$song_bonus|1264071628,$not_local_junk|1264071628"
             ]
           }
         ],
@@ -100,6 +109,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023053"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023053"
             ]
           },
           {
@@ -109,7 +121,7 @@
               "$chest_keyblade|1263023053"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071629"
+              "$song_bonus|1264071629,$not_local_junk|1264071629"
             ]
           }
         ],
@@ -129,6 +141,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023055"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023055"
             ]
           },
           {
@@ -138,7 +153,7 @@
               "$chest_keyblade|1263023055"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071631"
+              "$song_bonus|1264071631,$not_local_junk|1264071631"
             ]
           }
         ],
@@ -158,6 +173,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023056"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023056"
             ]
           },
           {
@@ -167,7 +185,7 @@
               "$chest_keyblade|1263023056"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071632"
+              "$song_bonus|1264071632,$not_local_junk|1264071632"
             ]
           }
         ],
@@ -187,6 +205,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023057"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023057"
             ]
           },
           {
@@ -196,7 +217,7 @@
               "$chest_keyblade|1263023057"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071633"
+              "$song_bonus|1264071633,$not_local_junk|1264071633"
             ]
           }
         ],
@@ -216,6 +237,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023058"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023058"
             ]
           },
           {
@@ -225,7 +249,7 @@
               "$chest_keyblade|1263023058"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071634"
+              "$song_bonus|1264071634,$not_local_junk|1264071634"
             ]
           }
         ],
@@ -245,6 +269,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023059"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023059"
             ]
           },
           {
@@ -254,7 +281,7 @@
               "$chest_keyblade|1263023059"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071635"
+              "$song_bonus|1264071635,$not_local_junk|1264071635"
             ]
           }
         ],
@@ -274,6 +301,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023060"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023060"
             ]
           },
           {
@@ -283,7 +313,7 @@
               "$chest_keyblade|1263023060"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071636"
+              "$song_bonus|1264071636,$not_local_junk|1264071636"
             ]
           }
         ],
@@ -303,6 +333,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023061"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023061"
             ]
           },
           {
@@ -312,7 +345,7 @@
               "$chest_keyblade|1263023061"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071637"
+              "$song_bonus|1264071637,$not_local_junk|1264071637"
             ]
           }
         ],
@@ -332,6 +365,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023062"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023062"
             ]
           },
           {
@@ -341,7 +377,7 @@
               "$chest_keyblade|1263023062"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071638"
+              "$song_bonus|1264071638,$not_local_junk|1264071638"
             ]
           }
         ],
@@ -361,6 +397,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023065"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023065"
             ]
           },
           {
@@ -370,7 +409,7 @@
               "$chest_keyblade|1263023065"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071641"
+              "$song_bonus|1264071641,$not_local_junk|1264071641"
             ]
           }
         ],
@@ -390,6 +429,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023066"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023066"
             ]
           },
           {
@@ -399,7 +441,7 @@
               "$chest_keyblade|1263023066"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071642"
+              "$song_bonus|1264071642,$not_local_junk|1264071642"
             ]
           }
         ],
@@ -419,6 +461,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023067"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023067"
             ]
           },
           {
@@ -428,7 +473,7 @@
               "$chest_keyblade|1263023067"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071643"
+              "$song_bonus|1264071643,$not_local_junk|1264071643"
             ]
           }
         ],
@@ -448,6 +493,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023068"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023068"
             ]
           },
           {
@@ -457,7 +505,7 @@
               "$chest_keyblade|1263023068"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071644"
+              "$song_bonus|1264071644,$not_local_junk|1264071644"
             ]
           }
         ],
@@ -477,6 +525,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023069"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023069"
             ]
           },
           {
@@ -486,7 +537,7 @@
               "$chest_keyblade|1263023069"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071645"
+              "$song_bonus|1264071645,$not_local_junk|1264071645"
             ]
           }
         ],
@@ -506,6 +557,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023071"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023071"
             ]
           },
           {
@@ -515,7 +569,7 @@
               "$chest_keyblade|1263023071"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071647"
+              "$song_bonus|1264071647,$not_local_junk|1264071647"
             ]
           }
         ],
@@ -535,6 +589,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023072"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023072"
             ]
           },
           {
@@ -544,7 +601,7 @@
               "$chest_keyblade|1263023072"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071648"
+              "$song_bonus|1264071648,$not_local_junk|1264071648"
             ]
           }
         ],
@@ -564,6 +621,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023073"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023073"
             ]
           },
           {
@@ -573,7 +633,7 @@
               "$chest_keyblade|1263023073"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071649"
+              "$song_bonus|1264071649,$not_local_junk|1264071649"
             ]
           }
         ],
@@ -593,6 +653,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023074"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023074"
             ]
           },
           {
@@ -602,7 +665,7 @@
               "$chest_keyblade|1263023074"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071650"
+              "$song_bonus|1264071650,$not_local_junk|1264071650"
             ]
           }
         ],
@@ -622,6 +685,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023075"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023075"
             ]
           },
           {
@@ -631,7 +697,7 @@
               "$chest_keyblade|1263023075"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071651"
+              "$song_bonus|1264071651,$not_local_junk|1264071651"
             ]
           }
         ],
@@ -651,6 +717,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023076"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023076"
             ]
           },
           {
@@ -660,7 +729,7 @@
               "$chest_keyblade|1263023076"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071652"
+              "$song_bonus|1264071652,$not_local_junk|1264071652"
             ]
           }
         ],
@@ -680,6 +749,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023077"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023077"
             ]
           },
           {
@@ -689,7 +761,7 @@
               "$chest_keyblade|1263023077"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071653"
+              "$song_bonus|1264071653,$not_local_junk|1264071653"
             ]
           }
         ],
@@ -709,6 +781,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023078"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023078"
             ]
           },
           {
@@ -718,7 +793,7 @@
               "$chest_keyblade|1263023078"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071654"
+              "$song_bonus|1264071654,$not_local_junk|1264071654"
             ]
           }
         ],
@@ -738,6 +813,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023079"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023079"
             ]
           },
           {
@@ -747,7 +825,7 @@
               "$chest_keyblade|1263023079"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071655"
+              "$song_bonus|1264071655,$not_local_junk|1264071655"
             ]
           }
         ],
@@ -767,6 +845,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023080"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023080"
             ]
           },
           {
@@ -776,7 +857,7 @@
               "$chest_keyblade|1263023080"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071656"
+              "$song_bonus|1264071656,$not_local_junk|1264071656"
             ]
           }
         ],
@@ -796,6 +877,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023081"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023081"
             ]
           },
           {
@@ -805,7 +889,7 @@
               "$chest_keyblade|1263023081"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071657"
+              "$song_bonus|1264071657,$not_local_junk|1264071657"
             ]
           }
         ],
@@ -825,6 +909,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023083"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023083"
             ]
           },
           {
@@ -834,7 +921,7 @@
               "$chest_keyblade|1263023083"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071659"
+              "$song_bonus|1264071659,$not_local_junk|1264071659"
             ]
           }
         ],
@@ -854,6 +941,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023084"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023084"
             ]
           },
           {
@@ -863,7 +953,7 @@
               "$chest_keyblade|1263023084"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071660"
+              "$song_bonus|1264071660,$not_local_junk|1264071660"
             ]
           }
         ],
@@ -883,6 +973,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023085"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023085"
             ]
           },
           {
@@ -892,7 +985,7 @@
               "$chest_keyblade|1263023085"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071661"
+              "$song_bonus|1264071661,$not_local_junk|1264071661"
             ]
           }
         ],
@@ -912,6 +1005,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023063"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023063"
             ]
           },
           {
@@ -921,7 +1017,7 @@
               "$chest_keyblade|1263023063"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071639"
+              "$song_bonus|1264071639,$not_local_junk|1264071639"
             ]
           },
           {
@@ -929,6 +1025,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023064"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023064"
             ]
           },
           {
@@ -938,7 +1037,7 @@
               "$chest_keyblade|1263023064"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071640"
+              "$song_bonus|1264071640,$not_local_junk|1264071640"
             ]
           },
           {
@@ -946,6 +1045,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023070"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023070"
             ]
           },
           {
@@ -955,7 +1057,7 @@
               "$chest_keyblade|1263023070"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071646"
+              "$song_bonus|1264071646,$not_local_junk|1264071646"
             ]
           }
         ],
@@ -975,6 +1077,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023054"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023054"
             ]
           },
           {
@@ -984,7 +1089,7 @@
               "$chest_keyblade|1263023054"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071630"
+              "$song_bonus|1264071630,$not_local_junk|1264071630"
             ]
           },
           {
@@ -992,6 +1097,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023082"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023082"
             ]
           },
           {
@@ -1001,7 +1109,7 @@
               "$chest_keyblade|1263023082"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071658"
+              "$song_bonus|1264071658,$not_local_junk|1264071658"
             ]
           }
         ],

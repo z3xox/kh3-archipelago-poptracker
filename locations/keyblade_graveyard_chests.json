@@ -1,9 +1,6 @@
 [
   {
     "name": "Keyblade Graveyard - Chests",
-    "access_rules": [
-      "active_keyblade_graveyard"
-    ],
     "children": [
       {
         "name": "Keyblade Graveyard - Chest 1 (Large Chest, The Badlands)",
@@ -32,6 +29,12 @@
             "x": 78,
             "y": 423
           }
+        ],
+        "access_rules": [
+          "active_keyblade_graveyard"
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard"
         ]
       },
       {
@@ -41,19 +44,22 @@
             "name": "Keyblade Graveyard - Chest 3 (Large Chest, The Skein of Severance: Trail of Valediction)",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023087,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023087,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023087,$portal|kingdom_key"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023087"
             ]
           },
           {
             "name": "Keyblade Graveyard - Chest 3 (Large Chest, The Skein of Severance: Trail of Valediction) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023087,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023087,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023087,$portal|kingdom_key"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071663"
+              "$song_bonus|1264071663,$not_local_junk|1264071663"
             ]
           }
         ],
@@ -63,6 +69,10 @@
             "x": 294,
             "y": 537
           }
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard",
+          "active_remind"
         ]
       },
       {
@@ -92,6 +102,12 @@
             "x": 117,
             "y": 323
           }
+        ],
+        "access_rules": [
+          "active_keyblade_graveyard"
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard"
         ]
       },
       {
@@ -101,19 +117,22 @@
             "name": "Keyblade Graveyard - Chest 5 (Small Chest, The Skein of Severance: Trail of Valediction)",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023089,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023089,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023089,$portal|kingdom_key"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023089"
             ]
           },
           {
             "name": "Keyblade Graveyard - Chest 5 (Small Chest, The Skein of Severance: Trail of Valediction) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023089,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023089,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023089,$portal|kingdom_key"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071665"
+              "$song_bonus|1264071665,$not_local_junk|1264071665"
             ]
           }
         ],
@@ -123,6 +142,10 @@
             "x": 451,
             "y": 304
           }
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard",
+          "active_remind"
         ]
       },
       {
@@ -132,19 +155,22 @@
             "name": "Keyblade Graveyard - Chest 6 (Small Chest, The Skein of Severance: Twist of Isolation)",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023090,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023090,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023090,$portal|kingdom_key"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023090"
             ]
           },
           {
             "name": "Keyblade Graveyard - Chest 6 (Small Chest, The Skein of Severance: Twist of Isolation) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023090,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023090,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023090,$portal|kingdom_key"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071666"
+              "$song_bonus|1264071666,$not_local_junk|1264071666"
             ]
           }
         ],
@@ -154,6 +180,10 @@
             "x": 448,
             "y": 211
           }
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard",
+          "active_remind"
         ]
       },
       {
@@ -163,19 +193,22 @@
             "name": "Keyblade Graveyard - Chest 4 (Small Chest, The Skein of Severance: Trail of Valediction)",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023088,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023088,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023088,$portal|kingdom_key"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023088"
             ]
           },
           {
             "name": "Keyblade Graveyard - Chest 4 (Small Chest, The Skein of Severance: Trail of Valediction) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023088,$portal|kb_starlight",
+              "active_keyblade_graveyard,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023088,$portal|kb_starlight",
               "active_remind,^$combat|ability_block|ability_air_slide|ability_dodge_roll|cure|unlock_magic,unlock_attraction_flow,$chest_keyblade|1263023088,$portal|kingdom_key"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071664"
+              "$song_bonus|1264071664,$not_local_junk|1264071664"
             ]
           }
         ],
@@ -185,6 +218,10 @@
             "x": 338,
             "y": 453
           }
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard",
+          "active_remind"
         ]
       },
       {
@@ -214,11 +251,14 @@
             "x": 75,
             "y": 511
           }
+        ],
+        "access_rules": [
+          "active_keyblade_graveyard"
+        ],
+        "visibility_rules": [
+          "active_keyblade_graveyard"
         ]
       }
-    ],
-    "visibility_rules": [
-      "active_keyblade_graveyard"
     ]
   }
 ]

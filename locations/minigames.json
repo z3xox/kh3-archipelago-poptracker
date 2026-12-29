@@ -13,6 +13,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023871"
             ]
           },
           {
@@ -20,6 +23,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090430"
             ]
           },
           {
@@ -27,6 +33,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090431"
             ]
           },
           {
@@ -34,6 +43,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023884"
             ]
           },
           {
@@ -41,6 +53,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023885"
             ]
           },
           {
@@ -48,6 +63,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023886"
             ]
           },
           {
@@ -55,6 +73,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023887"
             ]
           },
           {
@@ -62,6 +83,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_toy_box"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023888"
             ]
           }
         ],
@@ -83,6 +107,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023872"
             ]
           },
           {
@@ -90,6 +117,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090432"
             ]
           },
           {
@@ -97,6 +127,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090433"
             ]
           },
           {
@@ -104,6 +137,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023889"
             ]
           },
           {
@@ -111,6 +147,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023890"
             ]
           },
           {
@@ -118,6 +157,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023891"
             ]
           },
           {
@@ -125,6 +167,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023892"
             ]
           },
           {
@@ -132,6 +177,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_kingdom_of_corona,^$combat_at_least|2|ability_air_slide|ability_block|ability_dodge_roll"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023893"
             ]
           }
         ],
@@ -153,6 +201,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023873"
             ]
           },
           {
@@ -160,6 +211,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090434"
             ]
           },
           {
@@ -167,6 +221,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090435"
             ]
           },
           {
@@ -174,6 +231,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023874"
             ]
           },
           {
@@ -181,6 +241,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090436"
             ]
           },
           {
@@ -188,6 +251,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090437"
             ]
           },
           {
@@ -195,6 +261,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023894"
             ]
           },
           {
@@ -202,6 +271,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023895"
             ]
           },
           {
@@ -209,6 +281,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023896"
             ]
           },
           {
@@ -216,6 +291,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023897"
             ]
           },
           {
@@ -223,6 +301,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023898"
             ]
           },
           {
@@ -230,6 +311,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_air_slide,ability_pole_spin,wr_arendelle"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023899"
             ]
           }
         ],
@@ -251,6 +335,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023875"
             ]
           },
           {
@@ -258,6 +345,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090438"
             ]
           },
           {
@@ -265,6 +355,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090439"
             ]
           },
           {
@@ -272,6 +365,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023900"
             ]
           },
           {
@@ -279,6 +375,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023901"
             ]
           },
           {
@@ -286,6 +385,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023902"
             ]
           },
           {
@@ -293,6 +395,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023903"
             ]
           },
           {
@@ -300,6 +405,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023904"
             ]
           }
         ],
@@ -321,6 +429,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023876"
             ]
           },
           {
@@ -328,6 +439,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090440"
             ]
           },
           {
@@ -335,6 +449,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263090441"
             ]
           },
           {
@@ -342,6 +459,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023905"
             ]
           },
           {
@@ -349,6 +469,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023906"
             ]
           },
           {
@@ -356,6 +479,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023907"
             ]
           },
           {
@@ -363,6 +489,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023908"
             ]
           },
           {
@@ -370,6 +499,9 @@
             "item_count": 1,
             "access_rules": [
               "ability_pole_spin,fire,thunder,unlock_magic,$has_any|blizzard|water"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023909"
             ]
           }
         ],

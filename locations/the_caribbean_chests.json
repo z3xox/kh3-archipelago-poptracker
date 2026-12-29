@@ -13,6 +13,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263022994"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263022994"
             ]
           },
           {
@@ -22,7 +25,7 @@
               "$chest_keyblade|1263022994"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071570"
+              "$song_bonus|1264071570,$not_local_junk|1264071570"
             ]
           }
         ],
@@ -42,6 +45,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263022995"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263022995"
             ]
           },
           {
@@ -51,7 +57,7 @@
               "$chest_keyblade|1263022995"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071571"
+              "$song_bonus|1264071571,$not_local_junk|1264071571"
             ]
           }
         ],
@@ -71,6 +77,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263022996"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263022996"
             ]
           },
           {
@@ -80,7 +89,7 @@
               "$chest_keyblade|1263022996"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071572"
+              "$song_bonus|1264071572,$not_local_junk|1264071572"
             ]
           }
         ],
@@ -100,6 +109,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263022997"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263022997"
             ]
           },
           {
@@ -109,7 +121,7 @@
               "$chest_keyblade|1263022997"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071573"
+              "$song_bonus|1264071573,$not_local_junk|1264071573"
             ]
           }
         ],
@@ -129,6 +141,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263022998"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263022998"
             ]
           },
           {
@@ -138,7 +153,7 @@
               "$chest_keyblade|1263022998"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071574"
+              "$song_bonus|1264071574,$not_local_junk|1264071574"
             ]
           }
         ],
@@ -158,6 +173,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263022999"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263022999"
             ]
           },
           {
@@ -167,7 +185,7 @@
               "$chest_keyblade|1263022999"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071575"
+              "$song_bonus|1264071575,$not_local_junk|1264071575"
             ]
           }
         ],
@@ -187,6 +205,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023000"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023000"
             ]
           },
           {
@@ -196,7 +217,7 @@
               "$chest_keyblade|1263023000"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071576"
+              "$song_bonus|1264071576,$not_local_junk|1264071576"
             ]
           }
         ],
@@ -216,6 +237,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_the_caribbean,$chest_keyblade|1263023001"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023001"
             ]
           },
           {
@@ -225,7 +249,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023001"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071577"
+              "$song_bonus|1264071577,$not_local_junk|1264071577"
             ]
           }
         ],
@@ -245,6 +269,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023002"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023002"
             ]
           },
           {
@@ -254,7 +281,7 @@
               "$chest_keyblade|1263023002"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071578"
+              "$song_bonus|1264071578,$not_local_junk|1264071578"
             ]
           }
         ],
@@ -274,6 +301,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023003"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023003"
             ]
           },
           {
@@ -283,7 +313,7 @@
               "$chest_keyblade|1263023003"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071579"
+              "$song_bonus|1264071579,$not_local_junk|1264071579"
             ]
           }
         ],
@@ -303,6 +333,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023004,$has_any|ability_air_slide|ability_glide|wr_the_caribbean"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023004"
             ]
           },
           {
@@ -312,7 +345,7 @@
               "$chest_keyblade|1263023004,$has_any|ability_air_slide|ability_glide|wr_the_caribbean"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071580"
+              "$song_bonus|1264071580,$not_local_junk|1264071580"
             ]
           }
         ],
@@ -332,6 +365,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023005"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023005"
             ]
           },
           {
@@ -341,7 +377,7 @@
               "$chest_keyblade|1263023005"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071581"
+              "$song_bonus|1264071581,$not_local_junk|1264071581"
             ]
           }
         ],
@@ -361,6 +397,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023006"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023006"
             ]
           },
           {
@@ -370,7 +409,7 @@
               "$chest_keyblade|1263023006"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071582"
+              "$song_bonus|1264071582,$not_local_junk|1264071582"
             ]
           }
         ],
@@ -390,6 +429,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023007"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023007"
             ]
           },
           {
@@ -399,7 +441,7 @@
               "$chest_keyblade|1263023007"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071583"
+              "$song_bonus|1264071583,$not_local_junk|1264071583"
             ]
           }
         ],
@@ -419,6 +461,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023008"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023008"
             ]
           },
           {
@@ -428,7 +473,7 @@
               "$chest_keyblade|1263023008"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071584"
+              "$song_bonus|1264071584,$not_local_junk|1264071584"
             ]
           }
         ],
@@ -448,6 +493,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023009"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023009"
             ]
           },
           {
@@ -457,7 +505,7 @@
               "$chest_keyblade|1263023009"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071585"
+              "$song_bonus|1264071585,$not_local_junk|1264071585"
             ]
           }
         ],
@@ -477,6 +525,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023010"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023010"
             ]
           },
           {
@@ -486,7 +537,7 @@
               "$chest_keyblade|1263023010"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071586"
+              "$song_bonus|1264071586,$not_local_junk|1264071586"
             ]
           }
         ],
@@ -506,6 +557,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023011"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023011"
             ]
           },
           {
@@ -515,7 +569,7 @@
               "$chest_keyblade|1263023011"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071587"
+              "$song_bonus|1264071587,$not_local_junk|1264071587"
             ]
           }
         ],
@@ -535,6 +589,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023012"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023012"
             ]
           },
           {
@@ -544,7 +601,7 @@
               "$chest_keyblade|1263023012"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071588"
+              "$song_bonus|1264071588,$not_local_junk|1264071588"
             ]
           }
         ],
@@ -564,6 +621,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023013"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023013"
             ]
           },
           {
@@ -573,7 +633,7 @@
               "$chest_keyblade|1263023013"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071589"
+              "$song_bonus|1264071589,$not_local_junk|1264071589"
             ]
           }
         ],
@@ -593,6 +653,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023015"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023015"
             ]
           },
           {
@@ -602,7 +665,7 @@
               "$chest_keyblade|1263023015"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071591"
+              "$song_bonus|1264071591,$not_local_junk|1264071591"
             ]
           }
         ],
@@ -622,6 +685,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023016"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023016"
             ]
           },
           {
@@ -631,7 +697,7 @@
               "$chest_keyblade|1263023016"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071592"
+              "$song_bonus|1264071592,$not_local_junk|1264071592"
             ]
           }
         ],
@@ -652,6 +718,9 @@
             "access_rules": [
               "ability_air_slide,ability_doubleflight,ability_superjump,ability_wall_kick,$chest_keyblade|1263023020",
               "wr_the_caribbean,$chest_keyblade|1263023020"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023020"
             ]
           },
           {
@@ -662,7 +731,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023020"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071596"
+              "$song_bonus|1264071596,$not_local_junk|1264071596"
             ]
           }
         ],
@@ -683,6 +752,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023021",
               "wr_the_caribbean,$chest_keyblade|1263023021,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023021"
             ]
           },
           {
@@ -693,7 +765,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023021,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071597"
+              "$song_bonus|1264071597,$not_local_junk|1264071597"
             ]
           }
         ],
@@ -713,6 +785,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023022"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023022"
             ]
           },
           {
@@ -722,7 +797,7 @@
               "$chest_keyblade|1263023022"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071598"
+              "$song_bonus|1264071598,$not_local_junk|1264071598"
             ]
           }
         ],
@@ -742,6 +817,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023029"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023029"
             ]
           },
           {
@@ -751,7 +829,7 @@
               "$chest_keyblade|1263023029"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071605"
+              "$song_bonus|1264071605,$not_local_junk|1264071605"
             ]
           }
         ],
@@ -771,6 +849,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023023"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023023"
             ]
           },
           {
@@ -780,7 +861,7 @@
               "$chest_keyblade|1263023023"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071599"
+              "$song_bonus|1264071599,$not_local_junk|1264071599"
             ]
           }
         ],
@@ -800,6 +881,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_the_caribbean,$chest_keyblade|1263023030"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023030"
             ]
           },
           {
@@ -809,7 +893,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023030"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071606"
+              "$song_bonus|1264071606,$not_local_junk|1264071606"
             ]
           }
         ],
@@ -829,6 +913,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023031"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023031"
             ]
           },
           {
@@ -838,7 +925,7 @@
               "$chest_keyblade|1263023031"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071607"
+              "$song_bonus|1264071607,$not_local_junk|1264071607"
             ]
           }
         ],
@@ -858,6 +945,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023032"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023032"
             ]
           },
           {
@@ -867,7 +957,7 @@
               "$chest_keyblade|1263023032"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071608"
+              "$song_bonus|1264071608,$not_local_junk|1264071608"
             ]
           }
         ],
@@ -887,6 +977,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023033"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023033"
             ]
           },
           {
@@ -896,7 +989,7 @@
               "$chest_keyblade|1263023033"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071609"
+              "$song_bonus|1264071609,$not_local_junk|1264071609"
             ]
           },
           {
@@ -904,6 +997,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023034"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023034"
             ]
           },
           {
@@ -913,7 +1009,7 @@
               "$chest_keyblade|1263023034"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071610"
+              "$song_bonus|1264071610,$not_local_junk|1264071610"
             ]
           },
           {
@@ -921,6 +1017,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023035"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023035"
             ]
           },
           {
@@ -930,7 +1029,7 @@
               "$chest_keyblade|1263023035"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071611"
+              "$song_bonus|1264071611,$not_local_junk|1264071611"
             ]
           }
         ],
@@ -951,6 +1050,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023038",
               "wr_the_caribbean,$chest_keyblade|1263023038,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023038"
             ]
           },
           {
@@ -961,7 +1063,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023038,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071614"
+              "$song_bonus|1264071614,$not_local_junk|1264071614"
             ]
           },
           {
@@ -970,6 +1072,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023039",
               "wr_the_caribbean,$chest_keyblade|1263023039,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023039"
             ]
           },
           {
@@ -980,7 +1085,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023039,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071615"
+              "$song_bonus|1264071615,$not_local_junk|1264071615"
             ]
           },
           {
@@ -989,6 +1094,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023040",
               "wr_the_caribbean,$chest_keyblade|1263023040,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023040"
             ]
           },
           {
@@ -999,7 +1107,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023040,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071616"
+              "$song_bonus|1264071616,$not_local_junk|1264071616"
             ]
           },
           {
@@ -1008,6 +1116,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023041",
               "wr_the_caribbean,$chest_keyblade|1263023041,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023041"
             ]
           },
           {
@@ -1018,7 +1129,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023041,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071617"
+              "$song_bonus|1264071617,$not_local_junk|1264071617"
             ]
           },
           {
@@ -1027,6 +1138,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023042",
               "wr_the_caribbean,$chest_keyblade|1263023042,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023042"
             ]
           },
           {
@@ -1037,7 +1151,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023042,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071618"
+              "$song_bonus|1264071618,$not_local_junk|1264071618"
             ]
           },
           {
@@ -1046,6 +1160,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023043",
               "wr_the_caribbean,$chest_keyblade|1263023043,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023043"
             ]
           },
           {
@@ -1056,7 +1173,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023043,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071619"
+              "$song_bonus|1264071619,$not_local_junk|1264071619"
             ]
           },
           {
@@ -1065,6 +1182,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023044",
               "wr_the_caribbean,$chest_keyblade|1263023044,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023044"
             ]
           },
           {
@@ -1075,7 +1195,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023044,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071620"
+              "$song_bonus|1264071620,$not_local_junk|1264071620"
             ]
           },
           {
@@ -1084,6 +1204,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023045",
               "wr_the_caribbean,$chest_keyblade|1263023045,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023045"
             ]
           },
           {
@@ -1094,7 +1217,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023045,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071621"
+              "$song_bonus|1264071621,$not_local_junk|1264071621"
             ]
           }
         ],
@@ -1115,6 +1238,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023036",
               "wr_the_caribbean,$chest_keyblade|1263023036,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023036"
             ]
           },
           {
@@ -1125,7 +1251,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023036,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071612"
+              "$song_bonus|1264071612,$not_local_junk|1264071612"
             ]
           },
           {
@@ -1134,6 +1260,9 @@
             "access_rules": [
               "ability_superjump,aero,unlock_magic,$chest_keyblade|1263023037",
               "wr_the_caribbean,$chest_keyblade|1263023037,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023037"
             ]
           },
           {
@@ -1144,7 +1273,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023037,$has_any|ability_air_slide|ability_combo_master|ability_glide,$has_any|ability_doubleflight|ability_high_jump"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071613"
+              "$song_bonus|1264071613,$not_local_junk|1264071613"
             ]
           }
         ],
@@ -1164,6 +1293,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023024"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023024"
             ]
           },
           {
@@ -1173,7 +1305,7 @@
               "$chest_keyblade|1263023024"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071600"
+              "$song_bonus|1264071600,$not_local_junk|1264071600"
             ]
           },
           {
@@ -1181,6 +1313,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023046"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023046"
             ]
           },
           {
@@ -1190,7 +1325,7 @@
               "$chest_keyblade|1263023046"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071622"
+              "$song_bonus|1264071622,$not_local_junk|1264071622"
             ]
           },
           {
@@ -1198,6 +1333,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023047"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023047"
             ]
           },
           {
@@ -1207,7 +1345,7 @@
               "$chest_keyblade|1263023047"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071623"
+              "$song_bonus|1264071623,$not_local_junk|1264071623"
             ]
           },
           {
@@ -1215,6 +1353,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023048"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023048"
             ]
           },
           {
@@ -1224,7 +1365,7 @@
               "$chest_keyblade|1263023048"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071624"
+              "$song_bonus|1264071624,$not_local_junk|1264071624"
             ]
           },
           {
@@ -1232,6 +1373,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023049"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023049"
             ]
           },
           {
@@ -1241,7 +1385,7 @@
               "$chest_keyblade|1263023049"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071625"
+              "$song_bonus|1264071625,$not_local_junk|1264071625"
             ]
           }
         ],
@@ -1261,6 +1405,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023014"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023014"
             ]
           },
           {
@@ -1270,7 +1417,7 @@
               "$chest_keyblade|1263023014"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071590"
+              "$song_bonus|1264071590,$not_local_junk|1264071590"
             ]
           },
           {
@@ -1278,6 +1425,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023025"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023025"
             ]
           },
           {
@@ -1287,7 +1437,7 @@
               "$chest_keyblade|1263023025"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071601"
+              "$song_bonus|1264071601,$not_local_junk|1264071601"
             ]
           },
           {
@@ -1295,6 +1445,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023026"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023026"
             ]
           },
           {
@@ -1304,7 +1457,7 @@
               "$chest_keyblade|1263023026"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071602"
+              "$song_bonus|1264071602,$not_local_junk|1264071602"
             ]
           }
         ],
@@ -1324,6 +1477,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023018"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023018"
             ]
           },
           {
@@ -1333,7 +1489,7 @@
               "$chest_keyblade|1263023018"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071594"
+              "$song_bonus|1264071594,$not_local_junk|1264071594"
             ]
           },
           {
@@ -1341,6 +1497,9 @@
             "item_count": 1,
             "access_rules": [
               "$chest_keyblade|1263023019"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023019"
             ]
           },
           {
@@ -1350,7 +1509,7 @@
               "$chest_keyblade|1263023019"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071595"
+              "$song_bonus|1264071595,$not_local_junk|1264071595"
             ]
           }
         ],
@@ -1370,6 +1529,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_the_caribbean,$chest_keyblade|1263023017"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023017"
             ]
           },
           {
@@ -1379,7 +1541,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023017"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071593"
+              "$song_bonus|1264071593,$not_local_junk|1264071593"
             ]
           },
           {
@@ -1387,6 +1549,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_the_caribbean,$chest_keyblade|1263023027"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023027"
             ]
           },
           {
@@ -1396,7 +1561,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023027"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071603"
+              "$song_bonus|1264071603,$not_local_junk|1264071603"
             ]
           },
           {
@@ -1404,6 +1569,9 @@
             "item_count": 1,
             "access_rules": [
               "wr_the_caribbean,$chest_keyblade|1263023028"
+            ],
+            "visibility_rules": [
+              "$not_local_junk|1263023028"
             ]
           },
           {
@@ -1413,7 +1581,7 @@
               "wr_the_caribbean,$chest_keyblade|1263023028"
             ],
             "visibility_rules": [
-              "$song_bonus|1264071604"
+              "$song_bonus|1264071604,$not_local_junk|1264071604"
             ]
           }
         ],
