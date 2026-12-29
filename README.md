@@ -14,7 +14,7 @@ Apworld downloads: https://ap.aesais.net/games/kingdom-hearts-iii (betas: https:
 
 | Pack | Apworld |
 |---|---|
-| 1.3.0 | 2.3.0 |
+| 1.3.0 | 2.1.3 to 2.3.0 |
 | 1.2.1 | 2.1.3 to 2.1.6 |
 | 1.2.0 | 2.1.3 to 2.1.6 |
 | 1.1.0 | 2.0.5 to 2.0.6 |
@@ -25,7 +25,7 @@ Apworld downloads: https://ap.aesais.net/games/kingdom-hearts-iii (betas: https:
 | 0.4.6 | 0.16.x (alpha) |
 
 ## Logic
-Access rules follow the KH3 apworld (2.3.0): world portals (keyblades, party
+Access rules follow the KH3 apworld, from 2.1.3 to 2.3.0: world portals (keyblades, party
 members, or a mix of both per world with Portal Unlocks), the world each
 Data Battle waits for, Twilight Town and Caribbean combat gates, the movement and
 combat requirements of each check (with one Wall Run unlock per world when Wall
@@ -33,13 +33,17 @@ Run is split), Chestsanity keyblades (Roxas opening Oblivion and Oathkeeper ches
 with Roxas Chestsanity), Gummi space ships, and the goal items for the final
 door, with the Worlds Required of the seed.
 
+The apworld version is read from the seed when connecting, and the rules that
+changed between versions follow it. The Apworld Version setting shows it, in red
+when the pack does not know that version. Offline, click it to choose one.
+
 A check that only misses combat abilities shows yellow (sequence break) instead
 of red, once its world is open and any movement it needs is collected: Block,
 Air Slide, Dodge Roll, Cure and Magic, Twilight Town's defensive ability, the
 extra defense of Grim Guardianess and Monstropolis' final fight, and the Data
 Battles' abilities. The Combat Requirements setting switches back to red.
 
-Checks set to junk give local consumables and are not multiworld checks: they are
+From apworld 2.3.0, checks set to junk give local consumables and are not multiworld checks: they are
 hidden one by one from the seed's data. The Hide Junk Checks setting shows them
 again, but they are never cleared automatically.
 

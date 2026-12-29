@@ -15,7 +15,19 @@ local MIXED_PORTAL_KEYBLADES = {
     ["Monstropolis"] = "kb_happy_gear",
     ["Toy Box"] = "kb_favorite_deputy",
     ["Twilight Town"] = "kb_shooting_star",
+    ["Radiant Garden"] = "kb_oathkeeper",
 }
+
+-- Before apworld 2.3.0 the Data Battles had a bit too, right after Dark World.
+local RADIANT_GARDEN_BIT = 8
+
+local function mixedPortalBits()
+    local bits = {table.unpack(APWORLD_MIXED_PORTAL_BITS or {})}
+    if Tracker:ProviderCountForCode("apworld_2_3_0") == 0 then
+        table.insert(bits, RADIANT_GARDEN_BIT, "Radiant Garden")
+    end
+    return bits
+end
 
 local POOL_RANDOMIZE = 2
 local POOL_VANILLA = 1
@@ -81,7 +93,7 @@ end
 local function decodeMixedPortals(mask)
     MIXED_PARTY_PORTALS = {}
     mask = tonumber(mask) or 0
-    for bit, region in ipairs(APWORLD_MIXED_PORTAL_BITS or {}) do
+    for bit, region in ipairs(mixedPortalBits()) do
         if (mask >> (bit - 1)) & 1 == 1 then
             MIXED_PARTY_PORTALS[MIXED_PORTAL_KEYBLADES[region]] = true
         end

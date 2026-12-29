@@ -3775,7 +3775,7 @@
               }
             ],
             "access_rules": [
-              "active_radiant_garden"
+              "active_radiant_garden,$data_battles_world_open"
             ],
             "visibility_rules": [
               "active_radiant_garden"

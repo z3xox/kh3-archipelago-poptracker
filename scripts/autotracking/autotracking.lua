@@ -99,6 +99,7 @@ end
 function onClear(slot_data)
     CUR_INDEX = -1
     resetLocations()
+    DetectApworldVersion(slot_data)
     ExpandSlotData(slot_data)
     ApplyLuckyEmblems(nil)
     LoadChestKeyblades(slot_data)

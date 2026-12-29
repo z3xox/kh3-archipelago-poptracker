@@ -76,8 +76,9 @@ local function completedDataWorlds(min_level)
     return count
 end
 
--- ^$data_battle_open|<battle number>
+-- ^$data_battle_open|<battle number> (always open before apworld 2.3.0)
 function data_battle_open(battle)
+    if not hasCode("apworld_2_3_0") then return LEVEL_NORMAL end
     battle = tonumber(battle)
     if battle == 8 then return countLevel(completedDataWorlds, DATA_SAIX_WORLDS_REQUIRED) end
     if battle == 13 then

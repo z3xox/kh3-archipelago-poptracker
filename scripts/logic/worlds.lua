@@ -15,6 +15,7 @@ PORTAL_PARTY_BY_KEYBLADE = {
     kb_oblivion        = {"party_aqua"},
     kb_starlight       = {"party_ventus"},
     kingdom_key        = {"party_kairi"},
+    kb_oathkeeper      = {"party_riku"},  -- Data Battles before apworld 2.3.0
 }
 
 local function partyOpens(keyblade)
@@ -46,6 +47,24 @@ function any_portal(...)
         if portalOpen(keyblade) then return 1 end
     end
     return 0
+end
+
+-- Before apworld 2.3.0 the Data Battles were a world: a portal and three of these worlds open.
+local TIER_ONE_KEYBLADES = {
+    "kb_heros_origin", "kb_favorite_deputy", "kb_happy_gear", "kb_ever_after",
+    "kb_wheel_of_fate", "kb_crystal_snow", "kb_nano_gear",
+}
+local TIER_ONE_WORLDS_REQUIRED = 3
+
+-- $data_battles_world_open
+function data_battles_world_open()
+    if hasCode("apworld_2_3_0") then return 1 end
+    if not portalOpen("kb_oathkeeper") then return 0 end
+    local open = 0
+    for _, keyblade in ipairs(TIER_ONE_KEYBLADES) do
+        if portalOpen(keyblade) then open = open + 1 end
+    end
+    return open >= TIER_ONE_WORLDS_REQUIRED and 1 or 0
 end
 
 -- Twilight Town also needs Block, Air Slide or Dodge Roll.
@@ -110,8 +129,9 @@ function can_reach_any_world(...)
     return best
 end
 
--- $ingredient_portal|<keyblade>: pickups in a junk world do not count.
+-- $ingredient_portal|<keyblade>: from apworld 2.3.0, pickups in a junk world do not count.
 function ingredient_portal(keyblade)
+    if not hasCode("apworld_2_3_0") then return portal(keyblade) end
     for world, world_keyblade in pairs(WORLD_PORTAL_KEYBLADES) do
         if world_keyblade == keyblade and JUNK_WORLD_POOLS[world] then return 0 end
     end

@@ -85,6 +85,9 @@ ScriptHost:AddWatchForCode("broadcast_layout_levels_watch", "keyblade_levels_set
 update_heart_piece_max()
 ScriptHost:AddWatchForCode("heart_piece_max_watch", "heart_piece_goal", update_heart_piece_max)
 
+update_apworld_version_overlay()
+ScriptHost:AddWatchForCode("apworld_version_watch", "apworld_version_setting", update_apworld_version_overlay)
+
 update_minigame_rank_overlays()
 for _, entry in ipairs(MINIGAME_RANK_SETTINGS) do
     ScriptHost:AddWatchForCode(entry[1] .. "_overlay_watch", entry[1], update_minigame_rank_overlays)

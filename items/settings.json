@@ -115,7 +115,7 @@
         "img": "images/items/Item.png",
         "codes": "hide_junk_setting, hide_junk_checks",
         "inherit_codes": false,
-        "name": "Junk Checks Hidden (junk only gives local consumables)"
+        "name": "Junk Checks Hidden (junk only gives filler)"
       }
     ],
     "initial_stage_idx": 1
@@ -141,6 +141,33 @@
       }
     ],
     "initial_stage_idx": 1
+  },
+  {
+    "name": "Apworld Version",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/items/settings/apworld_version.png",
+        "codes": "apworld_version_setting",
+        "inherit_codes": false,
+        "name": "Apworld 2.1.3 to 2.1.6 (read from the seed when connected)"
+      },
+      {
+        "img": "images/items/settings/apworld_version.png",
+        "codes": "apworld_version_setting, apworld_2_1_7",
+        "inherit_codes": false,
+        "name": "Apworld 2.1.7 to 2.2.0 (read from the seed when connected)"
+      },
+      {
+        "img": "images/items/settings/apworld_version.png",
+        "codes": "apworld_version_setting, apworld_2_1_7, apworld_2_3_0",
+        "inherit_codes": false,
+        "name": "Apworld 2.3.0 (read from the seed when connected)"
+      }
+    ],
+    "initial_stage_idx": 2
   },
   {
     "name": "Song Bonuses",

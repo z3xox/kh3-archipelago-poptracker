@@ -2,7 +2,7 @@
   {
     "name": "Radiant Garden",
     "access_rules": [
-      "active_radiant_garden"
+      "active_radiant_garden,$data_battles_world_open"
     ],
     "children": [
       {

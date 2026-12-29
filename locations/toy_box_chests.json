@@ -368,14 +368,14 @@
             "name": "Toy Box - Chest 10 (Small Chest, Galaxy Toys: Action Figures)",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022902"
+              "$chest_keyblade|1263022902,$has_any|ability_doubleflight|wr_toy_box|apworld_2_1_7"
             ]
           },
           {
             "name": "Toy Box - Chest 10 (Small Chest, Galaxy Toys: Action Figures) - Song Bonus",
             "item_count": 1,
             "access_rules": [
-              "$chest_keyblade|1263022902"
+              "$chest_keyblade|1263022902,$has_any|ability_doubleflight|wr_toy_box|apworld_2_1_7"
             ],
             "visibility_rules": [
               "$song_bonus|1264071478"

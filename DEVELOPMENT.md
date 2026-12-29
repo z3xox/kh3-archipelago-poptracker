@@ -24,6 +24,7 @@ PopTracker's own format is described in its [pack documentation](https://github.
     ├── logic.lua             loads scripts/logic/
     ├── logic/                functions called by the rules, by theme
     │   ├── access.lua        item counts, yellow checks, has_any, combat...
+    │   ├── apworld_version.lua  apworld version of the seed
     │   ├── worlds.lua        portals, world reachability, Level Ups
     │   ├── completion.lua    completed worlds, final door, Data Battles
     │   ├── lucky_emblems.lua
@@ -47,7 +48,8 @@ PopTracker's own format is described in its [pack documentation](https://github.
 
 ```mermaid
 flowchart TB
-    A["onClear<br/>every check and item is reset"] --> B["ExpandSlotData<br/>compact slot_data -> plain options and location list"]
+    A["onClear<br/>every check and item is reset"] --> V["DetectApworldVersion<br/>apworld version of the seed"]
+    V --> B["ExpandSlotData<br/>compact slot_data -> plain options and location list"]
     B --> C["LoadChestKeyblades, LoadSongBonuses, LoadMusicChests<br/>what each check needs in this seed"]
     C --> D["autoFill<br/>settings items, which show or hide the checks"]
     D --> E["onItem / onLocation<br/>items and checks, as they come"]
@@ -152,10 +154,14 @@ For a map it does not know, the pack prints a line starting with `onKH3MapChange
 ### Follow a new apworld version
 
 1. Compare the rules, locations, items and options of both apworld versions, and apply the differences as above.
-2. Update `apworld_tables.lua`. The slot_data only names its location list and default options by
+2. When a rule changed, keep both forms. In `items/settings.json`, add a stage to Apworld Version with the
+   codes of the previous stage and a new one (`apworld_2_4_0`), and make it the initial stage. Add the same stage
+   to `APWORLD_VERSIONS` (`apworld_version.lua`), then test the code in the rule or in its function.
+3. Raise `APWORLD_LAST_KNOWN` in the same file, even when no rule changed: a newer seed shows its version in red.
+4. Update `apworld_tables.lua`. The slot_data only names its location list and default options by
    checksum (`sha256`), and this file holds the content behind each checksum. Without the new ones, the
    pack prints `slot_data: unknown location catalog` or `unknown option defaults`. Keep the old entries: older seeds use them.
-3. Add a line to the compatibility table of the README.
+5. Add a line to the compatibility table of the README.
 
 ## Good to know
 
