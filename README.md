@@ -48,6 +48,9 @@ pools, Gummi space, Portal Unlocks, Wall Run, Chestsanity, Heart Pieces, Melody 
 music chests, Lucky Emblem and Level Up limits, Level Lock...) and tracks items, checks and
 photographed Lucky Emblems automatically.
 
+## Modifying the pack
+Folders, rules and step by step changes: [DEVELOPMENT.md](DEVELOPMENT.md).
+
 ## Credits
 Built for use with the KH3 Archipelago APWorld developed by Aesais.
 
