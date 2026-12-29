@@ -2502,8 +2502,8 @@
         "map_locations": [
           {
             "map": "map_caribbean_isla_mastiles",
-            "x": 491,
-            "y": 429,
+            "x": 475,
+            "y": 438,
             "shape": "trapezoid"
           }
         ]

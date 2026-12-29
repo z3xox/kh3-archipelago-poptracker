@@ -26,6 +26,8 @@ end
 
 -- Locations
 ScriptHost:LoadScript("scripts/locations.lua")
+-- Three Caribbean maps are not cropped the same way in light and dark.
+Tracker:AddLocations(dark_variant and "locations/lucky_emblem_pins_dark.json" or "locations/lucky_emblem_pins_light.json")
 
 -- Layouts
 Tracker:AddLayouts("layouts/common.json")

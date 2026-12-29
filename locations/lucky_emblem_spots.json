@@ -1370,13 +1370,7 @@
                 ]
               }
             ],
-            "map_locations": [
-              {
-                "map": "map_caribbean_isla_verdemontana",
-                "x": 216,
-                "y": 465
-              }
-            ]
+            "map_locations": []
           },
           {
             "name": "Caribbean Lucky Emblem 8 - Isle Of Luck Rocks",
@@ -1408,13 +1402,7 @@
                 ]
               }
             ],
-            "map_locations": [
-              {
-                "map": "map_caribbean_horseshoe_island",
-                "x": 164,
-                "y": 261
-              }
-            ]
+            "map_locations": []
           },
           {
             "name": "Caribbean Lucky Emblem 10 - Small Island West Of Main Beach",
@@ -1427,13 +1415,7 @@
                 ]
               }
             ],
-            "map_locations": [
-              {
-                "map": "map_caribbean_isla_mastiles",
-                "x": 18,
-                "y": 289
-              }
-            ]
+            "map_locations": []
           },
           {
             "name": "Caribbean Lucky Emblem 11 - Ship's End Wreck",

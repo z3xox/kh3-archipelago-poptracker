@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Lucky Emblem Pins",
+    "visibility_rules": [
+      "active_lucky_emblems"
+    ],
+    "children": [
+      {
+        "name": "Caribbean Lucky Emblem 7 - Isla Verdemontana Underwater Rocks",
+        "sections": [
+          {
+            "name": "Large underwater rock pattern near the southeast cliffs of Isla Verdemontana.",
+            "ref": "Lucky Emblem Spots/The Caribbean/Caribbean Lucky Emblem 7 - Isla Verdemontana Underwater Rocks/Large underwater rock pattern near the southeast cliffs of Isla Verdemontana."
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "map_caribbean_isla_verdemontana",
+            "x": 166,
+            "y": 465
+          }
+        ]
+      },
+      {
+        "name": "Caribbean Lucky Emblem 9 - Horseshoe Island Arch Rocks",
+        "sections": [
+          {
+            "name": "Round rocks near the large southern arch, photographed from the ship.",
+            "ref": "Lucky Emblem Spots/The Caribbean/Caribbean Lucky Emblem 9 - Horseshoe Island Arch Rocks/Round rocks near the large southern arch, photographed from the ship."
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "map_caribbean_horseshoe_island",
+            "x": 164,
+            "y": 261
+          }
+        ]
+      },
+      {
+        "name": "Caribbean Lucky Emblem 10 - Small Island West Of Main Beach",
+        "sections": [
+          {
+            "name": "On a small sandy island west of the main island beach.",
+            "ref": "Lucky Emblem Spots/The Caribbean/Caribbean Lucky Emblem 10 - Small Island West Of Main Beach/On a small sandy island west of the main island beach."
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "map_caribbean_isla_mastiles",
+            "x": 18,
+            "y": 289
+          }
+        ]
+      }
+    ]
+  }
+]
